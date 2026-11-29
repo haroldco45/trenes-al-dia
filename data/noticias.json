@@ -1,6 +1,14 @@
 {
-  "actualizado": "2026-11-28T19:52:08.699Z",
+  "actualizado": "2026-11-29T01:09:27.847Z",
   "noticias": [
+    {
+      "titulo": "Todos los 'fantasmas' de Sánchez tras ocho años de relevos y destituciones desde Moncloa: del fraude fiscal de Máxim Huerta a los 115 muertos del tren con Puente",
+      "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6afc8acefdddff677e8b459f.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-11-29T00:36:55.000Z",
+      "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958750132839.jpg",
+      "resumen": "Por crisis o por necesidad electoral, el presidente apartó a referentes políticos y 'caras bonitas' Leer"
+    },
     {
       "titulo": "Accidente de Urda (Toledo), un mes después: 69 muertos, un ministro nuevo y Renfe y Adif sin cúpula",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjRvSS1Vakp1ZVBHaGd5OVJNSUEtVFFEYmxsRjJNNFU3dzZwOVNOWkhzV0xuODM1cW1EcnhpaUhVcVBiUTFLOWRmVXdiczlHQmQxWTFmT21oajE4MDZFbXktQTRzSWYyaGNMa0haTHl5azRVT1VFWGxDelNJb1JfMkFteENSSzBhYWxETw?oc=5",
@@ -37,6 +45,15 @@
       "resumen": "La investigación asegura que no se puede asociar el origen del accidente a una avería previa del material rodante."
     },
     {
+      "titulo": "Un mes del accidente de Urda: qué ha cambiado en Renfe, Adif y Transportes y qué queda por esclarecer",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQmQ0bVMyODduYm5od1dfcWFYOThGU3FTeGNXMHVsdkZIZTk2ZV9KUXRZRk8tRlJRcTVaRHg2NXNWMkM3Ty14QU9yZ2VFUkpXZ19iczlhZzRnWEEtaW9hUU82Ymg3eExic041eXNPZ3RBWTFSdkNhMFZJN1ZpQ2N5V01pOTloYUlTNGwyT2huZzNZOEJ1a3FzXzJ1cDJ4SzdzRVJJbl9nc2RVbFFuRUNpcEtwb1hhT2ZQdDMxQllxNnJSOEZLV3ludUNhTEVpZTh0a19kUHNvTUdxWmfSAdsBQVVfeXFMTUJkNG1TMjg3bmJuaHdXX3FhWDk4RlNxU3hjVzB1bHZGSGU5NmVfSlF0WUZPLUZSUXE1WkR4NjVzVjJDN08teEFPcmdlRVJKV2dfYnM5YWc0Z1hBLWlvYVFPNmJoN3hMYnNONXlzT2d0QVkxUnZDYTBWSTdWaUNjeVdNaTk5aGFJUzRsMk9obmczWThCdWtxc18ydXAyeEs3c0VSSW5fZ3NkVWxRbkVDaXBLcG9YYU9mUHQzMUJZcTZyUjhGS1d5bnVDYUxFaWU4dGtfZFBzb01HcVpn?oc=5",
+      "fuente": "El Periódico Extremadura",
+      "fecha": "2026-11-28T08:33:58.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQmQ0bVMyODduYm5od1dfcWFYOThGU3FTeGNXMHVsdkZIZTk2ZV9KUXRZRk8tRlJRcTVaRHg2NXNWMkM3Ty14QU9yZ2VFUkpXZ19iczlhZzRnWEEtaW9hUU82Ymg3eExic041eXNPZ3RBWTFSdkNhMFZJN1ZpQ2N5V01pOTloYUlTNGwyT2huZzNZOEJ1a3FzXzJ1cDJ4SzdzRVJJbl9nc2RVbF",
+      "idioma": "es"
+    },
+    {
       "titulo": "Miguel Ángel Pérez, superviviente del accidente ferroviario: \"Lo normal tras algo así es no estar normal\"",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTjU0Q0dLRU41dmVCcG9ydHlyQlRkMm1qUG5IaUt1UFlDUDJnR19fNjJZSEszbjlURDRPS1pIQnlNUm41dXlLcEJuUTJFbUdPLXpjc1dVM09MWjJISDFhSWNGWFV1eWtsV0JTUWNOdlZubFRwNU43d1RYSFMxVXJTdy1nS3daWGFqNUxZcGFFN2ttSXVXQldIWS01ckxsMm9Uc281bU05Z2lCc0JPV2RZRW5qOA?oc=5",
       "fuente": "RTVE.es",
@@ -61,15 +78,6 @@
       "fecha": "2026-11-28T06:59:09.000Z",
       "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/02/6ae83bc4183447-96439972.jpeg",
       "resumen": "Adif precisa que tras reparar la vía será necesario \"hacer pruebas\" adicionales, mientras las operadoras no se lanzan a dar una fecha para retomar la circulación. Renfe pregunta a sus pasajeros por alternativas preferidas y Ouigo extiende la cancelación de su servicio al 12 de di"
-    },
-    {
-      "titulo": "Un mes del accidente de Urda: qué ha cambiado en Renfe, Adif y Transportes y qué queda por esclarecer",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY2VDZ3NhSEhEbU9CWGVhLTB2bXd5cmtMODd2azZvSnN5MlFvNm1fbHpXQ1d3WGZvQWNIX0JYcjJmSUpTVTkxY2JaWGRGSWw4QXRXQWFzbFNnUTVyeDFyaTdtUTZ4b3ZncG1aRGdJbnpZcE4xTEwybVlScFhhdkprV1A1VW54ZjBmeFluNFNFaHFORFZnSFhuNThUNzFzMjNUdGNrQ2NWSjRwSE1MU0NXRlNWV1lpOVIwLTJFQ2VZVjVaQdIBwgFBVV95cUxOWmFESURuZk45dHpGZlFYcXEzb19sT2IzV0JWTi1ieVlDeW1ZQkZoeENVX2drQXRia19QNnhJRkVMVFg0cF9GQTRkNFBReEo4aVUzQzlyZE15N2s5dGlILVVObndjbGI1bzZwRUc5SVBTNXhsRGNmMXpSZ3ZaZ095bTVtNjBjWFVtZXlJX1lxMzMxVkRfZTVFYjlOU1pNb2lGbFA2Wm80a3VxRnhvRk9DRi13Y2hFandxQjhzbmpHRUN6Zw?oc=5",
-      "fuente": "El Periódico",
-      "fecha": "2026-11-28T05:01:53.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY2VDZ3NhSEhEbU9CWGVhLTB2bXd5cmtMODd2azZvSnN5MlFvNm1fbHpXQ1d3WGZvQWNIX0JYcjJmSUpTVTkxY2JaWGRGSWw4QXRXQWFzbFNnUTVyeDFyaTdtUTZ4b3ZncG1aRGdJbnpZcE4xTEwybVlScFhhdkprV1A1VW54ZjBmeFluNFNFaHFORFZnSFhuNThUNzFzMjNUdGNrQ2NWSjRwSE",
-      "idioma": "es"
     },
     {
       "titulo": "Los informes oficiales de la investigación apuntalan la responsabilidad política en la tragedia de Adamuz horas antes de las elecciones",
@@ -687,15 +695,6 @@
       "fecha": "2026-11-18T15:05:45.000Z",
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQZzNYLWMwVTNDMUpxOG5MTXlxb016N1ZyT3owa2pMdTJJQVRwN21Jb0hUR2lkVXpkRXl6VUdiNXIzNmFQZ2QxU3p1WTluRE5Ua1JSRW9iYk9oTnpvbVhsTkhEWkF0eWJqSmdMVGZlUlVQQXc3NVdxZ0xYblJsejdSOE9icnc2OFc3czUzSjFfdktBakhOaE9kUHNFN2RjQlNwcmRPZEd5Q3Nqa3",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Dos heridos del accidente ferroviario de Urda han sido trasladados al Hospital de Parapléjicos de Toledo",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSWVlbHFTQ2JTd3lRa0g2aTRXdWt2VlZiVjdTZWJsMHZJVUVKQnRqQkctcDRSVHNTYlNEaEltdzhzMXNpbWp1S0RvaFJVcDNXZy11bDc0OTA3V1pPb2dTQ2YycFNlMS0xS1pfMzl6QjVHVlhYanQwdGxDcGFEV21vMm5JQTJiUjBGb2t5VlBpRk91SlRfbm1wU3Y2NENNazdqSlVtcVg3ZkwyNEloQkVjaTlSRS1iRmtSVDFMOFdwNzJfbjJFdHpyckgxTnVQZnfSAdQBQVVfeXFMUG1QazhEandSamtuTkRua0RnSjJOQzdZT3g3T1JoeFFTd1haa0VKQVR4Skx2MEdRaEcwTnpDcTY5M2pHSW1pd2ZrTmpaUWxZbEZxbUszSGd5cG5qSk5yUGs3aXFOS1l1NV8zS3NXdTBDbVY5aF85ZE1qSnBTX3FHeUJIdWxjanp1QW5sYW9zRWo1UlZlX1pNYXFqbndZUFNENURLU25hTmNSeHFlQ0ZQSEhQU1VhNU9XZ2lLNE1PbTg5SlFBNTBKaUdBRGRxZkpVTi1IU0g?oc=5",
-      "fuente": "ABC",
-      "fecha": "2026-11-18T12:38:51.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxNSWVlbHFTQ2JTd3lRa0g2aTRXdWt2VlZiVjdTZWJsMHZJVUVKQnRqQkctcDRSVHNTYlNEaEltdzhzMXNpbWp1S0RvaFJVcDNXZy11bDc0OTA3V1pPb2dTQ2YycFNlMS0xS1pfMzl6QjVHVlhYanQwdGxDcGFEV21vMm5JQTJiUjBGb2t5VlBpRk91SlRfbm1wU3Y2NENNazdqSlVtcVg3ZkwyNE",
       "idioma": "es"
     }
   ],
