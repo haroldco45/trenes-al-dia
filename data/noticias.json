@@ -1,6 +1,15 @@
 {
-  "actualizado": "2026-11-30T23:16:05.260Z",
+  "actualizado": "2026-12-01T12:05:05.711Z",
   "noticias": [
+    {
+      "titulo": "Controladores de Atocha denuncian saturación en la red AVE y filtración de audios de Urda",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORlo1UGZ3d1lSRmwwMlA4R19CMXl4Q0l4b1R4VHBTQlJ6bnRTcjBPczNCWkNtaDVtYVphWTdYQ19QQm1OTU5YNXlWakhXSjhBOFBUamtNbDVxX3M2V3I5UWRfZUFsRlFNaktjT0RCYVRQTXRILXZ0WFVhcksxZzQzYnI3T0VSNWpzMXcxRkthZmFtUEdtTmV4T1I2ZEx2SEE2YUdTVi12b1laOHlobzJLeXljaHJIalFlWG11Rm1kMA?oc=5",
+      "fuente": "Amazon.com",
+      "fecha": "2026-12-01T08:42:26.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxORlo1UGZ3d1lSRmwwMlA4R19CMXl4Q0l4b1R4VHBTQlJ6bnRTcjBPczNCWkNtaDVtYVphWTdYQ19QQm1OTU5YNXlWakhXSjhBOFBUamtNbDVxX3M2V3I5UWRfZUFsRlFNaktjT0RCYVRQTXRILXZ0WFVhcksxZzQzYnI3T0VSNWpzMXcxRkthZmFtUEdtTmV4T1I2ZEx2SEE2YUdTVi12b1laOH",
+      "idioma": "es"
+    },
     {
       "titulo": "Ciudad Real aprueba ayudas para los afectados por la crisis ferroviaria tras el accidente de Urda",
       "url": "https://www.encastillalamancha.es/castilla-la-mancha-cat/ciudad-real-aprueba-ayudas-para-los-afectados-por-la-crisis-ferroviaria/",
@@ -11,20 +20,21 @@
     },
     {
       "titulo": "Los controladores de Atocha denuncian saturación en la red del AVE y la filtración de los audios del accidente de Urda",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTVVRLXNSMkJOeFNVc0MtZG9TX0VSTFlGZlFEVEZyc1QtbGYzZDhSWVhraHRqZElSdG14ZGR3bUtoVVVVaDUxRF9sUTFTVE42d3MwYVVBUmU1WU8tdGFRLWUwOGV2QzBPNzdKYzdYZkVtOEtpQzFWblpRMFJGZ1FuRkxFSnB0TFFEUVQ4V3BCcmNjYTdUVXJQck16LU9ZYk45YldGYlgwYnMtV2JxTUxRdWpuMHBlSFVsU3ZGdW1yazB6LXZ5Wkt1RGhha0c0Y1Rn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLXU1bEhRMzg2Wjhzck52cTBVNjNZQm9zRWtWZEFpWjEtV3dGOGZKTXA4TW9UXzBZS0RNRE44SzJfUExpSzJfZ2NPTjZpZ1VDMTF6QTF3dnVhd05wOFR3TklzYzZINjFPbXpUVGE1QzRyUGtHaDlsdHRTUWwwWGc4ZWpZbFhSNkc5bGY5cHNOZGc2eWJaNm1OZUdaTW5XV2kzNjZsT2FjUWdUSTNQdVItWGhjSDZzS2J0Y0htbnRtTnpIblNNQ21zRWk0cXVTUFl6?oc=5",
       "fuente": "RTVE.es",
       "fecha": "2026-11-30T17:18:12.000Z",
       "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTVVRLXNSMkJOeFNVc0MtZG9TX0VSTFlGZlFEVEZyc1QtbGYzZDhSWVhraHRqZElSdG14ZGR3bUtoVVVVaDUxRF9sUTFTVE42d3MwYVVBUmU1WU8tdGFRLWUwOGV2QzBPNzdKYzdYZkVtOEtpQzFWblpRMFJGZ1FuRkxFSnB0TFFEUVQ4V3BCcmNjYTdUVXJQck16LU9ZYk45YldGYlgwYnMtV2",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLXU1bEhRMzg2Wjhzck52cTBVNjNZQm9zRWtWZEFpWjEtV3dGOGZKTXA4TW9UXzBZS0RNRE44SzJfUExpSzJfZ2NPTjZpZ1VDMTF6QTF3dnVhd05wOFR3TklzYzZINjFPbXpUVGE1QzRyUGtHaDlsdHRTUWwwWGc4ZWpZbFhSNkc5bGY5cHNOZGc2eWJaNm1OZUdaTW5XV2kzNjZsT2FjUWdUST",
       "idioma": "es"
     },
     {
-      "titulo": "El tren pierde 38,2 millones de pasajeros tras el accidente de Adamuz y antes del de Urda",
-      "url": "https://www.20minutos.es/nacional/tren-pierde-38-2-millones-pasajeros-que-va-ano-tras-accidente-adamuz-antes-urda_7067657_0.html",
-      "fuente": "20minutos",
+      "titulo": "El tren pierde 38,2 millones de pasajeros en lo que va de año tras el accidente de Adamuz y antes del de Urda",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPb1VlUko5YXhydk9UZUVLM05JemhsQWllX0ViVGJaeDRMc3ZRMndvcXUxQXhBUm4xQUdWb3JfemVUb085aWY5WWJPUFVpcWJlWXdaNHVwa3hjOEgtMi1hMlhsdjVNX0JPT1ZwOTJfejY5Q1RvaXV0MVhTMzBlbWVHalh1eVhyanpGdTRoaFJZdkJpNEZTZENPZEkxdUVDbDUtbmFfOElmazFCVGtNT21LamlHa2NUazBNMUotbk81ZU53U0piZXgw0gHMAUFVX3lxTE8waUNCSk56TWFIZl92eXA3ZGdjeUhDTjJHTHJYZFVnbV81MHRReFYxSllqMlZsSGx0RE1jODRZMFRUakcyZVJCZFlscVVsRnE2Z2xWZUp3Y213RV9aNWU1MkJIZ0dqek1XQmtidGRTeHdwTWNUSWQzckV0ZkdRMVQ1dHB2Q0dLZGM3V3hTazg5bXFkZm90OEFkdXI4dTZMTGhKb0ltZW00TkhadHJQUWk0ek9FLUc3YTlmZ2RWN1l0MDU3Ni1IWlEtS0FMRQ?oc=5",
+      "fuente": "20 Minutos",
       "fecha": "2026-11-30T14:05:19.000Z",
-      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/10/28/6ae21d5b1e5297-14554538.jpeg",
-      "resumen": "En lo que va de año, el tren ha registrado 475,4 millones de pasajeros, frente a los 513,6 del mismo periodo de 2025. Entre ambos, media el accidente de Adamuz pero no aún el de Urda, antes del que el tercer trimestre de 2026 ya registró el mínimo desde que el inicio de la serie,"
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPb1VlUko5YXhydk9UZUVLM05JemhsQWllX0ViVGJaeDRMc3ZRMndvcXUxQXhBUm4xQUdWb3JfemVUb085aWY5WWJPUFVpcWJlWXdaNHVwa3hjOEgtMi1hMlhsdjVNX0JPT1ZwOTJfejY5Q1RvaXV0MVhTMzBlbWVHalh1eVhyanpGdTRoaFJZdkJpNEZTZENPZEkxdUVDbDUtbmFfOElmazFCVG",
+      "idioma": "es"
     },
     {
       "titulo": "Adamuz, Urda, Niebla y Los Gallardos: el PP gana en los pueblos de las grandes tragedias del tren y el fuego",
@@ -682,15 +692,6 @@
       "fecha": "2026-11-19T12:55:47.000Z",
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTHdJRkJuekdfank2ZF9hckp5ZDJuYlVVRWV1dW5mSFNENFZ3LXlWMFNOWGFLTkZUdmZqZHpUNlJQaWxPZXZfTm96VDhBa0ZlTjkzZXhiZEY5M2hNM2F5RDJmd1JaVzJOQmZydmdnc2VQQ2wtNk5LRTBHdmwxSm1nTkNCd2lHYThmQTNfNGtXWmgtRi1HSGRwYTVKcVdGZmc5elFjNHVubWp0Wm",
-      "idioma": "es"
-    },
-    {
-      "titulo": "La jueza del siniestro ferroviario de Urda autoriza a Adif a reconstruir las vías en la línea Madrid-Sevilla",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZW5sVm9iUUZocTZnZU04Z2VxWFg5Y2pvZTdyQVN0SXI0MkJiOEpkWFNXU0QtVy1VOUpxU3pKLXNFamxxX0JkS2M4TDBpYUJMXzBRdVgzWEhkVFlVekp4MFBpUEJwRV9SM29OamtXeGFxeFd3NTZKMGZVWEN5NzdtdUdaNDJGeUQ1U1dYN1dscXotRzdmYXhwTDR4WGpIa2l4Z0ZITEpLMzRmUGdwVklWTUc3Vm84TzdRcmN2Z3BfRXI1MWw2UUltSFZlTHRpOENvbzAxVXFCd3h4dHpob2RMNjVoRGZ1YlHSAfsBQVVfeXFMTURMUnVDaXVfOTRBT2c5dVhPQk44VnUxekdISm1zTlZRVWxTa2RRVGZfandZQTVKSlRCWkl4Um1oWS1hVjNxWDU0SXJGRWxkeW80YzU3QlhkcFZreEV4aVduRHo0bXhreDNNZ3ZJa28zZjVranlrVUVURWR3Umx5dUdpRE1QNURhdnBCSHVleHN1WmZ4VFd6M2t1VnNORUM2enpZOUpGNHp4eGpjTnhfR3ZrbzVoNENGLV9PMnJqYU9OeGl5WGliajM0YVE3UGctTUkyMTlMWnNuNk5OaXA0T2hJLWdac1JadUlzQXN3SG42X3hPb25pZkRaMWs?oc=5",
-      "fuente": "EL PAÍS",
-      "fecha": "2026-11-19T12:15:43.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZW5sVm9iUUZocTZnZU04Z2VxWFg5Y2pvZTdyQVN0SXI0MkJiOEpkWFNXU0QtVy1VOUpxU3pKLXNFamxxX0JkS2M4TDBpYUJMXzBRdVgzWEhkVFlVekp4MFBpUEJwRV9SM29OamtXeGFxeFd3NTZKMGZVWEN5NzdtdUdaNDJGeUQ1U1dYN1dscXotRzdmYXhwTDR4WGpIa2l4Z0ZITEpLMzRmUG",
       "idioma": "es"
     }
   ],
