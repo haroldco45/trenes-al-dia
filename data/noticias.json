@@ -1,6 +1,14 @@
 {
-  "actualizado": "2026-12-08T05:21:21.203Z",
+  "actualizado": "2026-12-08T17:03:52.213Z",
   "noticias": [
+    {
+      "titulo": "El Parlamento Europeo debatirá en marzo sobre la seguridad de los trenes en España después de los accidentes de Adamuz y Urda",
+      "url": "https://www.20minutos.es/nacional/parlamento-europeo-debatira-marzo-sobre-seguridad-ferroviaria-espana-tras-los-accidentes-adamuz-urda_7070703_0.html",
+      "fuente": "20minutos",
+      "fecha": "2026-12-08T08:18:12.000Z",
+      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/02/6ae8a13cf16dc3-08860378.jpeg",
+      "resumen": "La Fiscalía Europea mantiene abiertas dos investigaciones sobre posibles fraudes en los fondos utilizados para el mantenimiento de las vías en las zonas de los accidentes."
+    },
     {
       "titulo": "El turismo de Ciudad Real se hunde un 68 % por el cierre del AVE Madrid-Andalucía tras el accidente de Urda",
       "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQTnpYQ3JsaWhoUGhJV25iT0xJeXNqMkRkb1FJZm9VRFdVOWdWWXhKS3pBZzgxUFJUeEp1c3dRU2dyWW5CUnpadzVSVGRCc2t3Rm5heXVTcFliLXdwdWZrS1NVVnRWc09YbVdMMnBBRUFmYjh2eThuekhnRTFIV3o2VlJIaE9QMjNmb1pfbnJKWkcyS3E1Q1dPb2U3VERta0gyMXg1S3V5bjRkcm5WejRFbFNvQ2tLQnIyVUpqT3pDcS0xZ1o0Rlk4ZVMyOWE3NFozb0FLb0NhcjMxSUhHT256b0tTeF90RjVPcmk5UnFWbjk3eHZSanNOUjFXU0ttQWFiWnFj0gGDAkFVX3lxTFBOelhDcmxpaGhQaElXbmJPTEl5c2oyRGRvUUlmb1VEV1U5Z1ZZeEpLekFnODFQUlR4SnVzd1FTZ3JZbkJSelp3NVJUZEJza3dGbmF5dVNwWWItd3B1ZmtLU1VWdFZzT1htV0wycEFFQWZiOHZ5OG56SGdFMUhXejZWUkhoT1AyM2ZvWl9uckpaRzJLcTVDV09vZTdURG1rSDIxeDVLdXluNGRyblZ6NEVsU29Da0tCcjJVSmpPekNxLTFnWjRGWThlUzI5YTc0WjNvQUtvQ2FyMzFJSEdPbnpvS1N4X3RGNU9yaTlScVZuOTd4dlJqc05SMVdTS21BYWJacWM?oc=5",
@@ -37,15 +45,6 @@
       "resumen": "Las comprobaciones tras el accidente de Urda han terminado y un comité técnico decidirá si es seguro reanudar el servicio ferroviario antes de las fiestas navideñas"
     },
     {
-      "titulo": "'Inexplicable' order probed as cause of train crash that killed at least 69: Official - ABC News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZzdYdG5iNnI5b0lKZkk0eGRmRU45RFJYSW9rUDZ3d2pVcGQ0YjVLYlB0a2NBaTl4OUdHQ3dWdFJPUUxJaXlFX0lYV2pjQXZHUzVnUFhEVWZHWXY3MjgzTmx1QW5VTkZ5WjdFUWhkbXFyQXh1WFZGUl9SV1dtTmkxMWROQnRoTHVMRFkzMEk2WDh3Y2JmM3dDUzJYekFaWk1DbkHSAacBQVVfeXFMUGhlMzZpel9WazFtWHJfU2dINk5ZLUYzNTZmRmFLSTQwNkxVT3NJUXFHLW4ybGZTeFRtSko2UVBuRGlvQVBkZ0hYME1VeTJSVnJzNjhmSjQwdEkzMk1YOWM4R2VUbjlQblVjekhJQTFNOE1PUTNfbUt0bjRZWWZnVHgzZExsYXA5WHBJMmhjM2ZMT01rMGtET3ZDN3hkc05ETEt3UzI3dlk?oc=5",
-      "fuente": "ABC News - Breaking News, Latest News and Videos",
-      "fecha": "2026-12-06T15:08:05.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPZzdYdG5iNnI5b0lKZkk0eGRmRU45RFJYSW9rUDZ3d2pVcGQ0YjVLYlB0a2NBaTl4OUdHQ3dWdFJPUUxJaXlFX0lYV2pjQXZHUzVnUFhEVWZHWXY3MjgzTmx1QW5VTkZ5WjdFUWhkbXFyQXh1WFZGUl9SV1dtTmkxMWROQnRoTHVMRFkzMEk2WDh3Y2JmM3dDUzJYekFaWk1DbkHSAacBQVVfeX",
-      "idioma": "en"
-    },
-    {
       "titulo": "El Gobierno abrirá la línea Madrid-Sevilla del AVE antes de Navidad si se dan las condiciones",
       "url": "https://www.lavanguardia.com/vida/20261206/11702188/gobierno-abrira-linea-madrid-sevilla-ave-navidad-dan-condiciones.html",
       "fuente": "La Vanguardia",
@@ -69,6 +68,15 @@
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiggJBVV95cUxOUmgzdVkzNUI2OGpoTC1pTE8yTFJhbEJPSmMyWXJjYUhQTHA5MllBSXQ5Sl9iVkdXYmM5OG1mQV9QLVlRYTdhc2d0Z1U0TlkxSHFhM2NOR2FqNkVnUGh1RERHUzRBN0k2SnY2dHM5LVh1NFp4MU9zVWswR0loeVVTcEVqR0NZMmE4Z1N0NnhlSVhYbk90d3JaNEt1YXR0V2xzZmExTWUtYUcyOD",
       "idioma": "es"
+    },
+    {
+      "titulo": "'Inexplicable' order probed as cause of train crash that killed at least 69: Official - ABC News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZzdYdG5iNnI5b0lKZkk0eGRmRU45RFJYSW9rUDZ3d2pVcGQ0YjVLYlB0a2NBaTl4OUdHQ3dWdFJPUUxJaXlFX0lYV2pjQXZHUzVnUFhEVWZHWXY3MjgzTmx1QW5VTkZ5WjdFUWhkbXFyQXh1WFZGUl9SV1dtTmkxMWROQnRoTHVMRFkzMEk2WDh3Y2JmM3dDUzJYekFaWk1DbkHSAacBQVVfeXFMUGhlMzZpel9WazFtWHJfU2dINk5ZLUYzNTZmRmFLSTQwNkxVT3NJUXFHLW4ybGZTeFRtSko2UVBuRGlvQVBkZ0hYME1VeTJSVnJzNjhmSjQwdEkzMk1YOWM4R2VUbjlQblVjekhJQTFNOE1PUTNfbUt0bjRZWWZnVHgzZExsYXA5WHBJMmhjM2ZMT01rMGtET3ZDN3hkc05ETEt3UzI3dlk?oc=5",
+      "fuente": "ABC News - Breaking News, Latest News and Videos",
+      "fecha": "2026-12-06T08:42:41.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPZzdYdG5iNnI5b0lKZkk0eGRmRU45RFJYSW9rUDZ3d2pVcGQ0YjVLYlB0a2NBaTl4OUdHQ3dWdFJPUUxJaXlFX0lYV2pjQXZHUzVnUFhEVWZHWXY3MjgzTmx1QW5VTkZ5WjdFUWhkbXFyQXh1WFZGUl9SV1dtTmkxMWROQnRoTHVMRFkzMEk2WDh3Y2JmM3dDUzJYekFaWk1DbkHSAacBQVVfeX",
+      "idioma": "en"
     },
     {
       "titulo": "Urda: el fin de las obras en la vía pone el foco en los informes de Adif",
@@ -111,6 +119,15 @@
       "fecha": "2026-12-05T15:28:17.000Z",
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTkNldDRuVmVBc1dLWnFNeWpwWTFBM21aQVZhc2I1cndSQU83bE4yR1RBTTJxOUZqdm5PSGQ2dnE2MGZFQXFMSDJzTG1FZ2ZkQzNqLTZsVzJqcExEaFpVbVBqWkFQakNfSk9NLVM1YzdIZDU3bUlpNVd1T0QxNGZZYzRyZmIxcnR0UnAzS1EwUDQ5ekxSSWUzRU1KMWQ1dmZzRWZZeFhPbTV2RE",
+      "idioma": "es"
+    },
+    {
+      "titulo": "El detalle que salvó a reconocida actriz mexicana del accidente de trenes en España",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeEYtcHVJRjNkTi1WZ1dyNFNmU3k2WEJNLThCdDZnaDZIOVExZkdpYThDZjB5bFNPem5nLVJjTTk3TDVLYUU2RVA4eU9HcWV1Qy02WTBENENUVDF4THkzaFN5d2FXU1JKNExRaHJXMXZsM2h6aWhLUHlWQVdYUThRbFhQbzEyREdpQy1IVEJrSDFKNTFCM210MElqUjN0bFhqa3BzOUl5TERVOVNWZWNLSTJPd3NJQjB4LXlXbF9RZTQ?oc=5",
+      "fuente": "Televicentro",
+      "fecha": "2026-12-05T08:00:00.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeEYtcHVJRjNkTi1WZ1dyNFNmU3k2WEJNLThCdDZnaDZIOVExZkdpYThDZjB5bFNPem5nLVJjTTk3TDVLYUU2RVA4eU9HcWV1Qy02WTBENENUVDF4THkzaFN5d2FXU1JKNExRaHJXMXZsM2h6aWhLUHlWQVdYUThRbFhQbzEyREdpQy1IVEJrSDFKNTFCM210MElqUjN0bFhqa3BzOUl5TERVOV",
       "idioma": "es"
     },
     {
@@ -679,23 +696,6 @@
       "fecha": "2026-11-26T16:56:50.000Z",
       "imagen": "https://www.encastillalamancha.es/wp-content/uploads/2026/11/urda-tren-accidente-26-1-1-1200x628.jpg",
       "resumen": "... The post La jueza prorroga el secreto del sumario por el accidente ferroviario de Urda (Toledo) appeared first on ENCLM ."
-    },
-    {
-      "titulo": "La jueza instructora del accidente ferroviario de Urda prorroga hasta el 28 de diciembre el secreto de sumario",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRHJPajZpMC1WMUMxX2VXYWF3bFhVaUxSOTV1eXI4M213TFBZdHNOM1BzR29Ba2w2eDAya1YwNWlPaXkzekM4ZUVKdzdrUE5KVVlEdlFfSWZLS3RyZTFoYUg2NmhzUFVobHluNENkcUZMMDV4TzJlclpKTmNfZnFwaW15TEZwVzVnZWJOc3owT0Q2SGJsRXJBQUFaRDk0RWl6b3M5bHhnMjVXWFBKeTNYdkViVUxHQm9PdlY3b0NsTULSAcYBQVVfeXFMTndleklQcGxtOFFqV0sxOS1PZnRtSWVkNUNZU1FLYlZ4RnZuc01jcDJnZ2cyNGF6ZHM2Q0lIVzU5V2d6QkFkN2dQckJwUDRDUFkwYzcxUkZ2eHpxVVByRkx3YUZBbXdXZjdRTlQ3V3l5Wk11ZE5wcmFCVXJsTjI1NWZvcXk5TnhNa3pjcE5qRXF2V1Z5eGNQb2JRS1Iwb1d6SkZOcjF6dGQ2YlhyZ1A5a3NXR0Q4cW9GWW8tMVpHc1ZleW4weDhB?oc=5",
-      "fuente": "Diario Público",
-      "fecha": "2026-11-26T16:37:45.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRHJPajZpMC1WMUMxX2VXYWF3bFhVaUxSOTV1eXI4M213TFBZdHNOM1BzR29Ba2w2eDAya1YwNWlPaXkzekM4ZUVKdzdrUE5KVVlEdlFfSWZLS3RyZTFoYUg2NmhzUFVobHluNENkcUZMMDV4TzJlclpKTmNfZnFwaW15TEZwVzVnZWJOc3owT0Q2SGJsRXJBQUFaRDk0RWl6b3M5bHhnMjVXWF",
-      "idioma": "es"
-    },
-    {
-      "titulo": "La investigación del accidente ferroviario de Urda seguirá bajo secreto de sumario hasta el 28 de diciembre",
-      "url": "https://www.eldiario.es/castilla-la-mancha/provincias/toledo/investigacion-accidente-ferroviario-urda-seguira-secreto-sumario-28-diciembre_1_13696666.html",
-      "fuente": "eldiario.es",
-      "fecha": "2026-11-26T16:28:17.000Z",
-      "imagen": "https://static.eldiario.es/clip/c36fbbd8-a602-4e3b-97be-d38160993b03_16-9-discover-aspect-ratio_default_0.jpg",
-      "resumen": "La jueza prorroga un mes la medida a petición de la Fiscalía y levanta las restricciones de acceso y grabación de imágenes en la zona del siniestro El Gobierno declara el accidente ferroviario de Urda como emergencia de protección civil para poder activar ayudas La jueza que inst"
     }
   ],
   "videos": [
