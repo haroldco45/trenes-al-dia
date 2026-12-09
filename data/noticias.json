@@ -1,6 +1,15 @@
 {
-  "actualizado": "2026-12-08T17:03:52.213Z",
+  "actualizado": "2026-12-09T02:52:30.280Z",
   "noticias": [
+    {
+      "titulo": "At Least 64 Dead in Collision of High-Speed Trains in Spain",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObmtCeDM1SjgwWUdYRFhyUUIwQ2V0cy1oMnZJU29WTUozS0JxbGswUndUMlQ1cDBDaFBteHRWemhkaTlDNjZpWGNXZzdONkZwaEtGRGYtSnJvbl83WnhYekE4WV91ZWRRN3I2aHRPSkZ5MHZxWVR0NUlDWVo4QkpNQzdYSkFHVHV3akpjMVhsMkFZaEE?oc=5",
+      "fuente": "tovima.com",
+      "fecha": "2026-12-08T16:52:18.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxObmtCeDM1SjgwWUdYRFhyUUIwQ2V0cy1oMnZJU29WTUozS0JxbGswUndUMlQ1cDBDaFBteHRWemhkaTlDNjZpWGNXZzdONkZwaEtGRGYtSnJvbl83WnhYekE4WV91ZWRRN3I2aHRPSkZ5MHZxWVR0NUlDWVo4QkpNQzdYSkFHVHV3akpjMVhsMkFZaEE?oc=5\" target=\"_blank\">At Least",
+      "idioma": "en"
+    },
     {
       "titulo": "El Parlamento Europeo debatirá en marzo sobre la seguridad de los trenes en España después de los accidentes de Adamuz y Urda",
       "url": "https://www.20minutos.es/nacional/parlamento-europeo-debatira-marzo-sobre-seguridad-ferroviaria-espana-tras-los-accidentes-adamuz-urda_7070703_0.html",
@@ -34,6 +43,15 @@
       "fecha": "2026-12-07T08:51:04.000Z",
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWERPbnFZWV9aZEhZQWNwVmZEUU1kdFhTR0JFOC0xYkJua0F4eGcybUxXWFN0LTRhZWFmM2VUZUdTOWxnRTJsZ0ZYWkdraTJmblBOQ0pLNFg4cEQxWDNKc3ByTFhsT0pISkN6RUFSelhpRTFHUWRidk9Jb2Z4Q0o4Ujk3OUwzR00wVHc3WEdvR1dCNFpoSjF2dkQ2Z0hFWTdjSjl4WjQ1UHFpM2",
+      "idioma": "es"
+    },
+    {
+      "titulo": "El detalle que salvó a reconocida actriz mexicana del accidente de trenes en España",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeEYtcHVJRjNkTi1WZ1dyNFNmU3k2WEJNLThCdDZnaDZIOVExZkdpYThDZjB5bFNPem5nLVJjTTk3TDVLYUU2RVA4eU9HcWV1Qy02WTBENENUVDF4THkzaFN5d2FXU1JKNExRaHJXMXZsM2h6aWhLUHlWQVdYUThRbFhQbzEyREdpQy1IVEJrSDFKNTFCM210MElqUjN0bFhqa3BzOUl5TERVOVNWZWNLSTJPd3NJQjB4LXlXbF9RZTQ?oc=5",
+      "fuente": "Televicentro",
+      "fecha": "2026-12-06T19:18:00.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeEYtcHVJRjNkTi1WZ1dyNFNmU3k2WEJNLThCdDZnaDZIOVExZkdpYThDZjB5bFNPem5nLVJjTTk3TDVLYUU2RVA4eU9HcWV1Qy02WTBENENUVDF4THkzaFN5d2FXU1JKNExRaHJXMXZsM2h6aWhLUHlWQVdYUThRbFhQbzEyREdpQy1IVEJrSDFKNTFCM210MElqUjN0bFhqa3BzOUl5TERVOV",
       "idioma": "es"
     },
     {
@@ -114,20 +132,11 @@
     },
     {
       "titulo": "Ayuso lleva la Navidad de Madrid a Urda para agradecer su respuesta tras el accidente de tren: \"Vuestro dolor es de todos\"",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTkNldDRuVmVBc1dLWnFNeWpwWTFBM21aQVZhc2I1cndSQU83bE4yR1RBTTJxOUZqdm5PSGQ2dnE2MGZFQXFMSDJzTG1FZ2ZkQzNqLTZsVzJqcExEaFpVbVBqWkFQakNfSk9NLVM1YzdIZDU3bUlpNVd1T0QxNGZZYzRyZmIxcnR0UnAzS1EwUDQ5ekxSSWUzRU1KMWQ1dmZzRWZZeFhPbTV2REh4UTdlYm9wRE93d0hsUzlIMnZ4QmdodHdhb2FJSmNOVmhOUDQ2N3FNNVBqR1VrZU80ODJpTV8weFE1WUR1Ylh5a3lhS0wyRDVuQXpQdTdCODnSAYICQVVfeXFMTnNBeDZyMlF4eUxBMGJRVDFlNTFRRXZwWE1ZblFzT1NDT1dnX3JVLWsxTXMwNFJNOFJGd2VMRUp0X3U1SGx1aWlNekd4bk93aGJNY3gwb094ZXZ3a2Z4R01BZ2lubEZWVU1XNHdKOG9DVjFWd0xlV0l2VUE5STNqcmQ2NzN0ejdoU2hHYVg4YzlKV0lTbXE5cmQxTFNlWEUtSVhVQjJmQ195YllXa0YzTUkxT2tIdVhBQzZsdktfQ3Q0SXUtTW42Zl9oRE9tWC1KYUh2N3dvVUNSWXFhZ1oyZzVKOEV3V2Z1V1F0YUNjaFdsakJFVnFzeG9nOU9VNXFialR3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTkNldDRuVmVBc1dLWnFNeWpwWTFBM21aQVZhc2I1cndSQU83bE4yR1RBTTJxOUZqdm5PSGQ2dnE2MGZFQXFMSDJzTG1FZ2ZkQzNqLTZsVzJqcExEaFpVbVBqWkFQakNfSk9NLVM1YzdIZDU3bUlpNVd1T0QxNGZZYzRyZmIxcnR0UnAzS1EwUDQ5ekxSSWUzRU1KMWQ1dmZzRWZZeFhPbTV2REh4UTdlYm9wRE93d0hsUzlIMnZ4QmdodHdhb2FJSmNOVmhOUDQ2N3FNNVBqR1VrZU80ODJpTV8weFE1WUR1Ylh5a3lhS0wyRDVuQXpQdTdCODk?oc=5",
       "fuente": "El Español",
       "fecha": "2026-12-05T15:28:17.000Z",
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTkNldDRuVmVBc1dLWnFNeWpwWTFBM21aQVZhc2I1cndSQU83bE4yR1RBTTJxOUZqdm5PSGQ2dnE2MGZFQXFMSDJzTG1FZ2ZkQzNqLTZsVzJqcExEaFpVbVBqWkFQakNfSk9NLVM1YzdIZDU3bUlpNVd1T0QxNGZZYzRyZmIxcnR0UnAzS1EwUDQ5ekxSSWUzRU1KMWQ1dmZzRWZZeFhPbTV2RE",
-      "idioma": "es"
-    },
-    {
-      "titulo": "El detalle que salvó a reconocida actriz mexicana del accidente de trenes en España",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeEYtcHVJRjNkTi1WZ1dyNFNmU3k2WEJNLThCdDZnaDZIOVExZkdpYThDZjB5bFNPem5nLVJjTTk3TDVLYUU2RVA4eU9HcWV1Qy02WTBENENUVDF4THkzaFN5d2FXU1JKNExRaHJXMXZsM2h6aWhLUHlWQVdYUThRbFhQbzEyREdpQy1IVEJrSDFKNTFCM210MElqUjN0bFhqa3BzOUl5TERVOVNWZWNLSTJPd3NJQjB4LXlXbF9RZTQ?oc=5",
-      "fuente": "Televicentro",
-      "fecha": "2026-12-05T08:00:00.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeEYtcHVJRjNkTi1WZ1dyNFNmU3k2WEJNLThCdDZnaDZIOVExZkdpYThDZjB5bFNPem5nLVJjTTk3TDVLYUU2RVA4eU9HcWV1Qy02WTBENENUVDF4THkzaFN5d2FXU1JKNExRaHJXMXZsM2h6aWhLUHlWQVdYUThRbFhQbzEyREdpQy1IVEJrSDFKNTFCM210MElqUjN0bFhqa3BzOUl5TERVOV",
       "idioma": "es"
     },
     {
@@ -688,14 +697,6 @@
       "fecha": "2026-11-26T17:43:54.000Z",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gente/2026/11/27/pedro-sanchez-infancia-kVqD-U40512862959rz-1200x840@diario_abc.jpg",
       "resumen": "Desde que anunciara el adelanto electoral en octubre tras la falta de apoyos para aprobar los decretos Maricarmen, Pedro Sánchez no ha dejado de estar en el foco de la polémica: la crisis de la vivienda, el accidente de tren de Urda , los casos de corrupción en el PSOE y las caus"
-    },
-    {
-      "titulo": "La jueza prorroga el secreto del sumario por el accidente ferroviario de Urda (Toledo)",
-      "url": "https://www.encastillalamancha.es/justicia-y-tribunales-cat/la-jueza-prorroga-el-secreto-del-sumario-por-el-accidente-ferroviario-de-urda-toledo/",
-      "fuente": "encastillalamancha",
-      "fecha": "2026-11-26T16:56:50.000Z",
-      "imagen": "https://www.encastillalamancha.es/wp-content/uploads/2026/11/urda-tren-accidente-26-1-1-1200x628.jpg",
-      "resumen": "... The post La jueza prorroga el secreto del sumario por el accidente ferroviario de Urda (Toledo) appeared first on ENCLM ."
     }
   ],
   "videos": [
