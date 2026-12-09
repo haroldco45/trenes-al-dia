@@ -1,6 +1,31 @@
 {
-  "actualizado": "2026-12-09T02:52:30.280Z",
+  "actualizado": "2026-12-09T16:18:29.314Z",
   "noticias": [
+    {
+      "titulo": "Polémica por un belén en Granada que recrea los accidentes de tren de Adamuz y Urda",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNjJ1Sk52amhhRGhnY05TVVNEVl9yRVJvdU5BRi01Zm5iOVV3ZGNQM3ZXd0YxeDNGS3hFTU93QXZJR3VlNVVhMGdBMV9rb1l4dGZOTTQwTHhwWXRFekJaMFJUZGFGakNQclZnV0NBSXFJTGw5SG5ualBrNVBLQVFSQVdrd2s4Rl9yNE5SM2RKOG9yUjZRWEc0d2RWbVVmYWVVYWRGLVQ3ODlGYUFE?oc=5",
+      "fuente": "El Confidencial",
+      "fecha": "2026-12-09T15:41:00.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNNjJ1Sk52amhhRGhnY05TVVNEVl9yRVJvdU5BRi01Zm5iOVV3ZGNQM3ZXd0YxeDNGS3hFTU93QXZJR3VlNVVhMGdBMV9rb1l4dGZOTTQwTHhwWXRFekJaMFJUZGFGakNQclZnV0NBSXFJTGw5SG5ualBrNVBLQVFSQVdrd2s4Rl9yNE5SM2RKOG9yUjZRWEc0d2RWbVVmYWVVYWRGLVQ3ODlGYU",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Andalucía sigue esperando al AVE de Madrid y las operadoras retrasan otra vez la venta de billetes",
+      "url": "https://www.lavanguardia.com/local/andalucia/20261209/11703875/andalucia-sigue-esperando-ave-madrid-operadoras-retrasan-vez-venta-billetes.html",
+      "fuente": "La Vanguardia",
+      "fecha": "2026-12-09T11:27:48.000Z",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2025/08/04/6890ed1768f50.r_d.1817-1994-0.jpeg",
+      "resumen": "Renfe, Iryo y Ouigo aplazan cuatro días más la disponibilidad de plazas, mientras Adif sigue sin confirmar cuándo reabrirá una línea cortada desde el accidente de Urda"
+    },
+    {
+      "titulo": "El Gobierno de Ayuso gasta 13.300 euros en regalar un manto a la Virgen del Pilar para agradecerle su \"intercesión\"",
+      "url": "https://www.eldiario.es/madrid/somos/gobierno-ayuso-gasta-13-300-euros-regalar-manto-virgen-pilar-agradecerle-intercesion_1_13723331.html",
+      "fuente": "eldiario.es",
+      "fecha": "2026-12-09T09:33:43.000Z",
+      "imagen": "https://static.eldiario.es/clip/a15887af-231f-4608-bfd6-84efef22927e_16-9-discover-aspect-ratio_default_0.jpg",
+      "resumen": "La presidenta entregará el viernes este regalo católico para reflejar \"el cariño y la gratitud de los madrileños\" y \"el deseo de que, bajo su amparo, la región siga siendo libre y próspera\" Ayuso se cuela en la Navidad de Urda tras la tragedia ferroviaria, que ya tenía sus propia"
+    },
     {
       "titulo": "At Least 64 Dead in Collision of High-Speed Trains in Spain",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObmtCeDM1SjgwWUdYRFhyUUIwQ2V0cy1oMnZJU29WTUozS0JxbGswUndUMlQ1cDBDaFBteHRWemhkaTlDNjZpWGNXZzdONkZwaEtGRGYtSnJvbl83WnhYekE4WV91ZWRRN3I2aHRPSkZ5MHZxWVR0NUlDWVo4QkpNQzdYSkFHVHV3akpjMVhsMkFZaEE?oc=5",
@@ -17,6 +42,15 @@
       "fecha": "2026-12-08T08:18:12.000Z",
       "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/02/6ae8a13cf16dc3-08860378.jpeg",
       "resumen": "La Fiscalía Europea mantiene abiertas dos investigaciones sobre posibles fraudes en los fondos utilizados para el mantenimiento de las vías en las zonas de los accidentes."
+    },
+    {
+      "titulo": "El Gobierno prevé reabrir antes de Navidad la línea de AVE Madrid-Andalucía tras el accidente de Urda",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQeFAxaUJTbmhWVXBrNWItN1B4cHNXcXdBVnVOMVJRaGowY3lUX3BWeWRWc1EzX2o4VTI1dWNJdDNKLWc2S1NyaWFHQkRvLWhtNEc1SWp6eWJtbWk0bFJWb2xoZ3BGSXVXMlpTSHN3ZFB2eGJyM1FkeTAwUDdNb1NKaHpISEtYNDVhMVV4WmRteDVlTHhnc1ppcnRQRDlTWkluWlMtRUhab3lvREVxbElTYjFSUDNHQXBaVXZBQUY3UEZFaTYybjZpLURMZWNWeGx4Z2ZpNFFDaksxa2tERjZUYzd0b9IB6AFBVV95cUxPTExyLVBFaUJXeUNLVmtQbnE2Q0lXNVJJRFd2WW1pa1JlYnFKcVJKazQ1dXFNSk1rc2ZjRXFSRFkyUEo5Xzg1NW8tOEpXU0NhelRYX084QjZMZmNSLWE0cXNxZjU5OVRTd0xicXdCaVZkQlZkRUdVd18wcGxKZFA3NG00X01aVDhYQko4aU41ZmJ0QVFHTFB2SF9RZ1QwMWxGSWV3SEVKM3JRS19MTEw1TkdnRGlJbkxvR3FaSVc1WEZoTDJ2bjY3YzdIUTRmd0tGcUtNZlhwMEhpc3BQNTdyWkxzcDBWUHlo?oc=5",
+      "fuente": "elDiario.es",
+      "fecha": "2026-12-07T16:35:45.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxQeFAxaUJTbmhWVXBrNWItN1B4cHNXcXdBVnVOMVJRaGowY3lUX3BWeWRWc1EzX2o4VTI1dWNJdDNKLWc2S1NyaWFHQkRvLWhtNEc1SWp6eWJtbWk0bFJWb2xoZ3BGSXVXMlpTSHN3ZFB2eGJyM1FkeTAwUDdNb1NKaHpISEtYNDVhMVV4WmRteDVlTHhnc1ppcnRQRDlTWkluWlMtRUhab3lvRE",
+      "idioma": "es"
     },
     {
       "titulo": "El turismo de Ciudad Real se hunde un 68 % por el cierre del AVE Madrid-Andalucía tras el accidente de Urda",
@@ -132,7 +166,7 @@
     },
     {
       "titulo": "Ayuso lleva la Navidad de Madrid a Urda para agradecer su respuesta tras el accidente de tren: \"Vuestro dolor es de todos\"",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTkNldDRuVmVBc1dLWnFNeWpwWTFBM21aQVZhc2I1cndSQU83bE4yR1RBTTJxOUZqdm5PSGQ2dnE2MGZFQXFMSDJzTG1FZ2ZkQzNqLTZsVzJqcExEaFpVbVBqWkFQakNfSk9NLVM1YzdIZDU3bUlpNVd1T0QxNGZZYzRyZmIxcnR0UnAzS1EwUDQ5ekxSSWUzRU1KMWQ1dmZzRWZZeFhPbTV2REh4UTdlYm9wRE93d0hsUzlIMnZ4QmdodHdhb2FJSmNOVmhOUDQ2N3FNNVBqR1VrZU80ODJpTV8weFE1WUR1Ylh5a3lhS0wyRDVuQXpQdTdCODk?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTkNldDRuVmVBc1dLWnFNeWpwWTFBM21aQVZhc2I1cndSQU83bE4yR1RBTTJxOUZqdm5PSGQ2dnE2MGZFQXFMSDJzTG1FZ2ZkQzNqLTZsVzJqcExEaFpVbVBqWkFQakNfSk9NLVM1YzdIZDU3bUlpNVd1T0QxNGZZYzRyZmIxcnR0UnAzS1EwUDQ5ekxSSWUzRU1KMWQ1dmZzRWZZeFhPbTV2REh4UTdlYm9wRE93d0hsUzlIMnZ4QmdodHdhb2FJSmNOVmhOUDQ2N3FNNVBqR1VrZU80ODJpTV8weFE1WUR1Ylh5a3lhS0wyRDVuQXpQdTdCODnSAYICQVVfeXFMTnNBeDZyMlF4eUxBMGJRVDFlNTFRRXZwWE1ZblFzT1NDT1dnX3JVLWsxTXMwNFJNOFJGd2VMRUp0X3U1SGx1aWlNekd4bk93aGJNY3gwb094ZXZ3a2Z4R01BZ2lubEZWVU1XNHdKOG9DVjFWd0xlV0l2VUE5STNqcmQ2NzN0ejdoU2hHYVg4YzlKV0lTbXE5cmQxTFNlWEUtSVhVQjJmQ195YllXa0YzTUkxT2tIdVhBQzZsdktfQ3Q0SXUtTW42Zl9oRE9tWC1KYUh2N3dvVUNSWXFhZ1oyZzVKOEV3V2Z1V1F0YUNjaFdsakJFVnFzeG9nOU9VNXFialR3?oc=5",
       "fuente": "El Español",
       "fecha": "2026-12-05T15:28:17.000Z",
       "imagen": "",
@@ -663,40 +697,6 @@
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTjFzZldfVUFQcV9XamFhMnAtNXR3cDBBVGQyb3FKUmU5dWk3MlBUU1lidC1VSVJEWWJTQ2VmRm9rVjg0azRUVjBtMjJxUUkzYjJpNWNoN1pfN0c1UUtGWndKclF5MlFSMGV1X0pzQXJ5MDBVS21Ba0RvV2ZPNTlZcWx4d0tBbVNBNDBxcDhDWm5LTUJORThpU3ZJY2pNODVJWGFjQzB0XzFUdU",
       "idioma": "en"
-    },
-    {
-      "titulo": "Un mes después, Urda sigue “abrazando” a las 69 víctimas de la tragedia ferroviaria",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUVUwM2dyTzV5N2U4WGVMMmRfXzQ4ZnNmMGtCRElCem01UU8yMWFvakJaTGYwQWYwMld0N2p4QXhHeldmVHgxWmp6Nk9iQlFwZmttekRRNmoxdDZHaFpPTnNLdElpVndpdUJKUW9ZNld2Q0xsZE5HRGN1RS1pSGp5LW0zRzFLTjNoQTZtVWlDU1JTTElMME1RTGtoTVpFSm9YcUlVeEEtWGxpQnR4OFJfeldpVmZ3UVI3d21qVE1zNTV2UFZ1SnZUYmtocWVlMGNfSl9EcDk1cmdlQdIB3wFBVV95cUxPRkt4TlJ6djRfZWxrUnYyQUxQckxITEhPbmltWlFIT0NhQ2VCenV4SUdLRThGN2sxS184SlJ4bnVOR0RYTHJZN0VVWHpadUlSNVU5cFpnY1NBWkZqZU5kR2s4b29handsSG5mRlVXOFFpLTNoN1JkZzdMdjU0SjlFbVhTTHpWY3JXYTZKdWpzNVA3V1Zzdk5DZHJYREo5UXlfRkRaZmlNa3JLN0Y2RGVhRVdsYUZVUndQcWplbkdMbjZJZF90SGVzLVhTRk1QUWc3emdqVzhhX3FqaEZsN1Iw?oc=5",
-      "fuente": "elDiario.es",
-      "fecha": "2026-11-27T19:09:10.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUVUwM2dyTzV5N2U4WGVMMmRfXzQ4ZnNmMGtCRElCem01UU8yMWFvakJaTGYwQWYwMld0N2p4QXhHeldmVHgxWmp6Nk9iQlFwZmttekRRNmoxdDZHaFpPTnNLdElpVndpdUJKUW9ZNld2Q0xsZE5HRGN1RS1pSGp5LW0zRzFLTjNoQTZtVWlDU1JTTElMME1RTGtoTVpFSm9YcUlVeEEtWGxpQn",
-      "idioma": "es"
-    },
-    {
-      "titulo": "El alcalde de Urda explica por qué no habrá homenajes públicos a un mes del trágico accidente de tren",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNbjJ3RElKQUg5ZnFpUzRRdDNKb2F3SXB0TGZPdXo0S1A5ekMxV1cwUzRTXzhHSk45UTNZQ3ZfT0hfaGhXMlVpTEwya2labnNNbm1BX3E3b1dYSGNwMmJHb0hUbVA1ZHF6SDFIU3pGekFMVm1XU1dkSy1tWTNIdzRyMkt2d1ZrVHZaVnpsejlIQ3FLdG55Q2FfUmljOHNZb1duel9iVm92SXFpVHhrelNSWlpoQTBPQ2JSTkgwYTlUMjFwcVdTRFdZc3M5QS1zdmNwVWxmMkV1aV9YODgxRzN1ZXZpZVUzYUhNalg3ZEZ5UTZBUGtRYzgybk5sWHZnOGwzTS1PZWF6cTRQd9IBjwJBVV95cUxOc0ZlWFVYbUdNSjkwcTRUYXM5MFc2THo4bHA1WWFzZlNqY1Vmd3FlNDA5NjNqeEJ4OVoxeWdCU0pwUnhmYW9ubTQ5dnpBUkxJZnU1SlVJNDcxekVheDZQREw3eGp1UHBoaUc3NE80My1ZYW1JTGMxT2p1aGkwWDJkTnlaVktyRTQzUWRuTkRJdl9EOVZQcVFOLWJuYmc2cEN0TC1FWEZFd3NsV3ZBZXZuXzhnQ28xbkpwZVQ4WDJfUXZEUHMtOTI1ejVCWndXQmxBMlhOLV96a0NaMGxScGxNX2JCNWFlZkl6R1NQVktjSXZxdkE0RjE5R2F1anF4bnpwNEV0NXlhM1VXbGpTOXln?oc=5",
-      "fuente": "COPE",
-      "fecha": "2026-11-27T10:25:17.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiigJBVV95cUxNbjJ3RElKQUg5ZnFpUzRRdDNKb2F3SXB0TGZPdXo0S1A5ekMxV1cwUzRTXzhHSk45UTNZQ3ZfT0hfaGhXMlVpTEwya2labnNNbm1BX3E3b1dYSGNwMmJHb0hUbVA1ZHF6SDFIU3pGekFMVm1XU1dkSy1tWTNIdzRyMkt2d1ZrVHZaVnpsejlIQ3FLdG55Q2FfUmljOHNZb1duel9iVm92SXFpVH",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Sánchez enmienda a Sánchez y se redime en el 'reality' del debate a cuatro: choque, \"motosierra\", \"aticazo\" de Ayuso y guiño a Colau",
-      "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/27/6b08bbfffdddffd0068b45a3.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-11-26T23:13:09.000Z",
-      "imagen": "http://secure-uk.imrworldwide.com/cgi-bin/m?cid=es-widgetueditorial&cg=rss-elmundo&ci=es-widgetueditorial&si=http://www.elmundo.es/rss/index.xml",
-      "resumen": "Cambia su puesta en escena y frente a asuntos incómodos como los trenes o la corrupción desgasta a Feijóo con la negativa de Abascal a condenar la violencia machista. Lo usa para pedir el voto femenino Leer"
-    },
-    {
-      "titulo": "Pedro Sánchez, sobre su infancia: «Yo fui un penalti. Mi madre tenía 18 años y mi padre 20. Se casaron ya embarazada ella»",
-      "url": "https://www.abc.es/gente/pedro-sanchez-sobre-infancia-penalti-madre-anos-20261126161845-nt.html",
-      "fuente": "ABC",
-      "fecha": "2026-11-26T17:43:54.000Z",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/gente/2026/11/27/pedro-sanchez-infancia-kVqD-U40512862959rz-1200x840@diario_abc.jpg",
-      "resumen": "Desde que anunciara el adelanto electoral en octubre tras la falta de apoyos para aprobar los decretos Maricarmen, Pedro Sánchez no ha dejado de estar en el foco de la polémica: la crisis de la vivienda, el accidente de tren de Urda , los casos de corrupción en el PSOE y las caus"
     }
   ],
   "videos": [
