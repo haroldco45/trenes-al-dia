@@ -1,6 +1,49 @@
 {
-  "actualizado": "2026-12-10T06:23:53.515Z",
+  "actualizado": "2026-12-10T23:23:09.210Z",
   "noticias": [
+    {
+      "titulo": "Un ave causó el accidente de helicóptero donde murió una familia española en Nueva York",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/10/un-ave-causo-el-accidente-de-helicoptero-donde-murio-una-familia-espanola-en-nueva-york/",
+      "fuente": "Infobae",
+      "fecha": "2026-12-10T22:33:15.000Z",
+      "imagen": "https://www.infobae.com/assets/images/logos/fallback-promo-image-1200x630.png",
+      "resumen": ""
+    },
+    {
+      "titulo": "Un superviviente del accidente de trenes de Urda afronta su primera Navidad con miedo: \"En un abrir y cerrar de ojos te has ido\"",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYjRCZ2dnLTFqWkFKVk1lZnBzelg4azJHTFREbG9kbUh2MlZULXpOWUFaQWgyOHlSOEZPM3NWQTlDNmx4Q3MtRE5nNlZqeHdRSW9NZ3NwaEhMQ2VaVjY5azBLQThUNDhxbkYyWUt6NjdkWU41Q1RtZ3pTdXpTSjNuQ1dhVUtRNzYzeUJRNzROclFHakpfblBNaGlIS3FxdkZWRHhiemxlaWvSAagBQVVfeXFMUExFSER2MEJSMHRfQXBDeWREQkp0dlItMXRMeGx5b3pWd28xeWYySTJKb2RicWNzUTRsY2xQU2x0dWFRQXFack5RY2VKa2RVd0hueEhLMF9jUWNFaV96N2thZnVGYVRFT1lmZGRnSlFUQ0VxTUo2UE5ad01NODJ5S2JHZjVlWWNidVZRU0pXV05xd0Z4STVDMzB4QWtGeVV1UEVWLXdualNW?oc=5",
+      "fuente": "El Periódico de España",
+      "fecha": "2026-12-10T21:00:19.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYjRCZ2dnLTFqWkFKVk1lZnBzelg4azJHTFREbG9kbUh2MlZULXpOWUFaQWgyOHlSOEZPM3NWQTlDNmx4Q3MtRE5nNlZqeHdRSW9NZ3NwaEhMQ2VaVjY5azBLQThUNDhxbkYyWUt6NjdkWU41Q1RtZ3pTdXpTSjNuQ1dhVUtRNzYzeUJRNzROclFHakpfblBNaGlIS3FxdkZWRHhiemxlaWvSAa",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Adif aprovecha las obras en Urda para la revisión de la línea entre Madrid y Sevilla con sensores de anomalías en los trenes y mayores controles de vía",
+      "url": "https://www.20minutos.es/nacional/adif-aprovecha-obra-urda-para-revisar-toda-linea-madrid-sevilla-mas-controles-via-sensores-anomalias-los-trenes_7071956_0.html",
+      "fuente": "20minutos",
+      "fecha": "2026-12-10T18:46:51.000Z",
+      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/02/17/699447de6a5303-63905369.jpeg",
+      "resumen": "Adif informa a CCOO del estado de los trabajos para reabrir el corredor, todavía sin fecha. Cuando lo haga, será con un refuerzo de la seguridad ante caídas del LZB o del ERTMS e incorporará progresivamente sistemas de detección de anomalías en las vías que estarán en toda la red"
+    },
+    {
+      "titulo": "Adif autoriza pruebas sin pasajeros en vía de accidente Urda",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aQnpPRDYtdTZEV2xmVXNLUDBpZkhCWF9JUmljaXRHUHg5ZlhISVQ5SkVueGlYOGM1T01Xbklud29ZLWZHQmhiTDZrQndnbkVicFJaNC1yVmVNTzdvYUV4X0ZXbXRkUTZvdFNmRnhMY21WbGJrdlE?oc=5",
+      "fuente": "www.elinformador.es",
+      "fecha": "2026-12-10T08:30:56.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5aQnpPRDYtdTZEV2xmVXNLUDBpZkhCWF9JUmljaXRHUHg5ZlhISVQ5SkVueGlYOGM1T01Xbklud29ZLWZHQmhiTDZrQndnbkVicFJaNC1yVmVNTzdvYUV4X0ZXbXRkUTZvdFNmRnhMY21WbGJrdlE?oc=5\" target=\"_blank\">Adif autoriza pruebas sin pasajeros en vía de ac",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Why Does Spain Keep Having Deadly Rail Accidents?",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSkVLRjluR1hYVElmLUVGNVd5bmRXTjBETjFqSkJZbkFIWjJYR0tLbHhwWk1PeE11bUZKS3pVUkxGQm9WcXVLb19tVkJWM3pJdGIyTjJYTXQxVGRUN0VGY2R3bVpISjdxRmd1YTRaSFlFWjhIekFqUWpYdDQ4YW95TFJ3?oc=5",
+      "fuente": "tovima.com",
+      "fecha": "2026-12-10T07:37:26.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNSkVLRjluR1hYVElmLUVGNVd5bmRXTjBETjFqSkJZbkFIWjJYR0tLbHhwWk1PeE11bUZKS3pVUkxGQm9WcXVLb19tVkJWM3pJdGIyTjJYTXQxVGRUN0VGY2R3bVpISjdxRmd1YTRaSFlFWjhIekFqUWpYdDQ4YW95TFJ3?oc=5\" target=\"_blank\">Why Does Spain Keep Having Dead",
+      "idioma": "en"
+    },
     {
       "titulo": "Adif audita todo el corredor de alta velocidad Madrid-Andalucía antes de su reapertura",
       "url": "https://elpais.com/economia/2026-12-10/adif-audita-todo-el-corredor-de-alta-velocidad-madrid-andalucia-antes-de-su-reapertura.html",
@@ -72,11 +115,11 @@
     },
     {
       "titulo": "Adif ofrece a las operadoras la vía reparada de Urda para realizar pruebas antes de reabrir la línea Madrid-Andalucía",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNU1o1TkRrQXJmMGRhc3A1M0dvLTFqMGpWVFBwY1lwMlpDWWEwa0RUMWlGRkxWV3BrenZtVUNMdmphci1vZ3l2RnYyNUZMWjZCN1YyT0RuWktQcEFyajNyYVNrQV9QUi1FRy1ra2hESXp3VlpLR3Vvd01aVG9GR3BCX0JlNFh4SVV3ZW1SQ3VTQVlyYWVLWHowRi1n0gGfAUFVX3lxTE80T1RwNVRmUGNBb1RDQzFGVW41STg1dzMwSlIzcDBTZ1l6ck00YXQxdy1KSkRLV21Ia1Bad254OHZtSkg5UlMyUUYtMGtpbHZlQVpWMlBHOXRCeWZrWldpaHFfaWNiVUQ5OEVJY0xqWm1BVkV1Vm5mTWxtSGsxTWpDYWpPMHdnbVBjODVWc0ViYnA2NlpVZFpxZ2JuXzZGQQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVDBpUFMyQUpmU2JURUQ2STBLZTA3WEZxMTNPeUtXLWNjUkdFaWNwMl9MeHV2TTZYazFHVE9weGNmTFZuTk9IM3BNcUxINDBIQ2pRYjVranVpSDYtMUk3c2pWTTlCc1hDaW5wNXB2d0FUSFVtNWV6bjcwMkV0UkVBeW5vbjAzSkFHcVRIX2Q2bXgwTXU2bFNXb3l30gGfAUFVX3lxTE11cEpIdXlLSzdpZzVvbHBZeWN5RFdYWF9BRXhFYjNuRl9YdjM4V1dKSDJ4OU52TUJwS1VIM3luRmRCLTkyRnd0bjBxNnpBWjIxTV9uamVxS1VXMXdEYmpFdHczSHlERzdEZjN4cGdnWHhBYXVLeGNmbjVuaFExdjJxbUg1d2s2YVhhREFjXzlNZ1YyR2RyQUhhRHoxRm5FTQ?oc=5",
       "fuente": "Telemadrid",
       "fecha": "2026-12-09T18:19:00.000Z",
       "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNU1o1TkRrQXJmMGRhc3A1M0dvLTFqMGpWVFBwY1lwMlpDWWEwa0RUMWlGRkxWV3BrenZtVUNMdmphci1vZ3l2RnYyNUZMWjZCN1YyT0RuWktQcEFyajNyYVNrQV9QUi1FRy1ra2hESXp3VlpLR3Vvd01aVG9GR3BCX0JlNFh4SVV3ZW1SQ3VTQVlyYWVLWHowRi1n0gGfAUFVX3lxTE80T1RwNV",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQVDBpUFMyQUpmU2JURUQ2STBLZTA3WEZxMTNPeUtXLWNjUkdFaWNwMl9MeHV2TTZYazFHVE9weGNmTFZuTk9IM3BNcUxINDBIQ2pRYjVranVpSDYtMUk3c2pWTTlCc1hDaW5wNXB2d0FUSFVtNWV6bjcwMkV0UkVBeW5vbjAzSkFHcVRIX2Q2bXgwTXU2bFNXb3l30gGfAUFVX3lxTE11cEpIdX",
       "idioma": "es"
     },
     {
@@ -186,7 +229,7 @@
     },
     {
       "titulo": "El Gobierno prevé abrir antes de Navidad la línea de AVE Madrid-Sevilla afectada por el accidente de Urda",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWERPbnFZWV9aZEhZQWNwVmZEUU1kdFhTR0JFOC0xYkJua0F4eGcybUxXWFN0LTRhZWFmM2VUZUdTOWxnRTJsZ0ZYWkdraTJmblBOQ0pLNFg4cEQxWDNKc3ByTFhsT0pISkN6RUFSelhpRTFHUWRidk9Jb2Z4Q0o4Ujk3OUwzR00wVHc3WEdvR1dCNFpoSjF2dkQ2Z0hFWTdjSjl4WjQ1UHFpM2RhdnNKTW1BS3I4TW9ZUEx2bjFsX2lTaVJUQ0Z5aQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWERPbnFZWV9aZEhZQWNwVmZEUU1kdFhTR0JFOC0xYkJua0F4eGcybUxXWFN0LTRhZWFmM2VUZUdTOWxnRTJsZ0ZYWkdraTJmblBOQ0pLNFg4cEQxWDNKc3ByTFhsT0pISkN6RUFSelhpRTFHUWRidk9Jb2Z4Q0o4Ujk3OUwzR00wVHc3WEdvR1dCNFpoSjF2dkQ2Z0hFWTdjSjl4WjQ1UHFpM2RhdnNKTW1BS3I4TW9ZUEx2bjFsX2lTaVJUQ0Z5adIBzgFBVV95cUxPODZyaUhIdjBiZFdqdFV5MnVmakxuekFzOXlla2tqcU1xS2tqYzVYakxwVWF2cXo1NklsbzA2YWh5ak52NUROSXFJS1FPelRYWVdNUDZfU1ZjYzBHeVB2Ump2REpBemZRTjczSkJsRm9oYnZjMldfdFhGbmxmcVhlSmpEY1l0MFlBWjE1bVRNdkVvTks0YllsU0Z1RTc3b3lwd2NodWtxYWtZQndHWmJhcTFlOUdWQ0VLaHpobkVDT2lLdS1iMXQzRmVDcDlnUQ?oc=5",
       "fuente": "Diari de Tarragona",
       "fecha": "2026-12-07T08:51:04.000Z",
       "imagen": "",
@@ -655,48 +698,6 @@
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQkZNRG9BLTY1ZG9yUkc0M2VfQ19uNEZ0RVpNUWJzMFlOMHNJXzNIYmVUS2hWT0xHQVpuVjNNc2Yzd0ZCRkFTZ0pDNk9DLUx2eWhEUEp6aGhqQUY3VUNYT0YzSWJvdGZHY3B1OHBKOER1YVY3cUswOFNPdnpVc0V2MnliRjN6Tkd1ZExnWXI1QUNCb0NYZjRwb0xfc1JMY2xyWWRKRG94M25PNn",
       "idioma": "es"
-    },
-    {
-      "titulo": "Sin AVE entre Madrid y Andalucía para el puente de diciembre tras el accidente de Urda",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdzZzLWVyLVNCUWxtZzROdDV5NGxMT3VtUHlfbkltMTh2S0lLTFBhSEtlMFBNOTB3Rkk2dENCQ3pLVXJTcnd3ZWRDUUFiV0dRV1A3aUFvR2w1NWY1cVBtcXZuY2xjS25GSS1wdGRjQ2pwdkdycURqbU5zZFotZF82WHE1WUVrSmdpOEhHMGEybzNWREtuTkplVS02aEpVa29wNF9LTVg0NDNzMmdmTDh3dWJMTno3VldIRmRMcGp4dnZlWEpLRkVMNk5CLW5EZU5oZzRyS29INEhSdHE1NWVpMTBPVdIB6AFBVV95cUxQaWxVN2ZPWmEzMGEtd2t3M0ptQUdhZ3RkaGZReFp4ZUYwMHRHeVlBNnJOTk1YcVdJaEVNUlVOLUI1MFZkNC1vMXpXc0xtSFRNYUQxeVV1WVA4a1QxeEdFZlkzdVlOcnBnMEx2Sk5XRV81ZDF1VW9pcEFkWFNzcnplZEd0cnVXM0tLYkRFQktOUUh1Z1l2dWNLUFMwNDRRM3Yyc3ZtU0pyNUNXeWNNc2cyU3l6MW9Qd25TQ29OS3ZFLW5lV3IwX1VjSkRVNVdIdUUxMmZDUzM2TkdGVVlWWjVSMXQwWnRUTW1X?oc=5",
-      "fuente": "El Diario de Madrid",
-      "fecha": "2026-11-29T18:13:33.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdzZzLWVyLVNCUWxtZzROdDV5NGxMT3VtUHlfbkltMTh2S0lLTFBhSEtlMFBNOTB3Rkk2dENCQ3pLVXJTcnd3ZWRDUUFiV0dRV1A3aUFvR2w1NWY1cVBtcXZuY2xjS25GSS1wdGRjQ2pwdkdycURqbU5zZFotZF82WHE1WUVrSmdpOEhHMGEybzNWREtuTkplVS02aEpVa29wNF9LTVg0NDNzMm",
-      "idioma": "es"
-    },
-    {
-      "titulo": "La ayuda de 14.424 euros de la Junta de Andalucía para la viuda, el viudo, los hijos o los padres de cada víctima mortal del choque de trenes de Urda",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZ25yNEFzSzF2dElmU0JhWTRzR1hNdXZ4SExBWlpHV3lBV285Tl9KQi0tdUo5cXUxMjNtRlJaWFdSS3JpOVNpYkliRnFidGpBY2lMVGRWWFN0NUJyc293VGR6NzFHeHZPTGVXdWl5NWV0WmRTZjFuRHZ5a3ZGUmFLX21pMjV4RHFSamJZZVctdW1ud0wtbk1TMm5SQ3lmNHp1Q213QjFpenBuNUFWRDgzd2xlRFBpcVp5MEtqN3ZYb09rb0Y1TlpadmN6bEN3bDVXTk51S01pbU42TnRtdmFfLV9OX0JnRjVsU2NQWDB2aUswNGo1Q1I0?oc=5",
-      "fuente": "El MIRA",
-      "fecha": "2026-11-29T06:04:19.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZ25yNEFzSzF2dElmU0JhWTRzR1hNdXZ4SExBWlpHV3lBV285Tl9KQi0tdUo5cXUxMjNtRlJaWFdSS3JpOVNpYkliRnFidGpBY2lMVGRWWFN0NUJyc293VGR6NzFHeHZPTGVXdWl5NWV0WmRTZjFuRHZ5a3ZGUmFLX21pMjV4RHFSamJZZVctdW1ud0wtbk1TMm5SQ3lmNHp1Q213QjFpenBuNU",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Adif dejó a Urda fuera de la renovación del sistema LZB para ahorrar costes",
-      "url": "https://www.abc.es/espana/adif-dejo-urda-renovacion-sistema-lzb-ahorrar-20261129023430-nt.html",
-      "fuente": "ABC",
-      "fecha": "2026-11-29T03:55:15.000Z",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/11/29/1519524662-Rb4u7t6SFcD6cCxfqJ0dQ7N-1200x840@diario_abc.jpg",
-      "resumen": "Los documentos técnicos de la reforma de la línea Madrid-Sevilla revelan que el diseño inicial de Ineco incluía actuar sobre el sistema LZB en diez dependencias —entre ellas Urda—, mientras que un documento posterior de Adif redujo a solo tres las centrales con actualización de s"
-    },
-    {
-      "titulo": "El Comité de Seguridad de Adif detectó «roturas de carril y deformaciones en la vía» en 2023",
-      "url": "https://www.abc.es/espana/comite-seguridad-adif-detecto-roturas-carril-vias-20261129023421-nt.html",
-      "fuente": "ABC",
-      "fecha": "2026-11-29T01:35:03.000Z",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/11/27/1520493672-RtdjVR474yZUmMAXFRLXHFI-1200x840@diario_abc.jpg",
-      "resumen": "El Consejo de Seguridad de Adif detectó «roturas de carril y deformaciones en las vías» en el año 2023, tres años antes del accidente de Adamuz. El acta del órgano supervisor de accidentes ferroviarios a la que ha tenido acceso en exclusiva ABC está fechada en el mes de diciembre"
-    },
-    {
-      "titulo": "Todos los 'fantasmas' de Sánchez tras ocho años de relevos y destituciones desde Moncloa: del fraude fiscal de Máxim Huerta a los 115 muertos del tren con Puente",
-      "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6afc8acefdddff677e8b459f.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-11-29T00:36:55.000Z",
-      "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958750132839.jpg",
-      "resumen": "Por crisis o por necesidad electoral, el presidente apartó a referentes políticos y 'caras bonitas' Leer"
     }
   ],
   "videos": [
