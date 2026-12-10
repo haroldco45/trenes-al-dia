@@ -1,6 +1,120 @@
 {
-  "actualizado": "2026-12-09T16:18:29.314Z",
+  "actualizado": "2026-12-10T06:23:53.515Z",
   "noticias": [
+    {
+      "titulo": "Adif audita todo el corredor de alta velocidad Madrid-Andalucía antes de su reapertura",
+      "url": "https://elpais.com/economia/2026-12-10/adif-audita-todo-el-corredor-de-alta-velocidad-madrid-andalucia-antes-de-su-reapertura.html",
+      "fuente": "El País",
+      "fecha": "2026-12-10T04:45:00.000Z",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/SWL67YOXA5DJFJXUPGWI3LA7FQ.jpg?auth=d031539d7180d1b90be3619948a18bd33351b0dc85a0a08450ba6ffec1531b6f",
+      "resumen": "Renfe, Iryo y Ouigo reciben permiso para rodar en pruebas por Urda, mientras abren las reservas para viajar a partir del jueves 17 sin tener aún la confirmación de que podrán circular"
+    },
+    {
+      "titulo": "La caja negra del Alvia que impactó con un Iryo en Adamuz descarta fallos en el tren",
+      "url": "https://www.lavanguardia.com/vida/20261209/11704434/caja-negra-alvia-impacto-iryo-adamuz-descarta-fallos-tren.html",
+      "fuente": "La Vanguardia",
+      "fecha": "2026-12-09T19:49:53.000Z",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/02/03/6981c5852ab07.jpeg",
+      "resumen": "El informe técnico encargado por el juzgado que instruye la causa determina que la causa del accidente es ajena al convoy"
+    },
+    {
+      "titulo": "Adif autoriza a Renfe, Iryo y Ouigo hacer pruebas de circulación sin pasajeros sobre la vía reparada en Urda",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQalQwWHpaaVlJc1hCbzBvU0xYY0xJdkFXRkdIQ0xFUnRpMnRYcklyaHIydzZyQWYxQlM3WHl0QzVQdERKTTF6ckNkczVYd2ROLUdENGJ1b1JBSWZYWDRTRWN3cEVBb29tenFBTHpuU3V0RjlZZ3U0RXRweXQtUDA0NTVMVkx1Zmx6OGx5VU1tNmtJMDNhSnF4UlhIVTM5R0NHSUwxMHB3bUJxa1JjUzliU0l0b19xa1NXMGxWLXQwN3VRSWxVY3E5RDEwa0pYajJQSlRR?oc=5",
+      "fuente": "RTVE.es",
+      "fecha": "2026-12-09T18:57:47.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQalQwWHpaaVlJc1hCbzBvU0xYY0xJdkFXRkdIQ0xFUnRpMnRYcklyaHIydzZyQWYxQlM3WHl0QzVQdERKTTF6ckNkczVYd2ROLUdENGJ1b1JBSWZYWDRTRWN3cEVBb29tenFBTHpuU3V0RjlZZ3U0RXRweXQtUDA0NTVMVkx1Zmx6OGx5VU1tNmtJMDNhSnF4UlhIVTM5R0NHSUwxMHB3bUJxa1",
+      "idioma": "es"
+    },
+    {
+      "titulo": "\"No les ha resultado agradable\": retiran los trenes que recreaban los accidentes de Urda y Adamuz en un Belén de Granada",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMnFZUWdGQlBzN3BTN0o4aWN4R1BLdXpJRmNJSE1hcG1RSWJTYTBfNGR6MnhVSVp0MmxTR194M252b2dQTFZWODhabFI4clFXNER5eldkVFFTRlhZSFRNaXBTOFdxZmxCLXZvV1g4bHlHZHJBclMxdkIxQUk1Tk1oN01YbGxTakhNSlJIR2ZMM2xpUmZlUHJRVTVVTEFycGtsaHFFdkh2RlJwS281NmFaME5JeG5JRWo2bGFZSklOc1N6LS1xRWp4bXh4c3B4b0Q0VGxPemMtdzNjLTh6dU81RW5ibkRNM0U3M3NrYTJSbURqUnBJMy1iTWFB?oc=5",
+      "fuente": "lavozdelsur.es",
+      "fecha": "2026-12-09T18:55:09.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMnFZUWdGQlBzN3BTN0o4aWN4R1BLdXpJRmNJSE1hcG1RSWJTYTBfNGR6MnhVSVp0MmxTR194M252b2dQTFZWODhabFI4clFXNER5eldkVFFTRlhZSFRNaXBTOFdxZmxCLXZvV1g4bHlHZHJBclMxdkIxQUk1Tk1oN01YbGxTakhNSlJIR2ZMM2xpUmZlUHJRVTVVTEFycGtsaHFFdkh2RlJwS2",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Adif autoriza a Renfe, Iryo y Ouigo pruebas sin pasajeros en la vía de Urda antes de reabrir la línea Madrid-Andalucía",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeV9XRWx6djBKcUpTWG9hRUlLTkozbHZYbkcwM1ZIX2lxTURZLVNXQ3JSS3VlMVVLcHJnREw1bW1oaVAyMk54Y1QtWENsQU5MUnE5RmlMcWJWT2g4bWt5Ri1GOUZLMDc5Q1oxQjVGY05VSVprUkw4NGVYbm12aC1uWTNTTTNKaUkySEw0bGpoOEx0dHBlQ3JMVzFhSUw1QnRmc3FyOXIzTUtBSWVmNWVHbjdVX1BYbTNoYjhaTnpPcllFRWV1SzhZVEw5OTZoUWNzTlF4Q2xpRXJyQ3I4YkpqTjFnckhwMU9qdXRCbtIBhwJBVV95cUxPWk1Kak5DNjZUVkhVWkluNlR1N0EwZEpKQjZ4emZhRGFmc3Y2Vjlaa1BGZ1hGazNXOUFKUFE4VDdoeGVYNngyZnM1ZHZiTnFDT25XV0c1ZzJLdHJ1V2ZybDVNNmJzZUI3ZUdRa0ZhYXZtQzVoejIyd0hJTzloUjZTZ1hJTFZLTFRhb1psQjBiSVY4VzBKYm9WZERVay1ZR1puc1BmX2hPSVRFVHZQaHBIMG5Takp3ZVE0Q0s2d2Z1MzQxbUNKUFk1X2FuSkYxcGNtQTBuWU5nVzR3Z05KVTN2ZVhlTEtIdFBxU2xKbEJ0UmVhTTlyUTB4cFMyanhmbXVTMEFIQXhxcw?oc=5",
+      "fuente": "Infobae",
+      "fecha": "2026-12-09T18:51:00.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeV9XRWx6djBKcUpTWG9hRUlLTkozbHZYbkcwM1ZIX2lxTURZLVNXQ3JSS3VlMVVLcHJnREw1bW1oaVAyMk54Y1QtWENsQU5MUnE5RmlMcWJWT2g4bWt5Ri1GOUZLMDc5Q1oxQjVGY05VSVprUkw4NGVYbm12aC1uWTNTTTNKaUkySEw0bGpoOEx0dHBlQ3JMVzFhSUw1QnRmc3FyOXIzTUtBSW",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Adif pone la vía de Urda a disposición de las operadoras para que realicen viajes sin pasajeros",
+      "url": "https://www.lavanguardia.com/vida/20261209/11704404/adif-pone-urda-disposicion-operadoras-realicen-viajes-pasajeros.html",
+      "fuente": "La Vanguardia",
+      "fecha": "2026-12-09T18:44:38.000Z",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/11/10/6af397c1d8693.jpeg",
+      "resumen": "Estas pruebas entran dentro de las validaciones previas a la reapertura de la línea de alta velocidad, cuya fecha todavía no se ha concretado"
+    },
+    {
+      "titulo": "Adif pone la vía de Urda a disposición de las operadoras para efectuar viajes sin pasajeros y comprobar su estado",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNMzkwenotZHBuY1VudHpZWmdRWS1rdE9rSmpFMmJwa3U4UDVFVjkwRlJUSmNoNER5X0xOWHItajRJaF9SaXl5UndjVFVnNnlLcGd0UWlSUTR6VEw5MUphUnpkVHdxWDRKdlMxdTJMUmZkZzNwbk1mS1QwaHUwT2x2WnhzS3A2MFJNQy14V0F2QkJMNUkzT2hjR3J5NWtXZDN4a1IyaktwSkZUeU9PUHJsWldTVTdkSGhZU0FuZlkxZVJyS3NyRk5zaEtDNW9WbjNFRGtobkNRaHJuVE53UFFwQ2JscnZfMXJ3Q3l5c2ZKU3d4Y3Bmdnd30gH3AUFVX3lxTE9FQjVpdGdVdGZvUnFBekZ0UXFWbk1CUk15cXpya2JDa3ZrMXRjYkI3ZDQ5Z1I2emxvbVYwLW1seHU1cDBlaTFlVXRBSDlfVlFreXo0YUxiTm15ak56Q3EwQ1VyZHN1Y0J3Q1k0elVZay16WU1xc0Q3QnFNcmpfbmlLVVpVS2phX1d4ZEJ2eFlLWnVxU3FTR3dLc1VhOGJMSlVLakJLb0FhZXYxd21nUmxUXzM1blV3MXhsWjJoVWRhOEZxVUkzZ0RRRldPajRUQkpaWThobHhBNE0tXzk1LUZ5ckQtUXNscmdDdXNkVExYREpXc0NrSUU?oc=5",
+      "fuente": "Antena 3 Noticias",
+      "fecha": "2026-12-09T18:24:17.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi9wFBVV95cUxNMzkwenotZHBuY1VudHpZWmdRWS1rdE9rSmpFMmJwa3U4UDVFVjkwRlJUSmNoNER5X0xOWHItajRJaF9SaXl5UndjVFVnNnlLcGd0UWlSUTR6VEw5MUphUnpkVHdxWDRKdlMxdTJMUmZkZzNwbk1mS1QwaHUwT2x2WnhzS3A2MFJNQy14V0F2QkJMNUkzT2hjR3J5NWtXZDN4a1IyaktwSkZUeU",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Adif pone la vía de Urda a disposición de las operadoras para que comprueben su estado",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNkpBTUJLS3llMlBsWW4wQUFiV3p3dWc1X1FfLVBUTG1aTE5HZHhNeUM2aGFWdmk2VkZpSEEwUGdNaTI3RTlUZ0VCQ2FPYk9tS2lmcTU2U0d0OU5PTW9QaG5WT1Bnbk5ITVJLOVgybi02N1JSUUlreUNBLV9STFlBVHpnbUxWODNCLW9EZmZydHA0a01yQnI0VU8wdw?oc=5",
+      "fuente": "El Confidencial",
+      "fecha": "2026-12-09T18:22:00.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQNkpBTUJLS3llMlBsWW4wQUFiV3p3dWc1X1FfLVBUTG1aTE5HZHhNeUM2aGFWdmk2VkZpSEEwUGdNaTI3RTlUZ0VCQ2FPYk9tS2lmcTU2U0d0OU5PTW9QaG5WT1Bnbk5ITVJLOVgybi02N1JSUUlreUNBLV9STFlBVHpnbUxWODNCLW9EZmZydHA0a01yQnI0VU8wdw?oc=5\" target=\"_blan",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Adif ofrece a las operadoras la vía reparada de Urda para realizar pruebas antes de reabrir la línea Madrid-Andalucía",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNU1o1TkRrQXJmMGRhc3A1M0dvLTFqMGpWVFBwY1lwMlpDWWEwa0RUMWlGRkxWV3BrenZtVUNMdmphci1vZ3l2RnYyNUZMWjZCN1YyT0RuWktQcEFyajNyYVNrQV9QUi1FRy1ra2hESXp3VlpLR3Vvd01aVG9GR3BCX0JlNFh4SVV3ZW1SQ3VTQVlyYWVLWHowRi1n0gGfAUFVX3lxTE80T1RwNVRmUGNBb1RDQzFGVW41STg1dzMwSlIzcDBTZ1l6ck00YXQxdy1KSkRLV21Ia1Bad254OHZtSkg5UlMyUUYtMGtpbHZlQVpWMlBHOXRCeWZrWldpaHFfaWNiVUQ5OEVJY0xqWm1BVkV1Vm5mTWxtSGsxTWpDYWpPMHdnbVBjODVWc0ViYnA2NlpVZFpxZ2JuXzZGQQ?oc=5",
+      "fuente": "Telemadrid",
+      "fecha": "2026-12-09T18:19:00.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNU1o1TkRrQXJmMGRhc3A1M0dvLTFqMGpWVFBwY1lwMlpDWWEwa0RUMWlGRkxWV3BrenZtVUNMdmphci1vZ3l2RnYyNUZMWjZCN1YyT0RuWktQcEFyajNyYVNrQV9QUi1FRy1ra2hESXp3VlpLR3Vvd01aVG9GR3BCX0JlNFh4SVV3ZW1SQ3VTQVlyYWVLWHowRi1n0gGfAUFVX3lxTE80T1RwNV",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Adif termina de auscultar la vía en Urda y la abre para que Iryo, Renfe y Ouigo circulen sin pasajeros antes de retomar el servicio",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcVgxUHctTnhYS2lTUm5uazk4TWphTFJuQ3ZHZUVDZHBwNklfbEVqYThORTRFVFlNYU56QlVJX1d2dTN2S1lLTVhQc2VidWVpTTlMbnREakNkaDFSZVRlSEc4aV80QlBfSGFnMTFZNkxURmtrTDVfT3NGbXJ4TDRSVDNDSElJQ3o5REhGZjN6c0hEdG5fc2RrZ0NiN2I2Q3RPWmprRlhGbU9nNmI0bjFoSzdQeUk1eVFPYTl6LVo3RXVmTDRZUXg5X2ZZaWVqNVJCdlhYeU1wWEYtallSQTlsd2t5Smw4QzZYYzZXLXFDNk12QTDSAfMBQVVfeXFMTXFYMVB3LU54WEtpU1Jubms5OE1qYUxSbkN2R2VFQ2RwcDZJX2xFamE4TkU0RVRZTWFOekJVSV9XdnUzdktZS01YUHNlYnVlaU05TG50RGpDZGgxUmVUZUhHOGlfNEJQX0hhZzExWTZMVEZra0w1X09zRm1yeEw0UlQzQ0hJSUN6OURIRmYzenNIRHRuX3Nka2dDYjdiNkN0T1pqa0ZYRm1PZzZiNG4xaEs3UHlJNXlRT2E5ei1aN0V1Zkw0WVF4OV9mWWllajVSQnZYWHlNcFhGLWpZUkE5bHdreUpsOEM2WGM2Vy1xQzZNdkEw?oc=5",
+      "fuente": "20 Minutos",
+      "fecha": "2026-12-09T16:55:10.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcVgxUHctTnhYS2lTUm5uazk4TWphTFJuQ3ZHZUVDZHBwNklfbEVqYThORTRFVFlNYU56QlVJX1d2dTN2S1lLTVhQc2VidWVpTTlMbnREakNkaDFSZVRlSEc4aV80QlBfSGFnMTFZNkxURmtrTDVfT3NGbXJ4TDRSVDNDSElJQ3o5REhGZjN6c0hEdG5fc2RrZ0NiN2I2Q3RPWmprRlhGbU9nNm",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Un belén recrea el accidente de tren de Urda (Toledo) y las redes lo critican: \"La polémica está en politizar las cosas\"",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNODVPdnNWVGJORFVUa3k2U2hOMFVqV2JHLV9rdWxIRTlPOU1WWmpScnZRakFOck9IUkt6WFBqTzA3clBvUjlNc2hhSnVWMlJlbG9DSzJRTVBteG5ocFVtTGIwNkJNNEVNRnlJdEdBWEVzWm5Xc3N1YXZKUktmeG9aa1VORk1aVkhzcnhSZdIBjAFBVV95cUxQNU53YTBwTlZDd3VlNHhzR3hObXNuczJXVmVzV0d4WlBXbDVmY1dnTzFsVnNJTDdwMEw2VjFaVFJ6YVdvellnUVJoWWxXUHFjY3IySHljLWc1X2xmdXRTYVUxRmJhU1F1LWNnc3Y3V1RGaUduTnlSOG9PYzF0RlgtdW96c2xOX250TGdnRA?oc=5",
+      "fuente": "El Periódico de España",
+      "fecha": "2026-12-09T16:24:25.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNODVPdnNWVGJORFVUa3k2U2hOMFVqV2JHLV9rdWxIRTlPOU1WWmpScnZRakFOck9IUkt6WFBqTzA3clBvUjlNc2hhSnVWMlJlbG9DSzJRTVBteG5ocFVtTGIwNkJNNEVNRnlJdEdBWEVzWm5Xc3N1YXZKUktmeG9aa1VORk1aVkhzcnhSZdIBjAFBVV95cUxQNU53YTBwTlZDd3VlNHhzR3hObX",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Comunicado de Renfe sobre el accidente de Urda (Toledo)",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUjdKQm5ILTRfTjZuQU1COUI3SVZmMWdXYjJvRlVuWk5RR0JZT2htNWhjVlZpVkE1Sm1fUmxhWHlIcnBuYVE1SlJFRTRwYlhtRXh5VmJIMERwZFRZZ0NGUmxqRVY4aHZzVFY5T0JVbzZUT09wQjlUWW04b2FISjNHdjNIV2pxNkQxeTBvODBJa3BnbzVvdDY5UXlkdktFV1MtOG5fZUhOR0Y0S01RR21QekFvQ0pCMGZNQkJ3?oc=5",
+      "fuente": "La Voz de Puertollano",
+      "fecha": "2026-12-09T16:05:18.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUjdKQm5ILTRfTjZuQU1COUI3SVZmMWdXYjJvRlVuWk5RR0JZT2htNWhjVlZpVkE1Sm1fUmxhWHlIcnBuYVE1SlJFRTRwYlhtRXh5VmJIMERwZFRZZ0NGUmxqRVY4aHZzVFY5T0JVbzZUT09wQjlUWW04b2FISjNHdjNIV2pxNkQxeTBvODBJa3BnbzVvdDY5UXlkdktFV1MtOG5fZUhOR0Y0S0",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Un belén recrea el accidente ferroviario de Urda (Toledo) y desata una oleada de críticas en redes sociales: \"De mal gusto\"",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUjNJN3FwTWowMHJ4cHNycW5COENLRENRcjlRb2xJSzlwRkp5T2VMekhJWXlDbTc1dkZQX2l0M3kwaS1uV2hZcW9DZDRmRHhzaVBjdVFNVDJlU215NVhHUEhOOWduU1hvek1OaGNieW9GNEVfVjNBazJTVHdCMjBpeTZhVzhfQkdtalZTbno0ZS1sVXIwemRJY1UwbE9NZjEtdk05MzNXb2dlanM3SVFoU2l0QXczTC1sdjZr0gG7AUFVX3lxTE1BdHpWX0NSdENSWGE3bl9rUjhwRWY0eUlCdzRYWGd4MHQyX1FkZzRPaDJ0RUZlOEE4bUhtX0FiS0RUNlBURzM3TmNfYzdoaUxFN3pQTlQ0YWhDdFJYTzJpNHM0LVAxZi11NmdRTzJ4U3ZMWUVBd1RBeXI1alIwaWdUQ29CY3Z6cWhlNkQwT2E4WTdZOGNlTC00SnVNcUVOVzVtWmpxRW5NWUlNcE5CY3I5Z1p1NE9ucThVQ00?oc=5",
+      "fuente": "El Periódico de España",
+      "fecha": "2026-12-09T15:46:12.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUjNJN3FwTWowMHJ4cHNycW5COENLRENRcjlRb2xJSzlwRkp5T2VMekhJWXlDbTc1dkZQX2l0M3kwaS1uV2hZcW9DZDRmRHhzaVBjdVFNVDJlU215NVhHUEhOOWduU1hvek1OaGNieW9GNEVfVjNBazJTVHdCMjBpeTZhVzhfQkdtalZTbno0ZS1sVXIwemRJY1UwbE9NZjEtdk05MzNXb2dlan",
+      "idioma": "es"
+    },
     {
       "titulo": "Polémica por un belén en Granada que recrea los accidentes de tren de Adamuz y Urda",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNjJ1Sk52amhhRGhnY05TVVNEVl9yRVJvdU5BRi01Zm5iOVV3ZGNQM3ZXd0YxeDNGS3hFTU93QXZJR3VlNVVhMGdBMV9rb1l4dGZOTTQwTHhwWXRFekJaMFJUZGFGakNQclZnV0NBSXFJTGw5SG5ualBrNVBLQVFSQVdrd2s4Rl9yNE5SM2RKOG9yUjZRWEc0d2RWbVVmYWVVYWRGLVQ3ODlGYUFE?oc=5",
@@ -252,6 +366,15 @@
       "fecha": "2026-12-03T18:24:19.000Z",
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRWVJRzJ3ZE5yVnhaaHE1TmVIUWNsUW5iZ3NPYjZrXzVKMEZkb0lxX240SU1WZ1hWTzdLcmVSSEJtay1DcmJyR2J3UVlob1JmX3pfZHIxaWNMU0NEUFpMQldJMGFmbTBLR1RhLVhTRGtMTkR1VXJBTFROOTdWWGJ4STZORTRBeVUwSmduWVRsMFBTQXN1d1FxaF81QkZadjVNYklOT3Q3bmRpbW",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Transportes anuncia el fin de las obras del AVE en Urda, pero sin fecha de reapertura",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONEthR1hKSTFKZ2x3OHZuaWF6ZGR1akhvQlVNaGstVDIyd3ZuUDUwYlRNVlBXZHBPV3lPMDl2VU4yZlZyWjBDSUxmcGd2UEF5R0FfNGVGNDE4cVJfUi1YUHBjWGlJS2ZRWm5ZT1pWUzFtd3FITDJBRTNhVDdLcWwtb183MVFrLXpfOElrdS1WZ2Q3eXFaV1lUUtIBngFBVV95cUxORXBCbm5fQ2kyWExrUXBqem1BQnMwWFZuT2QyWEE0S3I2Zm9ob2ZxOW9tTkhjWjhpejJ4LWUzbjFOUTNGaXV4T1RZQ0Z6MlREd0Z0SGUtNGRiX19YS0JrRHRFVGNRN2hIT3FCRzhGTFpnZXpBNXI4YWtWMlo5eUs3ODZrZGhXaGdkSWZnLTB5R3I1TW9PRExSLUUtUHZSUQ?oc=5",
+      "fuente": "Telemadrid",
+      "fecha": "2026-12-03T18:13:00.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxONEthR1hKSTFKZ2x3OHZuaWF6ZGR1akhvQlVNaGstVDIyd3ZuUDUwYlRNVlBXZHBPV3lPMDl2VU4yZlZyWjBDSUxmcGd2UEF5R0FfNGVGNDE4cVJfUi1YUHBjWGlJS2ZRWm5ZT1pWUzFtd3FITDJBRTNhVDdLcWwtb183MVFrLXpfOElrdS1WZ2Q3eXFaV1lUUtIBngFBVV95cUxORXBCbm5fQ2",
       "idioma": "es"
     },
     {
@@ -574,129 +697,6 @@
       "fecha": "2026-11-29T00:36:55.000Z",
       "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958750132839.jpg",
       "resumen": "Por crisis o por necesidad electoral, el presidente apartó a referentes políticos y 'caras bonitas' Leer"
-    },
-    {
-      "titulo": "García-Page y Moreno recuerdan a las víctimas del accidente ferroviario de Urda un mes después de la tragedia",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNEY0eGtHMmh3SzZldktzUkY2Ykd0OHNZQUt5cjI0Ui0wTTZ3NkVDN29rdFVscEstUXBBbDNSbi1LN2Z5TlU3OHZ2OVkzSW5kOTBYSE54T182MUMzYkNSN3RaNHdZU05GbHNYZ1JvSWlmV3VUZFNFcE1sZ0JGSm51U2VVWVRYdEpKX0VMNzFhQlF4eVhZc3JLOThsY3dlVFBiUzduYWpR0gGrAUFVX3lxTE9WRFZCZ255dVgyR1hCVV9fdDRaR2JGbndoVWdxYURDaHg5cS0yc0F5UnBGT3U2TnVlUF9zdm84aTBvbGZER1hBTVh5cV9ZSDlOOE0xX3BlYWFmVmRPVzg3NHlGU3gzWkxtT2lQaWY0VEkzN1JjQmlJb0ZDVmgxWmJQX0hUUk5qVjdpaTZHUm10TnlETHlsZGEtakxRaGRicEZkaWpJYW1VTHA2VQ?oc=5",
-      "fuente": "Deia",
-      "fecha": "2026-11-28T18:57:41.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQNEY0eGtHMmh3SzZldktzUkY2Ykd0OHNZQUt5cjI0Ui0wTTZ3NkVDN29rdFVscEstUXBBbDNSbi1LN2Z5TlU3OHZ2OVkzSW5kOTBYSE54T182MUMzYkNSN3RaNHdZU05GbHNYZ1JvSWlmV3VUZFNFcE1sZ0JGSm51U2VVWVRYdEpKX0VMNzFhQlF4eVhZc3JLOThsY3dlVFBiUzduYWpR0gGrAU",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Accidente de Urda (Toledo), un mes después: 69 muertos, un ministro nuevo y Renfe y Adif sin cúpula",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjRvSS1Vakp1ZVBHaGd5OVJNSUEtVFFEYmxsRjJNNFU3dzZwOVNOWkhzV0xuODM1cW1EcnhpaUhVcVBiUTFLOWRmVXdiczlHQmQxWTFmT21oajE4MDZFbXktQTRzSWYyaGNMa0haTHl5azRVT1VFWGxDelNJb1JfMkFteENSSzBhYWxETw?oc=5",
-      "fuente": "MONCLOA.COM",
-      "fecha": "2026-11-28T17:21:59.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjRvSS1Vakp1ZVBHaGd5OVJNSUEtVFFEYmxsRjJNNFU3dzZwOVNOWkhzV0xuODM1cW1EcnhpaUhVcVBiUTFLOWRmVXdiczlHQmQxWTFmT21oajE4MDZFbXktQTRzSWYyaGNMa0haTHl5azRVT1VFWGxDelNJb1JfMkFteENSSzBhYWxETw?oc=5\" target=\"_blank\">Accidente de Urda",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Un mes de la tragedia de Urda: 69 fallecidos, trenes parados y una investigación en marcha",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQlo1dTNkTl8za01jc0d4OGNPVTJpZWtQd1d5RXFueTFYaHBjS19RZ0w2cy1KLUVQZnBIdk9ESFB1TTRDTWNjTUthWjJSNm13RzBMeHFxMms1MUVkbXh5aGExeEpvZm1ZU01ySDhHWDFKMFI4cTlBamtaRkxGY0l6OFlucm1wV2dtanI4MXNCSjRNREU?oc=5",
-      "fuente": "Canal Sur",
-      "fecha": "2026-11-28T13:46:00.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPQlo1dTNkTl8za01jc0d4OGNPVTJpZWtQd1d5RXFueTFYaHBjS19RZ0w2cy1KLUVQZnBIdk9ESFB1TTRDTWNjTUthWjJSNm13RzBMeHFxMms1MUVkbXh5aGExeEpvZm1ZU01ySDhHWDFKMFI4cTlBamtaRkxGY0l6OFlucm1wV2dtanI4MXNCSjRNREU?oc=5\" target=\"_blank\">Un mes d",
-      "idioma": "es"
-    },
-    {
-      "titulo": "La caja negra del tren Iryo descarta que hubiera fallos previos que puedan considerarse “precursores del accidente” de Adamuz: las anomalías registradas son posteriores al descarrilamiento",
-      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPZ2tfWXQ2dkpkMm1ZMWFBanFuaEcxN051NVgwdm8zc2FMZVBVX2p2cVdIdV9HVmU4bEdoSFlSMWpvYU1WZWM1UHdaYUFxX3oxcERSbmNpR1BIcF9IWTRQczJFU1pYbjktY2xaTkxZQlZmOHZqeHotc3ZwV3lFTWF4TUl1a2FVaHN5VzRtUmM2ZmY1Yi1lU08zUDAybWF5Q1BFanFidnlnUlA0bVF0RGE4ODQ4YmhnVkNaYnlBa2QzNnpibTBxeUJlc2MxWmhNMldXbGVRZUNRV21rcUNwdG1DaDBrdWpJMUtGY3hMUGRxQzZ3X2laZ2RfR3FxVmpUTkZLZHdJNjV4NFBZMTlHemFlaXY5TmVaaVg2NDZid2djbUhaR1RjMllLTTZ3V2lyQm1zSU1HY3pGbGktWkdrTmpLd3d5Q1B6WWU4XzJCWNIB5wJBVV95cUxPM1c5UFJNRklRYW5POThjeWZlWGRwS2EzdlhpRmpkeDE5ME1iVWNQNTBRUXBKdkNqQXpQS21od2MxMFpmZmNFX2lON3ZJRk56U3JYWU9GUlBvN2hfa095dEFRdzAxVnBiZ1RlbGhRVXBGeDgwaE91UEJQNlc5dFl3TmdJZF9Tak1rNGdPZ0dGNW1iWWYtQm1BNEVvWFFGWjJDeFNhTmswZTZFdmpUUklxOFpGcGJGNmxoQU14WnhROTdpUnk5aVdrSUJ6Y1RNLUdncS1oTkcyYXJkZW4xUEFDNmxsWVFBR0tVV2Nqd19CdDlRNy1UTXYzcTg3WjFHZ29jMDFfLWtWNkNudkMyVFVkMVpPQVNmSWNablZSaWl2Y2JSdXRKdndHdVJ2ZHJTLS15Y0NoMWVucVJSaUdhZ0Iza3JlX1B3WkY2eHJCMW1vcWlkeU9RUHV5SElHSEhUUkg0VVo3Tm5ubw?oc=5",
-      "fuente": "Infobae",
-      "fecha": "2026-11-28T10:59:00.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMizAJBVV95cUxPZ2tfWXQ2dkpkMm1ZMWFBanFuaEcxN051NVgwdm8zc2FMZVBVX2p2cVdIdV9HVmU4bEdoSFlSMWpvYU1WZWM1UHdaYUFxX3oxcERSbmNpR1BIcF9IWTRQczJFU1pYbjktY2xaTkxZQlZmOHZqeHotc3ZwV3lFTWF4TUl1a2FVaHN5VzRtUmM2ZmY1Yi1lU08zUDAybWF5Q1BFanFidnlnUlA0bV",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Urda camina hacia la normalidad tras un mes del trágico accidente ferroviario: \"Esta tierra y su gente salvaron vidas\"",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZHR0Vy1jemNjUTNlSmdqTThMdGtvM3JGbVNZX3dwdUNFOXBZYnlnaEdTeEt0MmdSZXlGdkN6eHNHYUFIRHZYUml3Mk0xdXpicl95eHZTVVM5Q3AwQjBiUGNhTmxfSHlwd19jOFlLX3lPZzVJQUR5OXJHYnEydnVjcDkyd1Y4ZUZRS1N4bjJPVWhtT0JVOE9mbUNUeWwySC1DVEtKVklxU0M5MFpWZVg3NHRWTlotTWZuZy1iWFljSWxWc1RoRXJsRU5USnZwVk1ZZHJydjR2VlhaSFozQTloeWFYTFRjQ0hQejI1S0IxcERTRVJlQXc2Ymp6aDQ4QdIB_gFBVV95cUxQLVBlaVVoMVNIUndacDhQZW9aVDBmcVJEdFBscHlZMGVJSGNiXzh6MDZsVmVSa0FWbEtzZWdCWWNPbEEyU3U1WTkyXzZDS0FkWDFOSERydlh1REZoZzJrZXppSXFrbngwNm9lZ2RxRUpTNXl4bFQxQmU5Y1VOdVhYRVZZT1owR0R4OFRKaFU0VjQyd1B5OHBZNlV2a0tPM0o0UTlXRjlSV21RMHlmalg0NFUtQUl6alpEYkNiUldvQngxRW9aRk05R2h3cDA1MHFxZEVOeFYxRGpCODlEdkotWWdjMTU3RzNrWHA5NDR2aWVTV1MxQW1hYkE4NzNfdw?oc=5",
-      "fuente": "LaSexta",
-      "fecha": "2026-11-28T10:54:20.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZHR0Vy1jemNjUTNlSmdqTThMdGtvM3JGbVNZX3dwdUNFOXBZYnlnaEdTeEt0MmdSZXlGdkN6eHNHYUFIRHZYUml3Mk0xdXpicl95eHZTVVM5Q3AwQjBiUGNhTmxfSHlwd19jOFlLX3lPZzVJQUR5OXJHYnEydnVjcDkyd1Y4ZUZRS1N4bjJPVWhtT0JVOE9mbUNUeWwySC1DVEtKVklxU0M5MF",
-      "idioma": "es"
-    },
-    {
-      "titulo": "De Aitana a Penélope Cruz y Lamine Yamal: los famosos alzan la voz tras la tragedia ferroviaria de Toledo",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNR2FocktTRkdDQWsxUUhubFNuN0NHMmJncW4yREc2bEZkWWhDVU9lcXZONmtOWkQ3Z29WQWRQQnZqdW9fOEJiLUxJaHFfcXpSMDZqNXRqa3ZGc0RYSUJ2QlZiX2hIVTZPOTNqeFdZZHJjRmlNSnEtUXJFZWs4QnNyZzZaTm5OTE5qOExTNkI5ZzhGVmxBeFhoVTZuc2F0MTVMQ1JrRDFzMHVCR2Q1a09lUFVvSndPdGVHdXZGTjVLdFBVZHZaYU5CbFBmeXR0d9IB0wFBVV95cUxNdDN2a1JRTVZENTk1S0txRXRWS2JiRHZpeGNkelhTSnEzMGJKMlB3T1dlNlBuLUlOV0RRdTFCZGlBUGVzUmNWeEZsNVdDWlRKZGd0SXZZZk13YURCd0QwV3ZIQUR0QldybWpJOXV2aTk0WDdaakJyS1l1aXR2NnVsOUp2OHJlOFI0cFotekM0WkxRQ3JJUnB2OGlWMnlsaU5aN2RIVnhSMkdwMmRxMGJiUjRlM3ZHRkpNMG81UERaU2ZGQ1BzWGozNl9KUDhKUzhmZFpF?oc=5",
-      "fuente": "Elplural.com",
-      "fecha": "2026-11-28T10:48:00.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxNR2FocktTRkdDQWsxUUhubFNuN0NHMmJncW4yREc2bEZkWWhDVU9lcXZONmtOWkQ3Z29WQWRQQnZqdW9fOEJiLUxJaHFfcXpSMDZqNXRqa3ZGc0RYSUJ2QlZiX2hIVTZPOTNqeFdZZHJjRmlNSnEtUXJFZWs4QnNyZzZaTm5OTE5qOExTNkI5ZzhGVmxBeFhoVTZuc2F0MTVMQ1JrRDFzMHVCR2",
-      "idioma": "es"
-    },
-    {
-      "titulo": "La caja negra del Iryo del accidente de Adamuz descarta fallos previos en el tren que pudieran ser \"precursores del accidente\"",
-      "url": "https://www.20minutos.es/nacional/caja-negra-iryo-accidente-adamuz-descarta-fallos-previos-tren-que-pudieran-ser-precursores-accidente_7066993_0.html",
-      "fuente": "20minutos",
-      "fecha": "2026-11-28T10:11:38.000Z",
-      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/10/15/6ad110fb00f508-53186341.r_d.1073-20-10000.jpeg",
-      "resumen": "La investigación asegura que no se puede asociar el origen del accidente a una avería previa del material rodante."
-    },
-    {
-      "titulo": "Urda, un mes después: la tragedia ferroviaria que detuvo la precampaña, sumió a España en el luto y provocó la dimisión de Óscar Puente",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTFY4Zms3N014aC1xaHdEdFBYMWlZQmpaM0lyT2R2c2dwMUZ3UlE1RERzbmxZdnRTVGtaZEhQY3JSSXloVVZFYXl4STU1aDVkOGRiYUhUSTd0SzQya2NoTVVsc1BrS1RyY1FhUWhkTjlxLXNtR21Fc3lmaGt2bmFQaUg4NF9BRUFrdUNWSDhVMmlkN1pNUWltNlZQQzQ0b3hnN1A4UVB5QXV3WkhfWkR6XzQ5OTB1Uk1IOUpRMERiSnBoelh6NzRVVVln0gHeAUFVX3lxTFBHWXdMUDNjNnFiV0ExOXVpRVUwOFNUakNsY1dXT292MUpEaWxieVhlSFZiMG1VTGw0UTQtT2t3ZTZiTzVmVUdLRlBVSjJyalZqenkzYU1xTmY4d0FDaXc1Sm91Y1JudjVoVVA4ZDlxR2lmb1dJMjdtV25rSlozWGpzaGljcXFiR1VnM21xbDRITmhoeXlGVGZsODVheDBsSzRtaEhxWmdPdjVIc0xBR01zLWNDRUNMSUQ2QjZDeGhxbGlvdjZDbEZKMF82VXBkZlNnTE1SSk8yU19qNVYtQQ?oc=5",
-      "fuente": "El HuffPost",
-      "fecha": "2026-11-28T09:18:54.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxOTFY4Zms3N014aC1xaHdEdFBYMWlZQmpaM0lyT2R2c2dwMUZ3UlE1RERzbmxZdnRTVGtaZEhQY3JSSXloVVZFYXl4STU1aDVkOGRiYUhUSTd0SzQya2NoTVVsc1BrS1RyY1FhUWhkTjlxLXNtR21Fc3lmaGt2bmFQaUg4NF9BRUFrdUNWSDhVMmlkN1pNUWltNlZQQzQ0b3hnN1A4UVB5QXV3Wk",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Miguel Ángel Pérez, superviviente del accidente ferroviario: \"Lo normal tras algo así es no estar normal\"",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTjU0Q0dLRU41dmVCcG9ydHlyQlRkMm1qUG5IaUt1UFlDUDJnR19fNjJZSEszbjlURDRPS1pIQnlNUm41dXlLcEJuUTJFbUdPLXpjc1dVM09MWjJISDFhSWNGWFV1eWtsV0JTUWNOdlZubFRwNU43d1RYSFMxVXJTdy1nS3daWGFqNUxZcGFFN2ttSXVXQldIWS01ckxsMm9Uc281bU05Z2lCc0JPV2RZRW5qOA?oc=5",
-      "fuente": "RTVE.es",
-      "fecha": "2026-11-28T08:08:50.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPTjU0Q0dLRU41dmVCcG9ydHlyQlRkMm1qUG5IaUt1UFlDUDJnR19fNjJZSEszbjlURDRPS1pIQnlNUm41dXlLcEJuUTJFbUdPLXpjc1dVM09MWjJISDFhSWNGWFV1eWtsV0JTUWNOdlZubFRwNU43d1RYSFMxVXJTdy1nS3daWGFqNUxZcGFFN2ttSXVXQldIWS01ckxsMm9Uc281bU05Z2lCc0",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Un mes del accidente de trenes de Urda: qué se sabe de las causas y qué queda por esclarecer",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMjhSNkcweWJrQkxPU0FzSlpLNFllN010ZUJSa1MzUFNxUWFBNjNVUExISXJZYWJkNkFybHdhdjl4aW04TnVwWG5oT19ZdEExMXhJVjVwelZtWEpHU0JzNnYwLTJMYTJuNVFMVS1KTEcxWFVjUG4yYzFTSHl0d2xlTEczNlNXcGkxRWsyN0NHUjhuQmx5YW5NWHpGb0Rmb1d6dlpwSGFpOUtYWDZxbWgwNDJTVmJTUTUzWFg2NUlmVUE1MzjSAcgBQVVfeXFMTzFBMk9RSEp2c3BqeUVrWmVTaXFwdnVZOXBtOWRvd3A2Z2JKUVRkUF9LVDhzMWcwZjNqdmhOTVJDR0ZnS0hQZ2h4bWtzRDBDa1MxZkVIS1NoTk1WelpxSVI0dVM3Q0xFclpRQkVWMGJEV0ZsNmd2U0ViMEVvNjFiSUtpejQ0QnZyTHMzbnZDbEQ4MEFsVHYwcGZ6bUw2XzBJbElmTnFwRE0yMUdNckxfaEMtdDVSandVQmJ3VW5iZlk2MU9ETnBMVV8?oc=5",
-      "fuente": "20 Minutos",
-      "fecha": "2026-11-28T07:01:00.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMjhSNkcweWJrQkxPU0FzSlpLNFllN010ZUJSa1MzUFNxUWFBNjNVUExISXJZYWJkNkFybHdhdjl4aW04TnVwWG5oT19ZdEExMXhJVjVwelZtWEpHU0JzNnYwLTJMYTJuNVFMVS1KTEcxWFVjUG4yYzFTSHl0d2xlTEczNlNXcGkxRWsyN0NHUjhuQmx5YW5NWHpGb0Rmb1d6dlpwSGFpOUtYWD",
-      "idioma": "es"
-    },
-    {
-      "titulo": "La Alta Velocidad Madrid-Andalucía sigue suspendida un mes después de Urda y Ouigo aleja que reabra en el puente de diciembre",
-      "url": "https://www.20minutos.es/nacional/alta-velocidad-madrid-andalucia-sigue-suspendida-un-mes-despues-urda-ouigo-aleja-que-reabra-puente-diciembre_7065793_0.html",
-      "fuente": "20minutos",
-      "fecha": "2026-11-28T06:59:09.000Z",
-      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/02/6ae83bc4183447-96439972.jpeg",
-      "resumen": "Adif precisa que tras reparar la vía será necesario \"hacer pruebas\" adicionales, mientras las operadoras no se lanzan a dar una fecha para retomar la circulación. Renfe pregunta a sus pasajeros por alternativas preferidas y Ouigo extiende la cancelación de su servicio al 12 de di"
-    },
-    {
-      "titulo": "Un mes del accidente de Urda: qué ha cambiado en Renfe, Adif y Transportes y qué queda por esclarecer",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY2VDZ3NhSEhEbU9CWGVhLTB2bXd5cmtMODd2azZvSnN5MlFvNm1fbHpXQ1d3WGZvQWNIX0JYcjJmSUpTVTkxY2JaWGRGSWw4QXRXQWFzbFNnUTVyeDFyaTdtUTZ4b3ZncG1aRGdJbnpZcE4xTEwybVlScFhhdkprV1A1VW54ZjBmeFluNFNFaHFORFZnSFhuNThUNzFzMjNUdGNrQ2NWSjRwSE1MU0NXRlNWV1lpOVIwLTJFQ2VZVjVaQdIBwgFBVV95cUxOWmFESURuZk45dHpGZlFYcXEzb19sT2IzV0JWTi1ieVlDeW1ZQkZoeENVX2drQXRia19QNnhJRkVMVFg0cF9GQTRkNFBReEo4aVUzQzlyZE15N2s5dGlILVVObndjbGI1bzZwRUc5SVBTNXhsRGNmMXpSZ3ZaZ095bTVtNjBjWFVtZXlJX1lxMzMxVkRfZTVFYjlOU1pNb2lGbFA2Wm80a3VxRnhvRk9DRi13Y2hFandxQjhzbmpHRUN6Zw?oc=5",
-      "fuente": "El Periódico",
-      "fecha": "2026-11-28T05:01:53.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY2VDZ3NhSEhEbU9CWGVhLTB2bXd5cmtMODd2azZvSnN5MlFvNm1fbHpXQ1d3WGZvQWNIX0JYcjJmSUpTVTkxY2JaWGRGSWw4QXRXQWFzbFNnUTVyeDFyaTdtUTZ4b3ZncG1aRGdJbnpZcE4xTEwybVlScFhhdkprV1A1VW54ZjBmeFluNFNFaHFORFZnSFhuNThUNzFzMjNUdGNrQ2NWSjRwSE",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Los informes oficiales de la investigación apuntalan la responsabilidad política en la tragedia de Adamuz horas antes de las elecciones",
-      "url": "https://www.elmundo.es/andalucia/2026/11/27/6b084d93fc6c837b068b458b.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-11-27T21:44:28.000Z",
-      "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/26/17957064448614.jpg",
-      "resumen": "Una vía rota, un bache sin reparar, balasto bajo sospecha y material obsoleto, todos los indicios que apuntan a Adif Leer"
-    },
-    {
-      "titulo": "Spain train collision: PM Sanchez orders probe as death toll rises to 68, vows action if negligence found",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTjFzZldfVUFQcV9XamFhMnAtNXR3cDBBVGQyb3FKUmU5dWk3MlBUU1lidC1VSVJEWWJTQ2VmRm9rVjg0azRUVjBtMjJxUUkzYjJpNWNoN1pfN0c1UUtGWndKclF5MlFSMGV1X0pzQXJ5MDBVS21Ba0RvV2ZPNTlZcWx4d0tBbVNBNDBxcDhDWm5LTUJORThpU3ZJY2pNODVJWGFjQzB0XzFUdUY1VF9FSlVrMEMzOWRlR3h6Q0xzcnd1emJzZkk0WA?oc=5",
-      "fuente": "DD News",
-      "fecha": "2026-11-27T19:24:58.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTjFzZldfVUFQcV9XamFhMnAtNXR3cDBBVGQyb3FKUmU5dWk3MlBUU1lidC1VSVJEWWJTQ2VmRm9rVjg0azRUVjBtMjJxUUkzYjJpNWNoN1pfN0c1UUtGWndKclF5MlFSMGV1X0pzQXJ5MDBVS21Ba0RvV2ZPNTlZcWx4d0tBbVNBNDBxcDhDWm5LTUJORThpU3ZJY2pNODVJWGFjQzB0XzFUdU",
-      "idioma": "en"
     }
   ],
   "videos": [
