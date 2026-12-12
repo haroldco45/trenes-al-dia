@@ -1,6 +1,39 @@
 {
-  "actualizado": "2026-12-11T12:15:22.706Z",
+  "actualizado": "2026-12-12T06:04:07.296Z",
   "noticias": [
+    {
+      "titulo": "¿Qué pasa con los billetes de tren entre Madrid y Andalucía? Los viajeros, a la espera de saber si circularán para Navidad",
+      "url": "https://www.eldiario.es/economia/pasa-billetes-tren-madrid-andalucia-viajeros-espera-si-circularan-navidad_1_13730844.html",
+      "fuente": "eldiario.es",
+      "fecha": "2026-12-11T20:23:51.000Z",
+      "imagen": "https://static.eldiario.es/clip/bfce5613-0ac7-4351-af68-74c558d77eb7_16-9-discover-aspect-ratio_default_0_x1649y997.jpg",
+      "resumen": "Los operadores ya realizan pruebas con trenes vacíos en la zona afectada por el accidente, pero no hay fecha para la reapertura mientras se realizan las comprobaciones de seguridad Renfe retrasa hasta el 17 de diciembre la venta de billetes de tren entre Puertollano, Ciudad Real "
+    },
+    {
+      "titulo": "Las Cortes piden seis meses de AVE gratis a usuarios afectados por el accidente de Urda y una nueva financiación autonómica",
+      "url": "https://www.encastillalamancha.es/politica-cat/las-cortes-piden-seis-meses-de-ave-gratis-a-usuarios-afectados-por-el-accidente-de-urda-y-una-nueva-financiacion-autonomica/",
+      "fuente": "encastillalamancha",
+      "fecha": "2026-12-11T16:18:24.000Z",
+      "imagen": "https://www.encastillalamancha.es/wp-content/uploads/2026/12/1-debate-estado-region-nunez-1200x628.jpg",
+      "resumen": "... The post Las Cortes piden seis meses de AVE gratis a usuarios afectados por el accidente de Urda y una nueva financiación autonómica appeared first on ENCLM ."
+    },
+    {
+      "titulo": "Renfe, Iryo y Ouigo realizan pruebas de trenes por Urda: Adif aún no pone fecha a la reapertura de la línea Madrid-Andalucía",
+      "url": "https://www.20minutos.es/nacional/renfe-iryo-ouigo-realizan-pruebas-trenes-por-urda-adif-aun-no-pone-fecha-reapertura-linea-madrid-andalucia_7072410_0.html",
+      "fuente": "20minutos",
+      "fecha": "2026-12-11T16:10:07.000Z",
+      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/02/17/69946df29972d9-77479877.jpeg",
+      "resumen": "La circulación se clausuró tras el accidente ferroviario ocurrido en la localidad toledana el 28 de octubre, que provocó el fallecimiento de 69 personas, y todavía no se ha restablecido."
+    },
+    {
+      "titulo": "Luz verde a las prueba de seguridad en la línea AVE Madrid-Andalucía tras el accidente de Urda",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObzRST1Jvd29oSDhNOUpkNnBaNU0weGE3Yl9BbFdtcnM5eG1zbk9tZDhDTTBPbGhHakV2bXNLbEd4NUxPVWRvc2FNZjJWUksxeDNmbVZ4QnJIYzNEQWF4MDBHcGJhdTc3OU0yc1pNWWZ0UmNBQzU4dmRKblA2OGZDWDljRnFwTnVGQTFUemxMSjNRQWtVNFIxcUIzT0JaV0ZyX1c3VEo1R3VPR29nM1pCUjU5bXExY2htZ2FkY2tvMTHSAcYBQVVfeXFMUFlJTmJwakMySy1JY1VSQko0cEFPektjQXFtY1NSRlJGUUxoa3ppb2RncjE4RUY2aEpIdTRMNFMzRlZiRkd4Q1BGWmZORHhwOTZIbUpXR1FSZWhrOWFmTW1fdXNrX1FMWkF4ZURDT3ZobnVoSEpYMGlTQjQ2ejhJZ1ZHamk2bHkyeHhKQ2pNcGFNSHZTQ2g5OGtzWlhGUDVKNVdqc0hKLXRmd0FOc0tFLUtMWnNzUGlnOW96czNoamk3a0Q5dXpR?oc=5",
+      "fuente": "ESdiario",
+      "fecha": "2026-12-11T14:01:09.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxObzRST1Jvd29oSDhNOUpkNnBaNU0weGE3Yl9BbFdtcnM5eG1zbk9tZDhDTTBPbGhHakV2bXNLbEd4NUxPVWRvc2FNZjJWUksxeDNmbVZ4QnJIYzNEQWF4MDBHcGJhdTc3OU0yc1pNWWZ0UmNBQzU4dmRKblA2OGZDWDljRnFwTnVGQTFUemxMSjNRQWtVNFIxcUIzT0JaV0ZyX1c3VEo1R3VPR2",
+      "idioma": "es"
+    },
     {
       "titulo": "Todos los planes gratis en Toledo esta Navidad: hinchables, circo y tren turístico barrio por barrio",
       "url": "https://www.encastillalamancha.es/castilla-la-mancha-cat/toledo/todos-los-planes-gratis-en-toledo-esta-navidad-hinchables-circo-y-tren-turistico-barrio-por-barrio/",
@@ -75,6 +108,15 @@
       "fecha": "2026-12-10T18:46:51.000Z",
       "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/02/17/699447de6a5303-63905369.jpeg",
       "resumen": "Adif informa a CCOO del estado de los trabajos para reabrir el corredor, todavía sin fecha. Cuando lo haga, será con un refuerzo de la seguridad ante caídas del LZB o del ERTMS e incorporará progresivamente sistemas de detección de anomalías en las vías que estarán en toda la red"
+    },
+    {
+      "titulo": "Retiran el polémico belén de Granada que recreaba los accidentes ferroviarios de Adamuz y Urda",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObXZJX2FYRDlERzE0d0lsb0N3T3kyR0prTExrcDRmUVc3WEh4d2RYWTl5VENzQjNGRUJvc0E5S2lCaEpHd2ZiQU14WlZQaDdmTm9oUW90c1dKNjZTRGI2YV9xNWwyaGd2ZU5jZldKM2I5OGVkOUR0UFU1Z0c1ZjBoNG85dHNwbGY3NFhjVGQzdEpfNjl3TjNhUEJ1NmxSTEs2eThiMlZOUVoxMU04c3pla2pCYVE0YXk1dXhSSXBjZjRNZlNJRFHSAcsBQVVfeXFMTTJBLUJBa0tIUXdJWUc2bVJvTEkyajJpdVE1VE90Q05NOE42M0N4T0g1RlN6YUt6U2JCTExRM3NzU1dVUEdJcWVrX29iY3BFNXhpU3hiOGhCcjZHX0t5T3FxVjBvOGZVZlBoYjNmZW5XR3FJTGxMVVFZZTZGTzUxaGNGYm9PbG8yRnVuTWZHdm1idzJNWmxjZW5nLU0ySWRLUHBaRENxUGtjZFprTUp4bjdqQlc0WnZEU3lCXzBEV2EzU2tuZTFwTlFFeDQ?oc=5",
+      "fuente": "Diari de Tarragona",
+      "fecha": "2026-12-10T17:40:55.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxObXZJX2FYRDlERzE0d0lsb0N3T3kyR0prTExrcDRmUVc3WEh4d2RYWTl5VENzQjNGRUJvc0E5S2lCaEpHd2ZiQU14WlZQaDdmTm9oUW90c1dKNjZTRGI2YV9xNWwyaGd2ZU5jZldKM2I5OGVkOUR0UFU1Z0c1ZjBoNG85dHNwbGY3NFhjVGQzdEpfNjl3TjNhUEJ1NmxSTEs2eThiMlZOUVoxMU",
+      "idioma": "es"
     },
     {
       "titulo": "El tren Madrid-Andalucía sigue sin fecha de reapertura tras el accidente de Urda",
@@ -651,50 +693,6 @@
       "fecha": "2026-11-30T14:05:19.000Z",
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPb1VlUko5YXhydk9UZUVLM05JemhsQWllX0ViVGJaeDRMc3ZRMndvcXUxQXhBUm4xQUdWb3JfemVUb085aWY5WWJPUFVpcWJlWXdaNHVwa3hjOEgtMi1hMlhsdjVNX0JPT1ZwOTJfejY5Q1RvaXV0MVhTMzBlbWVHalh1eVhyanpGdTRoaFJZdkJpNEZTZENPZEkxdUVDbDUtbmFfOElmazFCVG",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Adamuz, Urda, Niebla y Los Gallardos: el PP gana en los pueblos de las grandes tragedias del tren y el fuego",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTWJTelNaVWM3clR5bW56aGhDa01MNERQMmZnYmphVVRQZk81aFR3Mk1oM01FS0MzLWVlSEZhMVJsNHlPNkJGZnF6YTNqYUV5ejRnQkpUOTR3TVNqSXdQRDVTa1VQbnpGa2N2a3Q0dkdMaTNpVUlsN1hPSEZyTFpDdnh1WHVwUHQ5bml3XzRyZnhhbFZMdFRidk1teFFZRGJvNk42ZGpZM3dIZG81bmpjWFJjWHNKMW9DU21PSDJET0Y1LTAtMVVYOVhQQ3FnODZsU3k2MHlZUV9ORFB5bnZ30gHkAUFVX3lxTE9lemdLWEx0MUVHUTF1aFlXQWtwYjZLV1g1d1ZuTWJQeFBnbEpPTWZ1ZjlxR2JhU1RWY004R0NuOW1uSTE3ZUV1OTh2dEd2akN0bnBoNGJ5RnFveWRsVnpWb3dNSXFmV2dqM3FtbklNa2k0b015TlBRMGFsRXE1Q1p5NzBLXzROZzVxVzRjSGN4NVktTmdyV0FBcFFfenR2MzczZXh6LWtqMWhLX1JsUHRjTGRpUU9WR3R6TzBPcm1aVzd0dmNad0FpYk9ncG91RjZzSmlnWmM1NGlacndZMEwzc1NFdw?oc=5",
-      "fuente": "El Español",
-      "fecha": "2026-11-30T12:15:50.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTWJTelNaVWM3clR5bW56aGhDa01MNERQMmZnYmphVVRQZk81aFR3Mk1oM01FS0MzLWVlSEZhMVJsNHlPNkJGZnF6YTNqYUV5ejRnQkpUOTR3TVNqSXdQRDVTa1VQbnpGa2N2a3Q0dkdMaTNpVUlsN1hPSEZyTFpDdnh1WHVwUHQ5bml3XzRyZnhhbFZMdFRidk1teFFZRGJvNk42ZGpZM3dIZG",
-      "idioma": "es"
-    },
-    {
-      "titulo": "El PP gana las elecciones en Urda (Toledo) un mes después del accidente ferroviario",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRkVyTTIzZWswelFOaE5LaC1mWmpPeERBekNoR2xZeExEZjZ6Rjc3UEIyQjhGNTl6cmRfUnZfcWI2OE9uVTJWbG1IZ2ZmcTJyN1VVeEJ2OGlhd0ItM3F6VnAxTFA4elJfSnpWaXd3c3Z4ZzJEeE5FVEdraE0zbHRDUXZmVmRUZTNHdjB6ejJhekk0UVk3Y3NJZmVUc3k4WktraUJTR3VaOVFhMS1DY1A5VGtMUVZ0MUFmenJFZDZsS3pldGYyYjdQVEh2ZkZwMzhYRlpKcEFDOWJXdy01VUNv?oc=5",
-      "fuente": "ENCLM",
-      "fecha": "2026-11-30T09:22:00.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRkVyTTIzZWswelFOaE5LaC1mWmpPeERBekNoR2xZeExEZjZ6Rjc3UEIyQjhGNTl6cmRfUnZfcWI2OE9uVTJWbG1IZ2ZmcTJyN1VVeEJ2OGlhd0ItM3F6VnAxTFA4elJfSnpWaXd3c3Z4ZzJEeE5FVEdraE0zbHRDUXZmVmRUZTNHdjB6ejJhekk0UVk3Y3NJZmVUc3k4WktraUJTR3VaOVFhMS",
-      "idioma": "es"
-    },
-    {
-      "titulo": "El PP gana en Adamuz diez meses después del accidente de trenes con más del 41% de los votos al 79 escrutado",
-      "url": "https://www.infobae.com/espana/agencias/2026/11/30/el-pp-gana-en-adamuz-diez-meses-despues-del-accidente-de-trenes-con-mas-del-41-de-los-votos-al-79-escrutado/",
-      "fuente": "Infobae",
-      "fecha": "2026-11-30T00:02:41.000Z",
-      "imagen": "https://www.infobae.com/resizer/v2/YOSNO7L45FBQDKUMP3LTM2Z7UE.jpg?auth=cccd127fe8023d4ddc984a97d12e77bffc4bdfcc4b7c3fc77250638907de031f&smart=true&width=1600&height=1067",
-      "resumen": ""
-    },
-    {
-      "titulo": "Adamuz y Urda castigan al PSOE tras las tragedias ferroviarias: cae 6 y 3,4 puntos mientras PP y Vox ganan ...",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOUhUU3Q2UnV4OFdjd1lvQ2MxOEFuVS01d2xCRFNfNG9OczBfcUMyVlgyeHJ2UEswTldaNzZ5VFN4UzRuWFBhUTFYbmstUnZISFA3OTVBYW41aW9WTnVqZkZIRkd2bUFDMFc5M2p3TWpDczB1dnBJdl9zWjhRb3ZZWHFXcWd2SzhQQUtLVmlra2Q5ZE9rZ2JTdVZyVUJkTlZIV1UtM1BMX0VmWEZ5ZkY3UmtDV0gtcGNpQ3lRekpILUJhRWY2WVVCM2RnODfSAdIBQVVfeXFMT2dqZ2FiY2hLYnpFODdwMTg5R0tLd0ExM3dDWjVrLWY0V2N2ZWpTbGNadDBZbVZuZG1Kc0dJMVRsUWEta3J4Zkh6NTNBRE0tSHhrYVhvUzRxZ3AzeXlubTAwUXJUbkhmbHkybjBINUdOVXp6UWtNakpiQkRIcTdoMHlyMENzYmotUXZ2akxocXd3TVpyS3ZNVkwwMGlUVmxDNU9pX0ZmczRSWnZGem9JejhXSE9sdy1RM01LaV93aF9aVlNzdDFkOXlVZ1N4Rkl1MDVR?oc=5",
-      "fuente": "OkDiario",
-      "fecha": "2026-11-29T21:45:33.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNOUhUU3Q2UnV4OFdjd1lvQ2MxOEFuVS01d2xCRFNfNG9OczBfcUMyVlgyeHJ2UEswTldaNzZ5VFN4UzRuWFBhUTFYbmstUnZISFA3OTVBYW41aW9WTnVqZkZIRkd2bUFDMFc5M2p3TWpDczB1dnBJdl9zWjhRb3ZZWHFXcWd2SzhQQUtLVmlra2Q5ZE9rZ2JTdVZyVUJkTlZIV1UtM1BMX0VmWE",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Qué partido ha ganado las elecciones en Urda (Toledo): el resultado del 29-N en el pueblo del trágico accidente de tren",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS3hfUmxQLVVmd0RjbDRvaldCSWFnMEJ1dVczWGlrZ0NOSW1LU1dHTlhpRUVQQkRicWpxd1BXQ0FoaENwSEhaUFdXVXY4TENjVEhobnkxSjdscVFlaXlLWHZIR2J5T2FYZ3ZTek9UME5UdXBPN296UDRsMWV3b2liUUk0UE5pYXBhbDRvaWtZU1hDSzlMdlRMam5YS05FM3A0X292bTItc2dfVEYyaXBUalUzNlNSSTBYUjhoY0d3NXNuX0xnNjdJN3hB?oc=5",
-      "fuente": "El Confidencial",
-      "fecha": "2026-11-29T21:36:00.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNS3hfUmxQLVVmd0RjbDRvaldCSWFnMEJ1dVczWGlrZ0NOSW1LU1dHTlhpRUVQQkRicWpxd1BXQ0FoaENwSEhaUFdXVXY4TENjVEhobnkxSjdscVFlaXlLWHZIR2J5T2FYZ3ZTek9UME5UdXBPN296UDRsMWV3b2liUUk0UE5pYXBhbDRvaWtZU1hDSzlMdlRMam5YS05FM3A0X292bTItc2dfVE",
       "idioma": "es"
     }
   ],
