@@ -1,6 +1,51 @@
 {
-  "actualizado": "2026-12-14T01:44:57.051Z",
+  "actualizado": "2026-12-14T17:09:22.865Z",
   "noticias": [
+    {
+      "titulo": "El AVE Madrid-Sevilla, más cerca de volver tras el accidente de Urda: Renfe da el visto bueno, pero alerta de \"anomalías\" en la vía",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQak8tTVN1Wk1ieXVTWkM2Y2JvOUxRYmo1NHIyN2NMYU5VNGJaeHZsVnpQQTBMNWRsY2FFSzhLWl9udnNJcUh2S3hPblk2dGt0MW1Eay1JTnZmZnpKRDRzcTNpQjZrQjY4MFlYYTc4ZlM3ZVAtUEp5RFpPdW1qOGQ3RUhCclZuSHQtMkV4elJ6Y29fb29BeWtzMUtRMEMwMzdmcGMzcFhVeWxBcHJfZEJXRHJ4a0ItOWgwNFZoM3FITzFaYzVCZHgxNnc5ZE9zUVBFbmJvVXQzNFdiY0FyNGRZ0gHfAUFVX3lxTE1sUk1CNW96cERKbDlWZUhITWsta0JsQVRHWnV2ZXY0Ry1RaGdfZktFMzlIdUVlVzZCR1hSWWI3Q1BobnJzbEhZZjl1d3lSNzkxU1Rkd1drS1RPR3RBMXdKVkNxQXR3TUxDdUE2c1FhMkdweHFBTzRsd2FybkZ0REhWODBlMGRQZGQ0ZDRGV3pvVHBuR3hYaWtyYlFPOUd5VXd3alBsMkZwa0pmM1d4MF9ua0k4WXNzSTY3NUdnRG9YUWdfOExXWmdLdER4MWwwYmFNSE10SjNxczVwZVh6dTQ?oc=5",
+      "fuente": "MARCA",
+      "fecha": "2026-12-14T12:29:29.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxQak8tTVN1Wk1ieXVTWkM2Y2JvOUxRYmo1NHIyN2NMYU5VNGJaeHZsVnpQQTBMNWRsY2FFSzhLWl9udnNJcUh2S3hPblk2dGt0MW1Eay1JTnZmZnpKRDRzcTNpQjZrQjY4MFlYYTc4ZlM3ZVAtUEp5RFpPdW1qOGQ3RUhCclZuSHQtMkV4elJ6Y29fb29BeWtzMUtRMEMwMzdmcGMzcFhVeWxBcH",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Renfe detecta \"anomalías\" en la vía fuera del tramo del accidente ferroviario de Urda",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPR19oRkt3aXVtRERLdUZsMjh5alVfTG1MeU1DbVp5b2hzYThUQkNJS3A2UklmREF1d0xjQkNaYUFJRGV1MERQdHZGbzJVTENObF9lTUhZSDdYU1hWaXpBN3VValIzNVNMTlJaQk5lMVlWTVZYQjE4NGNlbHRoTXdBaGhFZkRlTjFoSEZ1VnRVTHdqc3A3YTNNQ3Q5dzBIbW1pVmtaSmxHLThGVFJmbzZLOUtYVHhmVVFNbVRfd2JYSzZfcGhueVVkd0UxcmhPYVFHbDRMZdIB2gFBVV95cUxNWmJ6VXpXVFRpMllMSnJkSi0ycXp6QmtsSzRtZk9NeGRPU3dOSkZiM1RSTXFDbmpZS3A4U0N4OFhwM0N0MjNiNElHb3k1enR2V0hXb3ZkRTh0WVltOVJYcjllT09NYkRtdkJwVVZnUFpCZTl1QjduSkJoWEFjVXBfeUgtNTBfQllrQ2F1VjM1UVhVNzh6X2pXTDdwTlllZWFIbnhBTUpkMm44STdSblRXUzlycU82eHg0ekFUNjJYWGZzQXY4RWxINF9ib2JNYW01MW9mZXB1RWoyQQ?oc=5",
+      "fuente": "Aragón Digital",
+      "fecha": "2026-12-14T12:28:05.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxPR19oRkt3aXVtRERLdUZsMjh5alVfTG1MeU1DbVp5b2hzYThUQkNJS3A2UklmREF1d0xjQkNaYUFJRGV1MERQdHZGbzJVTENObF9lTUhZSDdYU1hWaXpBN3VValIzNVNMTlJaQk5lMVlWTVZYQjE4NGNlbHRoTXdBaGhFZkRlTjFoSEZ1VnRVTHdqc3A3YTNNQ3Q5dzBIbW1pVmtaSmxHLThGVF",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Las pruebas para reabrir el AVE Madrid-Andalucía destapan nuevas anomalías fuera del tramo del accidente de Urda",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWV9Ea3JoenFVUkxVQlBRejIzclZhMFpHTHBiWFlxTHpBYmhtMEs1Snp3OHEtVUhDZVNpS0w2MUN0OGpMcC1rbEJ4SzFYMVNBajE0R3hkZVZvUndTRks1VEN0QUVQS2N0M0NTTFN1ZENsS3pSOXFXTmdHZkd0YS10WnRWM0taQWNDSWQ1aGkwVk9OV3JiblRad0dFRl9sZHVzMG4tMklKdXY4blBxbFM0Si1tY25YZw?oc=5",
+      "fuente": "EDATV News",
+      "fecha": "2026-12-14T10:04:00.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOWV9Ea3JoenFVUkxVQlBRejIzclZhMFpHTHBiWFlxTHpBYmhtMEs1Snp3OHEtVUhDZVNpS0w2MUN0OGpMcC1rbEJ4SzFYMVNBajE0R3hkZVZvUndTRks1VEN0QUVQS2N0M0NTTFN1ZENsS3pSOXFXTmdHZkd0YS10WnRWM0taQWNDSWQ1aGkwVk9OV3JiblRad0dFRl9sZHVzMG4tMklKdXY4bl",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Renfe avala reabrir la línea Madrid-Sevilla pero alerta de “anomalías” fuera del tramo del accidente de Urda",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNVzdXT0JzNEhuVDNMalhiQWhBUzRzSDFwdWJ2MEVxM3BaaC0tVTJnbDY4SHFyNU9RSzFPaW11OHlxaUFvRENyMDBnUzRjaEdKblUtblpUa1hqNkpqWkN0RWZOU3JrZUZRSENCQU1oMXJGbU8tNFFhZjJBRHFPZXFQYjVtdkwwbk5hWUUzeml5cVFObDJDUk11MldLYjFrZEZNZE9XSHNaSWtzQ2RhWkFsNmdmTU9ZYzVIWHhVWU1MOWRLY05TeHlnNkVtV1VEVkhILXJJQzg1bXNqSmJyVXVSNWNQSGNVZC15dU5MMnBMSG80a1VoOFliRHY2Z9IBgAJBVV95cUxQamlwUFhuMlNoaDlUXzdOS1lmb1JodWEyQXJ1d2xuSzNyTDRLR0hwWF9GdGxTSDY1bjBXM3VkNVpvVDJ6SFA1VzZadHE0VlBJcXRES18wYThJbHZxUjdaT0N2SDlrekxKcTA4Q2l0STBzNG5DeUxjYjRTSVUwZ2wxUXBGWWhReVRaMmRiS0RGY2djaTBJMkNWcE1RYTZtSE5MTlhYSXUydkVaVEQ2WHF0R1hYWWR0dXd4VkM3X2RINFFoejZUVTZ2WG9IWmJaMlcwNjVJdHFNTlV1bjBpYW1seVFzVVlnQ2RzUEl2ckJ1TW1TVW1Uc29rYlVUYmEyamV2?oc=5",
+      "fuente": "El Español",
+      "fecha": "2026-12-14T08:45:26.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi-wFBVV95cUxNVzdXT0JzNEhuVDNMalhiQWhBUzRzSDFwdWJ2MEVxM3BaaC0tVTJnbDY4SHFyNU9RSzFPaW11OHlxaUFvRENyMDBnUzRjaEdKblUtblpUa1hqNkpqWkN0RWZOU3JrZUZRSENCQU1oMXJGbU8tNFFhZjJBRHFPZXFQYjVtdkwwbk5hWUUzeml5cVFObDJDUk11MldLYjFrZEZNZE9XSHNaSWtzQ2",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Renfe halla anomalías en el AVE Madrid-Sevilla fuera del tramo de Urda: condiciona la reapertura del corredor",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOa0NRU2NJS3RMbnlNV1cyYzZUZllLRE1vSnJCUXlxczJhNV9LZWRnaThNTGVrb2xUYkRUR1BlT1NNZGJHbXBlVlMtXzVEQW9udGlXOTR6UHJlaTZlTXVOdVRtenVBRlFyb3E0OU9tUlhENy1jVjlacGRTd19QYjg2MU04Rkp6Y0R5VEpiMm53eEE3blFncW5fM1AyU0NkREhoX3RlN3NwUGlrYVA2d1dLU3FLOEI2WXl2YTFpZWI5aVlKYUlkT1Qzcl9vWEpDZXJNM2wxYW1ZSjhPdC1iUGFxX2xQNVdnMHR0UzhQRV9OMEFYUQ?oc=5",
+      "fuente": "lavozdelsur.es",
+      "fecha": "2026-12-14T05:24:21.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxOa0NRU2NJS3RMbnlNV1cyYzZUZllLRE1vSnJCUXlxczJhNV9LZWRnaThNTGVrb2xUYkRUR1BlT1NNZGJHbXBlVlMtXzVEQW9udGlXOTR6UHJlaTZlTXVOdVRtenVBRlFyb3E0OU9tUlhENy1jVjlacGRTd19QYjg2MU04Rkp6Y0R5VEpiMm53eEE3blFncW5fM1AyU0NkREhoX3RlN3NwUGlrYV",
+      "idioma": "es"
+    },
     {
       "titulo": "Renfe avala reabrir el AVE Madrid-Sevilla pero alerta a Adif de \"anomalías\" fuera del tramo del accidente de Urda",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ2dHdXRGQ191VGNUZjRHb1hsbU1mUzRmUU5TMEdaV29OUlgzbWJzSnFZMmMzR1BxOTh3QmxRU29WUURHb25sMDhjWnBsVWFMV0NRWkV4cDI3Zk5iUnJLelY1OEVMRURkcWh2WWlEb1JyNmNwbzBDZzU5VkkxeVc0UHJSN1ljbHVwOGJXZkJUM3pxdEF3ekszcXEwZkUyQzBnRXBheVFn?oc=5",
@@ -27,6 +72,15 @@
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiggJBVV95cUxPeGxMbHE2eldacE15bTRMZ0RqV2lxZlZyallqTWpiU0xNUlZvSjktM3lCRmlRdUVsbllncXVmdmxULTg1RThfSEJsMVhjUkFNdFVYUW5HY204dFZjZDA2NEV3bEI5SW1nWkZuRmpaanFIc2xWNVZGTHZaXzVvNWdMZWZCT1hfVDZjZnUxa1F1Z0xiWi1NcTJ4SnFxNWRXSC1SNzh5a214cWVnQl",
       "idioma": "es"
+    },
+    {
+      "titulo": "Train crash kills 68 in Spain",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ldXJnSjZNNk45bHZRa0pMYWI4UXJrV2xscnpXSTQ2Uk02VzdzRXNYUHRYZGZxSnE3U3VKaWwyeFdrdEg1QVFiN0xneWlfcG04SU1PWHVLUlFQWGNMdXR2SlJVaXVTSml0bG1QTGpLTDRTTjA?oc=5",
+      "fuente": "New Age BD",
+      "fecha": "2026-12-12T11:14:00.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE1ldXJnSjZNNk45bHZRa0pMYWI4UXJrV2xscnpXSTQ2Uk02VzdzRXNYUHRYZGZxSnE3U3VKaWwyeFdrdEg1QVFiN0xneWlfcG04SU1PWHVLUlFQWGNMdXR2SlJVaXVTSml0bG1QTGpLTDRTTjA?oc=5\" target=\"_blank\">Train crash kills 68 in Spain</a>&nbsp;&nbsp;<font c",
+      "idioma": "en"
     },
     {
       "titulo": "¿Qué pasa con los billetes de tren entre Madrid y Andalucía? Los viajeros, a la espera de saber si circularán para Navidad",
@@ -60,6 +114,15 @@
       "fecha": "2026-12-11T16:10:07.000Z",
       "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/02/17/69946df29972d9-77479877.jpeg",
       "resumen": "La circulación se clausuró tras el accidente ferroviario ocurrido en la localidad toledana el 28 de octubre, que provocó el fallecimiento de 69 personas, y todavía no se ha restablecido."
+    },
+    {
+      "titulo": "Comienzan las pruebas de trenes sin pasajeros en la línea Madrid-Andalucía tras el accidente de Urda",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZTEwNlZNNU1TdTFtQWE0V3JHLTVnVnRpU0ZCejY0Yk9VcnZHQmN0MWZXSDVTQXpnX3hrSkpidzVyVFBneUFLdTFDRjlqbDM2djVGVVF0eTE4clhzYmMteklMTk9KWEZPWUxTU1N5YzlMZnNDODBEMHJSX1RKbFE5UnBWenlKcnJtMll4MXhqVnRKNnlTVzBwdXB5SdIBoAFBVV95cUxQS2VKN0NFNXViSHEtV0VLaXBCOFQwYnpGSnFOdFRnNGtuS25NdmZyUjFybkJlR2pFbGVCZW0wUHRLWU1UM1hpdjgyRll6dU13ZnhfN183Y0VndXF3RlZjQV9Gb3h6aE5lanBzUTZnNlFwU1d4M0tVeXFKQm5PQzhSNnNhTGhtUjluaThPWC1TWE5QbTE4X1hMZTBDUG43d0FY?oc=5",
+      "fuente": "Deia",
+      "fecha": "2026-12-11T14:05:35.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNZTEwNlZNNU1TdTFtQWE0V3JHLTVnVnRpU0ZCejY0Yk9VcnZHQmN0MWZXSDVTQXpnX3hrSkpidzVyVFBneUFLdTFDRjlqbDM2djVGVVF0eTE4clhzYmMteklMTk9KWEZPWUxTU1N5YzlMZnNDODBEMHJSX1RKbFE5UnBWenlKcnJtMll4MXhqVnRKNnlTVzBwdXB5SdIBoAFBVV95cUxQS2VKN0",
+      "idioma": "es"
     },
     {
       "titulo": "Luz verde a las prueba de seguridad en la línea AVE Madrid-Andalucía tras el accidente de Urda",
@@ -218,11 +281,11 @@
     },
     {
       "titulo": "Adif autoriza a Renfe, Iryo y Ouigo hacer pruebas de circulación sin pasajeros sobre la vía reparada en Urda",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQalQwWHpaaVlJc1hCbzBvU0xYY0xJdkFXRkdIQ0xFUnRpMnRYcklyaHIydzZyQWYxQlM3WHl0QzVQdERKTTF6ckNkczVYd2ROLUdENGJ1b1JBSWZYWDRTRWN3cEVBb29tenFBTHpuU3V0RjlZZ3U0RXRweXQtUDA0NTVMVkx1Zmx6OGx5VU1tNmtJMDNhSnF4UlhIVTM5R0NHSUwxMHB3bUJxa1JjUzliU0l0b19xa1NXMGxWLXQwN3VRSWxVY3E5RDEwa0pYajJQSlRR?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOREVkV3JsT04wa1J4ZFJaSFI5U3UzSVpiWmtLa2RSMnY2aWxXS3g0T094dXRLelR2YkM5YWphMXZrVlBVdWJDSjVDUEZyMXZLd1M1SGNWWk5PMy1tVzhWS21sS240MFpGdVU4LUFfcU9uUjZrQ0t2Z2U4N1lIM19kZk1mc29ZbENxOURwUWNvV3dDSTZsS2duWEcwekpXT2pFYmJiSUlVaXN0azR0TWUzS3d2ekVIU3RObFhHTjVBNHo5OUktTm81TVlESl9Yc0tiT1ow?oc=5",
       "fuente": "RTVE.es",
       "fecha": "2026-12-09T18:57:47.000Z",
       "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQalQwWHpaaVlJc1hCbzBvU0xYY0xJdkFXRkdIQ0xFUnRpMnRYcklyaHIydzZyQWYxQlM3WHl0QzVQdERKTTF6ckNkczVYd2ROLUdENGJ1b1JBSWZYWDRTRWN3cEVBb29tenFBTHpuU3V0RjlZZ3U0RXRweXQtUDA0NTVMVkx1Zmx6OGx5VU1tNmtJMDNhSnF4UlhIVTM5R0NHSUwxMHB3bUJxa1",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxOREVkV3JsT04wa1J4ZFJaSFI5U3UzSVpiWmtLa2RSMnY2aWxXS3g0T094dXRLelR2YkM5YWphMXZrVlBVdWJDSjVDUEZyMXZLd1M1SGNWWk5PMy1tVzhWS21sS240MFpGdVU4LUFfcU9uUjZrQ0t2Z2U4N1lIM19kZk1mc29ZbENxOURwUWNvV3dDSTZsS2duWEcwekpXT2pFYmJiSUlVaXN0az",
       "idioma": "es"
     },
     {
@@ -289,11 +352,11 @@
     },
     {
       "titulo": "Adif termina de auscultar la vía en Urda y la abre para que Iryo, Renfe y Ouigo circulen sin pasajeros antes de retomar el servicio",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcVgxUHctTnhYS2lTUm5uazk4TWphTFJuQ3ZHZUVDZHBwNklfbEVqYThORTRFVFlNYU56QlVJX1d2dTN2S1lLTVhQc2VidWVpTTlMbnREakNkaDFSZVRlSEc4aV80QlBfSGFnMTFZNkxURmtrTDVfT3NGbXJ4TDRSVDNDSElJQ3o5REhGZjN6c0hEdG5fc2RrZ0NiN2I2Q3RPWmprRlhGbU9nNmI0bjFoSzdQeUk1eVFPYTl6LVo3RXVmTDRZUXg5X2ZZaWVqNVJCdlhYeU1wWEYtallSQTlsd2t5Smw4QzZYYzZXLXFDNk12QTDSAfMBQVVfeXFMTXFYMVB3LU54WEtpU1Jubms5OE1qYUxSbkN2R2VFQ2RwcDZJX2xFamE4TkU0RVRZTWFOekJVSV9XdnUzdktZS01YUHNlYnVlaU05TG50RGpDZGgxUmVUZUhHOGlfNEJQX0hhZzExWTZMVEZra0w1X09zRm1yeEw0UlQzQ0hJSUN6OURIRmYzenNIRHRuX3Nka2dDYjdiNkN0T1pqa0ZYRm1PZzZiNG4xaEs3UHlJNXlRT2E5ei1aN0V1Zkw0WVF4OV9mWWllajVSQnZYWHlNcFhGLWpZUkE5bHdreUpsOEM2WGM2Vy1xQzZNdkEw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxON1ZLdW9EYmYxRnRIZmt3SG1LakVGRkQwM09IQTVKd00xUHBxLVI1QVphWVBsTFpqV1V6X01UejFQNURZT0loTEtPbXR0a3FYRTVuNk9ucVpSb0xRNU00WGVKekItcHVUelBoTjBVb3FQMHNyM185Um1rNGgwaG1iQVlXSFcwbUFDNTNyN0lCT0otcTJXRHJOQVh2bFJjNlFEMU9xREJMZ1hKZHlIQ0lLVGEwbVBoY2hqSTFtZWE1VDZ6UmdvOUZWOHdjdEFRYU5HczI0U2QtTXpBZmNsV3M2d013WXpNc2ZKdGtzSm530gHzAUFVX3lxTE1xWDFQdy1OeFhLaVNSbm5rOThNamFMUm5DdkdlRUNkcHA2SV9sRWphOE5FNEVUWU1hTnpCVUlfV3Z1M3ZLWUtNWFBzZWJ1ZWlNOUxudERqQ2RoMVJlVGVIRzhpXzRCUF9IYWcxMVk2TFRGa2tMNV9Pc0ZtcnhMNFJUM0NISUlDejlESEZmM3pzSER0bl9zZGtnQ2I3YjZDdE9aamtGWEZtT2c2YjRuMWhLN1B5STV5UU9hOXotWjdFdWZMNFlReDlfZllpZWo1UkJ2WFh5TXBYRi1qWVJBOWx3a3lKbDhDNlhjNlctcUM2TXZBMA?oc=5",
       "fuente": "20 Minutos",
       "fecha": "2026-12-09T16:55:10.000Z",
       "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcVgxUHctTnhYS2lTUm5uazk4TWphTFJuQ3ZHZUVDZHBwNklfbEVqYThORTRFVFlNYU56QlVJX1d2dTN2S1lLTVhQc2VidWVpTTlMbnREakNkaDFSZVRlSEc4aV80QlBfSGFnMTFZNkxURmtrTDVfT3NGbXJ4TDRSVDNDSElJQ3o5REhGZjN6c0hEdG5fc2RrZ0NiN2I2Q3RPWmprRlhGbU9nNm",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxON1ZLdW9EYmYxRnRIZmt3SG1LakVGRkQwM09IQTVKd00xUHBxLVI1QVphWVBsTFpqV1V6X01UejFQNURZT0loTEtPbXR0a3FYRTVuNk9ucVpSb0xRNU00WGVKekItcHVUelBoTjBVb3FQMHNyM185Um1rNGgwaG1iQVlXSFcwbUFDNTNyN0lCT0otcTJXRHJOQVh2bFJjNlFEMU9xREJMZ1hKZH",
       "idioma": "es"
     },
     {
@@ -636,65 +699,6 @@
       "fecha": "2026-12-02T20:30:00.000Z",
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi_wFBVV95cUxOd2VidlRJV1A1N3NxM2NaaW5OOUJxLWdkY1N5TVY0UmY3MXlZQTFoR1BfVVZ5V0lRVEdGR01TSjVSX0Nld2RfUktJMF9BdThwUDRqZVBzN2pPUkhJcTFpYjlqZDVvS1FISF80ZVJEYzE4ZnV4enhfT1J4bFQ4UjlrMnlVbmNYcjhkNVpHU2xQX0p4UDRzSS1DS1o5NVI0c0Z0OFVnRFpKVWxLZE",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Muere una conductora de un camión al ser arrollada por un tren en un paso a nivel en Zaragoza",
-      "url": "https://www.abc.es/espana/aragon/muere-conductora-camion-arrollada-tren-paso-nivel-20261202111924-nt.html",
-      "fuente": "ABC",
-      "fecha": "2026-12-02T11:01:17.000Z",
-      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/02/camion-zaragoza-ktNB-U40670671193q2G-1200x840@diario_abc.jpg",
-      "resumen": "Una persona ha muerto y otra ha resultado herida este miércoles en el paso a nivel de El Burgo de Ebro (Zaragoza) por la colisión entre un camión y un tren sin pasajeros de la línea convencional de media distancia Zaragoza-Reus, según ha confirmado la Guardia Civil.La conductora "
-    },
-    {
-      "titulo": "Muere la conductora de un camión al chocar contra un tren en un paso a nivel en Zaragoza: el maquinista queda atrapado y está grave",
-      "url": "https://www.20minutos.es/aragon/zaragoza/muere-conductora-un-camion-chocar-con-un-tren-sin-pasajeros-zaragoza_7068584_0.html",
-      "fuente": "20minutos",
-      "fecha": "2026-12-02T10:05:20.000Z",
-      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/02/6b0ffb41bc8dc8-06709741.jpeg",
-      "resumen": "La colisión se ha producido en uno de los pasos a nivel de la zona. El maquinista ha resultado gravemente herido, aunque, en principio, no habría más víctimas."
-    },
-    {
-      "titulo": "Muere la conductora de un camión arrollado por un tren en un paso a nivel en El Burgo de Ebro (Zaragoza)",
-      "url": "https://www.eldiario.es/aragon/sociedad/muere-camionera-chocar-vehiculo-tren-paso-nivel-burgo-ebro-zaragoza_1_13710209.html",
-      "fuente": "eldiario.es",
-      "fecha": "2026-12-02T09:59:46.000Z",
-      "imagen": "https://static.eldiario.es/clip/819f0d3f-25fc-41de-bdcf-0478ff3c8c05_16-9-discover-aspect-ratio_default_0.jpg",
-      "resumen": "El maquinista, herido grave, ya ha sido trasladado al hospital. El tren circulaba sin viajeros en el momento del accidente. El alcalde exige la eliminación de cuatro pasos a nivel sin barrera Herido un maquinista tras descarrilar un tren de mercancías en Zaragoza Una mujer ha fal"
-    },
-    {
-      "titulo": "Muere la conductora de un camión al chocar con un tren sin pasajeros en Zaragoza: el maquinista, gravemente herido",
-      "url": "https://www.elmundo.es/aragon/2026/12/02/6b0fe97ee85eceb5278b459e.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-02T09:53:30.000Z",
-      "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/02/17962045342884.jpg",
-      "resumen": "Según ha confirmado Adif, el siniestro no afecta a la línea de alta velocidad Leer"
-    },
-    {
-      "titulo": "La AITAT despliega a técnicos aéreos y marítimos en Urda para investigar el accidente de tren antes de reabrir la línea",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPMmhQS0ZDcl9EM0U0Ui1DRXB4emtuWFZSd1lyTWpwX3IzaG1EaWQwUk9QMHZZRDNNQlVxRkJfTExuOVpOUWs0eXdGdTBiUnFOMERDZnlON2ttbkdJajV2M2JrWTc4SFpuUHB3UXJYdU9kNkpHQkJ5SlZHMmxCVWZBWUVVRXR5UnVCLVhmQ1hmdGd4XzJKaWJMTlVzVUVTLVRZX0toNDlEZ3c5VkxVZlR5NXBRQWpqRUp0bGw2ZlgxRDRuY3QxaWF2TC14M1RhR2FWVTZCN3lvZnoxQ1JqS2cxckh3RmVMNU9Vd0R4UWx0X3BZdlpfb05wbDhsTGtfb0cwUDI0RHRB0gGLAkFVX3lxTE1sZ1cyRmRIeEZ5dUJ1OGNoUkRUT2xteWQ3WlpydDhnZHh2dWxFSGpYQ0xranFjUlQ3QkYxbGk4WVo4RGFTMlhUTmVpLWhRSmo3WUM5YkRJaldfNVhIM21NakZBb19sX0xlWDRMd3VRUjNmeVExTUhfSzNxY2tZeXljZVBmdmxOazVieWpWS3hRQ3Ztd0g0Nkt2MXpJU3JrbVBuVTU1RFVYd1FubTJUVzdwQmswTEcwN1VZY2tMZnI5S0w1bzNlODRBQmRDS0dKRXdDeDg2WEw5bmxhanBhaUJFMmtoN0plNDVWWEpGb1FyLTllNnJFNWVNYUthc0diY1pmcGxnc25XU19sVQ?oc=5",
-      "fuente": "El Español",
-      "fecha": "2026-12-02T04:00:00.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMihgJBVV95cUxPMmhQS0ZDcl9EM0U0Ui1DRXB4emtuWFZSd1lyTWpwX3IzaG1EaWQwUk9QMHZZRDNNQlVxRkJfTExuOVpOUWs0eXdGdTBiUnFOMERDZnlON2ttbkdJajV2M2JrWTc4SFpuUHB3UXJYdU9kNkpHQkJ5SlZHMmxCVWZBWUVVRXR5UnVCLVhmQ1hmdGd4XzJKaWJMTlVzVUVTLVRZX0toNDlEZ3c5Vk",
-      "idioma": "es"
-    },
-    {
-      "titulo": "\"El tren perdió 38 millones de viajeros en los primeros nueve meses del año, no había ocurrido lo de Urda, hay que recuperar la confianza en el tren, pero claro, a ver cómo se hace eso\"",
-      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQNW1tZFAzV2V6dUs0WG80ZThMRjdNQnBTNnpWTkQwaEIwOHcwQ1RZbkFRd3AyX2xBbFl0cTk3WHI3N0tSSXl3Q2pjQlFoTnRQSktJUDNMZUxKbHVja2J5blBZSUdueVVBcFBIVjktQkVCVEVvelNuLWo3bWs3dXFkMTdva2FhOW5JZGdmTklNSXhfSWJ2V3BpME0ydU40UVRYNDdlcFBXSTlZMmxfZC15ZU50Ympzam0tZmIwNnBoTVhEZERRZGsyQVVUNGhVZTZBOW1Gd1R0M0VQUmIwaTExLS1ZclpQbjYwYURoWHRURWZzYUYtLTN5dkdhNzg1LXlaaEQ5YVlTNUhjMF9OaUFfVFBEQzlyTmcwR0x4UlZVSEphMkZOQlNvOGxJeDNNYkhoQlpz0gG4AkFVX3lxTFB6LTNJSk11eWh1ZnlvTTIweU1rSU9NYjdWYWpaX2o2WlhhYmlLeGVIQ2FGUEdDUkhmWjJaN08yY3d3cWM2ZnVZZXRrVHAzakhReXd1UV9mZzRRUFNVdjBZdVdIdFZjN2tNWm9BSUEtNkJtSjFnTWVqeUQ0T3pVUEdHRkZnbVlBNmdiakFheXUydkxGOUQ4eEI2S3MyajljbGs1eUlWWjlScnhhQzhGNW5MQ0I1T09wN2FTM1Bzb2c4ZUZuZVN6NFByTThmT0J3em5QcHpacDVZVlV6OGYycDlXbmo0S1BobkZHQXV4anAtaUZDYkNJTkEySW1RMDVyX2E1NFNZVXRhX1ZBekQ2TEUtTVVFelJ6dUpwZFg3ako0bVVqNXhWV2xaTHB5T2h4d3lGWFhobUsxUg?oc=5",
-      "fuente": "COPE",
-      "fecha": "2026-12-01T22:04:46.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiswJBVV95cUxQNW1tZFAzV2V6dUs0WG80ZThMRjdNQnBTNnpWTkQwaEIwOHcwQ1RZbkFRd3AyX2xBbFl0cTk3WHI3N0tSSXl3Q2pjQlFoTnRQSktJUDNMZUxKbHVja2J5blBZSUdueVVBcFBIVjktQkVCVEVvelNuLWo3bWs3dXFkMTdva2FhOW5JZGdmTklNSXhfSWJ2V3BpME0ydU40UVRYNDdlcFBXSTlZMm",
-      "idioma": "es"
-    },
-    {
-      "titulo": "El tren perdió 38 millones de pasajeros antes del accidente de Urda",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZHdOTEp6SWlSSXlYdmRUT20tTjYwaFl3aUZheUpWcGdBVXBzSkU4S3BacUdVUzI2eDFnaUNHbERNQU14UHhmel94clJNelpEcWE1WGRod09JTUF3YkdETDEyTTNRNzV4OGpMSXM4OTZFM0pRM2E2VW0xa0VDcmlIUXNqazVmeXZTbnBmR2o5QlNPM2FVR0VVMFdvOTBwbWxPV19ZU292Rm1rZThhTTZSZVZKbEoyWjVoa0xJWjV3?oc=5",
-      "fuente": "El Nacional.cat",
-      "fecha": "2026-12-01T16:54:28.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOZHdOTEp6SWlSSXlYdmRUT20tTjYwaFl3aUZheUpWcGdBVXBzSkU4S3BacUdVUzI2eDFnaUNHbERNQU14UHhmel94clJNelpEcWE1WGRod09JTUF3YkdETDEyTTNRNzV4OGpMSXM4OTZFM0pRM2E2VW0xa0VDcmlIUXNqazVmeXZTbnBmR2o5QlNPM2FVR0VVMFdvOTBwbWxPV19ZU292Rm1rZT",
       "idioma": "es"
     }
   ],
