@@ -1,13 +1,38 @@
 {
-  "actualizado": "2026-12-15T13:27:21.315Z",
+  "actualizado": "2026-12-16T06:45:55.499Z",
   "noticias": [
     {
-      "titulo": "La línea de alta velocidad entre Madrid y Andalucía reabre el 17 de diciembre tras dos meses cerrada por Urda, aunque solo circularán el 60% de los trenes",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPaVJSN2tDTWdHZ0owTDFlS1BGZU5mVnVtQnh3QlA4VmJ5aHIzbHJPbXp0ZVo5dFhjX2dCNG9XMVhGaDNOM0tGWWFKb1FVTm9wUFJWdUYzc1dYa3JoVHgxbmpwNVltVzVTOW1wRXVLQ3FwRmNOU2IxekdzRlVKdTQ4eEVhQnhrcHBmTndQc08xRHJwMGdYQkpHb2U3bkVXNGRyRzdqOXBLVllnTlNfeFk3N0NHR2U1ZG9Fc3ZOcGNYdlhlTGVZanVrbGRKUkVoeU93Ny1CazF0T2t4ZnJqUkNfVzRSMEZUeldtQ3Iyc0swR1ozNk5FSV9ZMnU1eW96d0xJ0gGUAkFVX3lxTFBNQ1hSNS1YNjlIMXBjTFpDTW5sUk1oN2hZblNpZkNrS2F0eWtHbHdEUGxUVi00U1ZNLWxNRThMVFY2VXdpLUtqVldQMlFwSjYycGp5RVBJRHhYLTFyOEdXRExLRExKMkFTejZDb2ZRYW5fYkJCU3llV0VyekNXaGdNMkZPUkI5ZU9HX1I1Z0pqb0pFSFQ3UHdOcVJzNVNuTlRfOGNEbjVnZlVfRGFZY29ycUxkU1UyZUhHRkNmZElSRlNLMlJjbmhEZk13RGcwa2tVVFk5OWI2dlZsSHFqMkgtb2JaTm5KM2VralFEeHNPaTJRZmNUcTJka1N3azRiMTdqT3B1c1N2TjdOODZWUDZya014aw?oc=5",
-      "fuente": "La Razón",
-      "fecha": "2026-12-15T12:04:26.000Z",
+      "titulo": "Desconfianza y cautela ante la reapertura del AVE Madrid-Sevilla",
+      "url": "https://www.abc.es/espana/desconfianza-cautela-ante-reapertura-ave-madridsevilla-20261216012548-nt.html",
+      "fuente": "ABC",
+      "fecha": "2026-12-16T00:27:00.000Z",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/16/1506179925-R60CfyOd2mWdSyYEqZTRGAM-1200x840@diario_abc.jpg",
+      "resumen": "El corredor del AVE Madrid-Sevilla recupera este jueves apenas el 60% de sus circulaciones tras cincuenta días cerrado por el siniestro de Urda en el que murieron 69 personas. Los maquinistas validan la reparación del tramo, pero advierten de limitaciones de velocidad vigentes y "
+    },
+    {
+      "titulo": "Los negocios de Atocha, al límite tras 51 días sin AVE: «Antes era un continuo trasiego de gente y ahora está casi vacío»",
+      "url": "https://www.abc.es/espana/madrid/atocha-pierde-ventas-tras-dias-ave-era-20261216012553-nt.html",
+      "fuente": "ABC",
+      "fecha": "2026-12-16T00:25:53.000Z",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/16/pasillo-R1haDqv5r2y3yPuWP8xlTxH-1200x840@diario_abc.jpg",
+      "resumen": "Los trenes de alta velocidad entre Madrid y Andalucía volverán a circular este jueves, después de 51 días de interrupción, tras el accidente ferroviario de Urda . La estación madrileña ha pasado casi dos meses con buena parte de sus conexiones con el sur suspendidas y sus comerci"
+    },
+    {
+      "titulo": "Reapertura del AVE Madrid-Sevilla: vuelve el jueves 17 de diciembre tras el accidente de Urda",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jZEs3cU5hRXdiMDE4QWpuTnNrUzBLeXNMSkUxSFZrSzc2MHpRZ2dtMEJrT29xd0ZZWmFuSzZscS1vcjJibHU4QzR0QTlVWXkwSDR3Qm92MU1ibi1HcUN2bUZONk1JWUtGdjJhTg?oc=5",
+      "fuente": "Qué.es",
+      "fecha": "2026-12-15T22:21:04.000Z",
       "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMigAJBVV95cUxPaVJSN2tDTWdHZ0owTDFlS1BGZU5mVnVtQnh3QlA4VmJ5aHIzbHJPbXp0ZVo5dFhjX2dCNG9XMVhGaDNOM0tGWWFKb1FVTm9wUFJWdUYzc1dYa3JoVHgxbmpwNVltVzVTOW1wRXVLQ3FwRmNOU2IxekdzRlVKdTQ4eEVhQnhrcHBmTndQc08xRHJwMGdYQkpHb2U3bkVXNGRyRzdqOXBLVllnTl",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1jZEs3cU5hRXdiMDE4QWpuTnNrUzBLeXNMSkUxSFZrSzc2MHpRZ2dtMEJrT29xd0ZZWmFuSzZscS1vcjJibHU4QzR0QTlVWXkwSDR3Qm92MU1ibi1HcUN2bUZONk1JWUtGdjJhTg?oc=5\" target=\"_blank\">Reapertura del AVE Madrid-Sevilla: vuelve el jueves 17 de dic",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Renfe recupera los 22 Avant diarios entre Madrid, Ciudad Real y Puertollano tras el accidente de Urda",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQY2hNWG5SV3NTa2NESWU2cHZ3Z0QtaXJ4THVVdVpuWEc3cGxpNU1hSDdmRHRxSEozSGh0MHB2WWxrblRER2I1TVBxam0zRS1hNUVkWDFhTnVZbXpBM2dlRkZBemx0Tm40NHB3MGRicWNkUlhXLXBTTWtsRE5kNWFKRFhXMXZTMTd0SlJCSm1WaVlqUmJLSzZBWFJSaXdpbml2RGZsOXc4bjJoYXlfZlV1cnZMeUp1YUlXZ3dRclpqanc1S2UtdzkxX2VRRmFwRUI4NFZtQURVU3pJVlFBMThtUDdR0gHnAUFVX3lxTFBLM2tGVHBuZE9nWWlVcEVzdUp1M29NZDRCRmY0UEJ2V01wNkNIams2QnplbzB3ZHBselZheGFnT2hzSVoyOE1DRTZEQkI3N29UaWVWekVTSGFpUmgwZkY4WjZkb2NtYTlpb0Z3VGkwX25vSUNJY29jZ29NSUVzRUtWTFFQR1dHT1NvT0h6NzdoTnRuZFhDWFhmSnBtcHhYc1hQcDZZTXB1SkxSSWFoXzNjdk1NZGJmZkVncG5EMkdfVE5ET1VsMEhQNUNhZGJtdHNDdEZteUdiU1lLVkZwaWJvRkFadXJLcw?oc=5",
+      "fuente": "Elplural.com",
+      "fecha": "2026-12-15T19:24:09.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxQY2hNWG5SV3NTa2NESWU2cHZ3Z0QtaXJ4THVVdVpuWEc3cGxpNU1hSDdmRHRxSEozSGh0MHB2WWxrblRER2I1TVBxam0zRS1hNUVkWDFhTnVZbXpBM2dlRkZBemx0Tm40NHB3MGRicWNkUlhXLXBTTWtsRE5kNWFKRFhXMXZTMTd0SlJCSm1WaVlqUmJLSzZBWFJSaXdpbml2RGZsOXc4bjJoYX",
       "idioma": "es"
     },
     {
@@ -27,6 +52,15 @@
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSmUzVC1aWXdZSFNiXzMtMUVCMkp6Wm5ia254QVBLaFd6dHJiMF80SVluelRHTFN0UmFIMmsweWF1Z2U5T1M4V2NNLWlkRzI3aXVkSlJUeTltbTkyUGZNVzIzeTFNVHZuYVEyX0VWWnExWXhYRUZ1UEhRdjZ6V1c0NW1fWWNJTEk3dVExdE1wcEFtZTJYVHJCaHg3SWkyT2FRWjJOWjR2UTNNWU",
       "idioma": "es"
+    },
+    {
+      "titulo": "Train crash kills 68 in Spain",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5PTGprZEhUXzZDaGN4OS1WN0htNkgwNWVVRWoxdmpEaHJOemxEdmxXSVNBUXJGdmR6dXhiNkd1dFFfX2VZdWJNMFhLelMyR3Z5Q0Y5OGktT3FOQjExOHJvRFNZWlpwY0didUg4?oc=5",
+      "fuente": "New Age BD",
+      "fecha": "2026-12-15T10:51:03.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5PTGprZEhUXzZDaGN4OS1WN0htNkgwNWVVRWoxdmpEaHJOemxEdmxXSVNBUXJGdmR6dXhiNkd1dFFfX2VZdWJNMFhLelMyR3Z5Q0Y5OGktT3FOQjExOHJvRFNZWlpwY0didUg4?oc=5\" target=\"_blank\">Train crash kills 68 in Spain</a>&nbsp;&nbsp;<font color=\"#6f6f",
+      "idioma": "en"
     },
     {
       "titulo": "Spain to reopen Madrid-Seville high-speed rail line after train crash",
@@ -62,6 +96,24 @@
       "fecha": "2026-12-15T09:13:00.000Z",
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYnVVWnF5SkE1YlVfcExCU19zZF9GOWF0WVVWX0FpVFBiNmJSRUw3Um5XOHRJd1R4LVhSMHU5Y0hndUhDdlZ3alR4TEJYdUdwTFFVeDF4UDBqOEdCdDZDbkpFa3FBYlotbGxNLTZWbUNKdDFOWW1rRmlZMWVFc0NuQVRGcHVqX1YtOU56ZlNxMXZudndtY0l0WmVHVTN3M204c0p3SnFaTW4xaT",
+      "idioma": "es"
+    },
+    {
+      "titulo": "La línea de alta velocidad entre Madrid y Andalucía reabre el 17 de diciembre tras dos meses cerrada por Urda, aunque solo circularán el 60% de los trenes",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPaVJSN2tDTWdHZ0owTDFlS1BGZU5mVnVtQnh3QlA4VmJ5aHIzbHJPbXp0ZVo5dFhjX2dCNG9XMVhGaDNOM0tGWWFKb1FVTm9wUFJWdUYzc1dYa3JoVHgxbmpwNVltVzVTOW1wRXVLQ3FwRmNOU2IxekdzRlVKdTQ4eEVhQnhrcHBmTndQc08xRHJwMGdYQkpHb2U3bkVXNGRyRzdqOXBLVllnTlNfeFk3N0NHR2U1ZG9Fc3ZOcGNYdlhlTGVZanVrbGRKUkVoeU93Ny1CazF0T2t4ZnJqUkNfVzRSMEZUeldtQ3Iyc0swR1ozNk5FSV9ZMnU1eW96d0xJ0gGUAkFVX3lxTFBNQ1hSNS1YNjlIMXBjTFpDTW5sUk1oN2hZblNpZkNrS2F0eWtHbHdEUGxUVi00U1ZNLWxNRThMVFY2VXdpLUtqVldQMlFwSjYycGp5RVBJRHhYLTFyOEdXRExLRExKMkFTejZDb2ZRYW5fYkJCU3llV0VyekNXaGdNMkZPUkI5ZU9HX1I1Z0pqb0pFSFQ3UHdOcVJzNVNuTlRfOGNEbjVnZlVfRGFZY29ycUxkU1UyZUhHRkNmZElSRlNLMlJjbmhEZk13RGcwa2tVVFk5OWI2dlZsSHFqMkgtb2JaTm5KM2VralFEeHNPaTJRZmNUcTJka1N3azRiMTdqT3B1c1N2TjdOODZWUDZya014aw?oc=5",
+      "fuente": "La Razón",
+      "fecha": "2026-12-15T09:07:37.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMigAJBVV95cUxPaVJSN2tDTWdHZ0owTDFlS1BGZU5mVnVtQnh3QlA4VmJ5aHIzbHJPbXp0ZVo5dFhjX2dCNG9XMVhGaDNOM0tGWWFKb1FVTm9wUFJWdUYzc1dYa3JoVHgxbmpwNVltVzVTOW1wRXVLQ3FwRmNOU2IxekdzRlVKdTQ4eEVhQnhrcHBmTndQc08xRHJwMGdYQkpHb2U3bkVXNGRyRzdqOXBLVllnTl",
+      "idioma": "es"
+    },
+    {
+      "titulo": "La alta velocidad Madrid-Andalucía reabre el jueves 17 con el 60 % de los trenes que circulaban antes del accidente de Urda",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQM09xcklzVGVYOWFSelZObldNaV9QcVZ0NGVobW4zSlhRT0N0bW5lRXk0UUlOdUtsbU1icjV0MGRPX2NQNjY0eW9hMDlZZG1CdnZjNDFaWFgzRTdEN2lVallncU9vVWh5R2pVb0VDZHpyWWZTLWFNSHNMd1Zxbm5hem1JRXNGOFZ0X1VtWWsxU2hJQ0F3TDRGQ2oxVkZsaWs3WndZUW9vUWJGQmlPWE1MWS1iVVRiUktGV01OcDU4S252N0E5WkdXWVhOQ294Vy1wNGNPRdIB2gFBVV95cUxQUC02eDRDUnF3a0ljdkF4RHd5R2NQbzBhVkNBN2kyUC1ycmhIeFp1ai1aeTFqdVRYY0VEWHllc2hpamdhQWlEV0JYbmluWDN1YXFiQ2cwRU1aSENIUnN4YWFzN3pCbGpEbnJ6MGpjeGhUeXdqYjNVMk40WUJQaUJuX09rdGIwT3VfV2RMdVVoUGhxSDhTV3UyQ2hYOENxc2djakxRLTNCZHhWa2JHNm5Yc1cyY3dUYW1INUU1cmUtV1VabDRaWHdXODJRTS1VUmI0R24tWno4NnVvZw?oc=5",
+      "fuente": "El Debate",
+      "fecha": "2026-12-15T09:02:08.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxQM09xcklzVGVYOWFSelZObldNaV9QcVZ0NGVobW4zSlhRT0N0bW5lRXk0UUlOdUtsbU1icjV0MGRPX2NQNjY0eW9hMDlZZG1CdnZjNDFaWFgzRTdEN2lVallncU9vVWh5R2pVb0VDZHpyWWZTLWFNSHNMd1Zxbm5hem1JRXNGOFZ0X1VtWWsxU2hJQ0F3TDRGQ2oxVkZsaWs3WndZUW9vUWJGQm",
       "idioma": "es"
     },
     {
@@ -162,21 +214,12 @@
     },
     {
       "titulo": "Accidente de trenes en Toledo: al menos 68 muertos tras el choque entre un Iryo y un AVE en la línea de Madrid-Andalucía",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPeGxMbHE2eldacE15bTRMZ0RqV2lxZlZyallqTWpiU0xNUlZvSjktM3lCRmlRdUVsbllncXVmdmxULTg1RThfSEJsMVhjUkFNdFVYUW5HY204dFZjZDA2NEV3bEI5SW1nWkZuRmpaanFIc2xWNVZGTHZaXzVvNWdMZWZCT1hfVDZjZnUxa1F1Z0xiWi1NcTJ4SnFxNWRXSC1SNzh5a214cWVnQlltUHZ4UkNDVTVzay1GeXZFdlFiY0ROUGx4UTRRY1czenljZDU3ekF6cDRfSW5ycThQbzRGYVlmaW5LMXZqTFBFV0RTeXFNQmlzU0ktWmszcDhBQV9SdlE?oc=5",
-      "fuente": "diariolavanguardia.com",
-      "fecha": "2026-12-12T23:36:53.000Z",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYkcxSF8zZS1STElNNFh1dDFtLUpHbUVnOFpkenJmX0lldTJrb0N3NlM0R0tLNEdnRVREYlBFeUZ0dnBCRHU0cmRhY0dPel9hT0t3YUtJakRVLWpMVUFqX2VfUEVzbFpzaUFRV29zeEZvdFZfXzczd2JLSDBHQjk4R3k5NVV0bF83MDVBam11RUQ4ODcz?oc=5",
+      "fuente": "cedarnews.net",
+      "fecha": "2026-12-13T00:51:02.000Z",
       "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiggJBVV95cUxPeGxMbHE2eldacE15bTRMZ0RqV2lxZlZyallqTWpiU0xNUlZvSjktM3lCRmlRdUVsbllncXVmdmxULTg1RThfSEJsMVhjUkFNdFVYUW5HY204dFZjZDA2NEV3bEI5SW1nWkZuRmpaanFIc2xWNVZGTHZaXzVvNWdMZWZCT1hfVDZjZnUxa1F1Z0xiWi1NcTJ4SnFxNWRXSC1SNzh5a214cWVnQl",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPYkcxSF8zZS1STElNNFh1dDFtLUpHbUVnOFpkenJmX0lldTJrb0N3NlM0R0tLNEdnRVREYlBFeUZ0dnBCRHU0cmRhY0dPel9hT0t3YUtJakRVLWpMVUFqX2VfUEVzbFpzaUFRV29zeEZvdFZfXzczd2JLSDBHQjk4R3k5NVV0bF83MDVBam11RUQ4ODcz?oc=5\" target=\"_blank\">Acciden",
       "idioma": "es"
-    },
-    {
-      "titulo": "Train crash kills 68 in Spain",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ldXJnSjZNNk45bHZRa0pMYWI4UXJrV2xscnpXSTQ2Uk02VzdzRXNYUHRYZGZxSnE3U3VKaWwyeFdrdEg1QVFiN0xneWlfcG04SU1PWHVLUlFQWGNMdXR2SlJVaXVTSml0bG1QTGpLTDRTTjA?oc=5",
-      "fuente": "New Age BD",
-      "fecha": "2026-12-12T11:14:00.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE1ldXJnSjZNNk45bHZRa0pMYWI4UXJrV2xscnpXSTQ2Uk02VzdzRXNYUHRYZGZxSnE3U3VKaWwyeFdrdEg1QVFiN0xneWlfcG04SU1PWHVLUlFQWGNMdXR2SlJVaXVTSml0bG1QTGpLTDRTTjA?oc=5\" target=\"_blank\">Train crash kills 68 in Spain</a>&nbsp;&nbsp;<font c",
-      "idioma": "en"
     },
     {
       "titulo": "¿Qué pasa con los billetes de tren entre Madrid y Andalucía? Los viajeros, a la espera de saber si circularán para Navidad",
@@ -652,51 +695,6 @@
       "fecha": "2026-12-04T13:11:47.000Z",
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMW5TZnFpWHBaNHNYSEUtT0hNRE9wdi16OUJNV3FIdFA4M1pWVWdmSjJjeEc3OEk4RjRJOU9QcmtmTHJsTndod2FKUlhWYndhV0RyVU92SEdTRW05UDc1VkVWd2FHci1iNmkzYy1zSXFCeng4YXdUbnJQWEZYSE51UWROWGNyeGZjenU4RG94aHJXMHBvN2RUemZNUDNYN1NMV1hCdUZsQnlvSl",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Austin Hartman (20), superviviente del tren de Urda, relata su historia desde el Hospital de Ciudad Real: \"Cuando salga quiero ver a toda mi familia y salir a la naturaleza\"",
-      "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxOZko0clkzOW5wYks1Vk5ySHc0MWsyMVpFZ1ZBS1hrczFBQWZxZDROTGRfRjJPVm1aT0JaTnRMbFhxS28tTWJUN3RaWVRGX3RZY0lJNHVQLWdwSmdUV1daNGNYU0RZSkM3Mk1EMGhfdFdsRjUyV2Z4NFM3YzcwWk5uTnc3YWpOb3JxVDZ3aGd1TkRLQkZ5dDd2ZFQ2RlU5R1Rka096dnNXN1pyMEFWaWczZzlPUXotNDZsWmlNSnpOZ3VKU0xRWjRxQzNfelF1azBhUFpMeHpMY2t5bW5KUEtseXBQa2M0QUNmTXlwYUkzZHZaZnhyek84VmowcHdxS29weV9uQTlSX2dGemFXZUlEMXJHSzVLVEc2c2VNS0RJTmU4SlZ0TFVRVWhsVDRfNE1wbDFJaGExSk5GSGl6T0taWFNJdWpfYmo5WmIzNlBzaEtKcHJxaGtreTBzUWI2U1EyNHFJ0gHjAkFVX3lxTE5mSjRyWTM5bnBiSzVWTnJIdzQxazIxWkVnVkFLWGtzMUFBZnFkNE5MZF9GMk9WbVpPQlpOdExsWHFLby1NYlQ3dFpZVEZfdFljSUk0dVAtZ3BKZ1RXV1o0Y1hTRFlKQzcyTUQwaF90V2xGNTJXZng0UzdjNzBaTm5Odzdhak5vcnFUNndoZ3VOREtCRnl0N3ZkVDZGVTlHVGRrT3p2c1c3WnIwQVZpZzNnOU9Rei00NmxaaU1Kek5ndUpTTFFaNHFDM196UXVrMGFQWkx4ekxja3ltbkpQS2x5cFBrYzRBQ2ZNeXBhSTNkdlpmeHJ6TzhWajBwd3FLb3B5X25BOVJfZ0Z6YVdlSUQxckdLNUtURzZzZU1LRElOZThKVnRMVVFVaGxUNF80TXBsMUloYTFKTkZIaXpPS1pYU0l1al9iajlaYjM2UHNoS0pwcnFoa2t5MHNRYjZTUTI0cUk?oc=5",
-      "fuente": "COPE",
-      "fecha": "2026-12-04T12:00:45.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi4wJBVV95cUxOZko0clkzOW5wYks1Vk5ySHc0MWsyMVpFZ1ZBS1hrczFBQWZxZDROTGRfRjJPVm1aT0JaTnRMbFhxS28tTWJUN3RaWVRGX3RZY0lJNHVQLWdwSmdUV1daNGNYU0RZSkM3Mk1EMGhfdFdsRjUyV2Z4NFM3YzcwWk5uTnc3YWpOb3JxVDZ3aGd1TkRLQkZ5dDd2ZFQ2RlU5R1Rka096dnNXN1pyME",
-      "idioma": "es"
-    },
-    {
-      "titulo": "La Junta pide seis meses de tren gratis para los viajeros habituales de Ciudad Real y Puertollano afectados por el accidente de Urda",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNTVpWbTlkdTFjUFh4X2EtdkF5Z0tlOHJyVHg1UDg2Smw1MzJJZkpMSTBibXVsR3M0azR3UUpNWHBBQWhFa2JEcjAzSUVoVkxVVm5fblM3TmlpUkNJZzRXTElmMGRzclNReWFfd0lSbUtQcWx3cmU5NWZlVXN0TGxyQVJlVzVoUXNhSENSLTNGbVhMOXVVZW5fR3VsS25hc1pBUVh2bzZOaHo0a2F2bWxHSUhRcnhua29DOFNaQzRYcFVYd0k0eXdpdU1NelpDR3h2emFxQWlEVGh6Y1pidEJDdWpCX01HVmY5YjJNZExGaVdNZWN5SUNBUThTVTRyWkJnVjJVQ1JBSWVqbG1VWVF3?oc=5",
-      "fuente": "enTomelloso.com",
-      "fecha": "2026-12-04T08:37:47.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMijwJBVV95cUxNTVpWbTlkdTFjUFh4X2EtdkF5Z0tlOHJyVHg1UDg2Smw1MzJJZkpMSTBibXVsR3M0azR3UUpNWHBBQWhFa2JEcjAzSUVoVkxVVm5fblM3TmlpUkNJZzRXTElmMGRzclNReWFfd0lSbUtQcWx3cmU5NWZlVXN0TGxyQVJlVzVoUXNhSENSLTNGbVhMOXVVZW5fR3VsS25hc1pBUVh2bzZOaHo0a2",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Trágico choque de trenes en España: 46 muertos y 179 heridos",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQUliNGtPeDN6bG5fUjdGT1N6eEx4QVlqRXVJUVpxVXBmSW5NZjJwcHl5elhMcDhvWFM1RGE2dEd5Yi1aa20zVWVVQVhaVUQxVl9kLWlWdkJFR054S0lJQW9HSUJNZU5UTFN2bWcxeUFDZkxFMm1KMEUtOEl3YWw3bjViXzRVLV91a2lmaXB2RWZJQ3pLUUE?oc=5",
-      "fuente": "Radio Buenos Aires AM 1350",
-      "fecha": "2026-12-04T08:00:00.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNQUliNGtPeDN6bG5fUjdGT1N6eEx4QVlqRXVJUVpxVXBmSW5NZjJwcHl5elhMcDhvWFM1RGE2dEd5Yi1aa20zVWVVQVhaVUQxVl9kLWlWdkJFR054S0lJQW9HSUJNZU5UTFN2bWcxeUFDZkxFMm1KMEUtOEl3YWw3bjViXzRVLV91a2lmaXB2RWZJQ3pLUUE?oc=5\" target=\"_blank\">Trág",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Repairs finished on Madrid-Andalucia high-speed line after Toledo train disaster – but still no date for reopening",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTEk3Qnl0bkFYVXBYMWxETjNjZE45eGJUY09uOFQ5eUR4VGZYVlowMDBVeDdlaExIUGVpbW9qY2RQX1VBNHVZV2JRU25TRWhWZnEtdG5Hc0lKbVBKUnFHNnhPaFZtZ3JyS3p0dzhwY3NEWThObTVncFFCQ3AwMExTS3ZQXzJuT2RBRXY1aFMyODhydTg?oc=5",
-      "fuente": "Olive Press News Spain",
-      "fecha": "2026-12-04T07:45:00.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPTEk3Qnl0bkFYVXBYMWxETjNjZE45eGJUY09uOFQ5eUR4VGZYVlowMDBVeDdlaExIUGVpbW9qY2RQX1VBNHVZV2JRU25TRWhWZnEtdG5Hc0lKbVBKUnFHNnhPaFZtZ3JyS3p0dzhwY3NEWThObTVncFFCQ3AwMExTS3ZQXzJuT2RBRXY1aFMyODhydTg?oc=5\" target=\"_blank\">Repairs ",
-      "idioma": "en"
-    },
-    {
-      "titulo": "Adif confirma que han concluido las obras en el tramo Madrid-Sevilla afectado por el accidente de Urda",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUUY4dU1Ld1ZzU3lQQjh1a04yM3ZPY1dtVGlyX3l1eXVtT2M0U1hTeW1SdmVjWUN4ak1JR3FVS1pWcWlxNmZZdkwxZHl4RG9OQTQyZkVHWDhUVXY5NC0taFpOOUdESkw5blRxakw3ZnFEajAxOTNib2RtRVhUM1BqZWFONHBZZjEzNnZ6dC1mazFfU3JJM2pjelV4VUhnVmYxRTNucXBlSlhXQkVUWnNOWDhobEVaT3VENDV6QzBSTFBOMmF2T1dtWNIBzgFBVV95cUxNaUhhR1VsRGNkNU9OTXBkSER2Rmd4Skg1VDZRLVA1M1oyM1ZTcjhUWDJ1OFhMS25QYTJtaWdTZ0cyTWx4MHVtbWp3TFJpMkJDaHNDQ2t6dm51MzB0d3czbVc5elAtUVNLaHNKSk8xNmVJU1BPaERpWDJWdnhtWTV3VjlzNjVjM3NTazRNb2pVdm0tOWVqS2hsYmxOV3ZvYW5ZSGd4QnlaOTd0RUdNSkRiMXJlMExrY0F1NWV6OTRMZEVfbGZEQjRvUHVlc0p2dw?oc=5",
-      "fuente": "Elplural.com",
-      "fecha": "2026-12-03T19:21:00.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUUY4dU1Ld1ZzU3lQQjh1a04yM3ZPY1dtVGlyX3l1eXVtT2M0U1hTeW1SdmVjWUN4ak1JR3FVS1pWcWlxNmZZdkwxZHl4RG9OQTQyZkVHWDhUVXY5NC0taFpOOUdESkw5blRxakw3ZnFEajAxOTNib2RtRVhUM1BqZWFONHBZZjEzNnZ6dC1mazFfU3JJM2pjelV4VUhnVmYxRTNucXBlSlhXQk",
       "idioma": "es"
     }
   ],
