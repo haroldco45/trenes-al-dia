@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T17:52:22.839Z",
+  "actualizado": "2026-12-16T23:55:46.113Z",
   "noticias": [
     {
       "titulo": "Castilla-La Mancha avala la reapertura del AVE Madrid-Andalucía tras el accidente de Urda: \"No hay motivos para desconfiar\"",
@@ -14,7 +14,7 @@
       "titulo": "Urda fatal collision prompts soul searching across Spain’s rail industry",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ05XcTdlOFFtOXE0WkZvZXhjOWo5b1paS0FyQWVKZGxUMDJEZEx4ZEZzZkZCTFdCSWd0QUFlSms1elZJc2UtRXRpSTg4YzJESkthZWE0cjBQWjV4NHJfSFZpMEo4WXRZMF9GRFc0dTVORjB0YWRnZ0Jya0llMkFCY2t2OEdVbUdEdXZBMWdVMkQtNzNYN2sySHZSdHo4dC1UaGUtVkh1MjNDRFJ0SkE?oc=5",
       "fuente": "International Railway Journal",
-      "fecha": "2026-12-16T12:39:07.000Z",
+      "fecha": "2026-12-16T12:48:58.000Z",
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ05XcTdlOFFtOXE0WkZvZXhjOWo5b1paS0FyQWVKZGxUMDJEZEx4ZEZzZkZCTFdCSWd0QUFlSms1elZJc2UtRXRpSTg4YzJESkthZWE0cjBQWjV4NHJfSFZpMEo4WXRZMF9GRFc0dTVORjB0YWRnZ0Jya0llMkFCY2t2OEdVbUdEdXZBMWdVMkQtNzNYN2sySHZSdHo4dC1UaGUtVkh1MjNDRF",
       "idioma": "en"
@@ -99,6 +99,15 @@
       "idioma": "en"
     },
     {
+      "titulo": "Los trenes de alta velocidad entre Madrid y Andalucía volverán a circular este jueves tras el accidente de Urda",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWXdGN1JIUV9jTFJVamtBeGJzWHJZVV91VXFHZHR2OTlIQmpkb2loQXU5WDRlZUtnbDVLakRidldyUzJhRjlRZVJ6YkJQekJjMUlreGlVUEhaUDJCTVFsblM3NWFKeXlscUZlNXlFZUtZRUtLa2t6LWJVS0dYeHd0dmZOYkhqTkdyaU5saG0tUDdYbjV5bVJoaFZrSU5mdUpZaXlxTVZwLUZmY1FqY0tHOTVqX2xuWnpuSDE3NzFkczJiMGtLNEdwVGJSM1hJNkoyMk5kSmoxN1Jja3U3ME5UTkFiSQ?oc=5",
+      "fuente": "enTomelloso.com",
+      "fecha": "2026-12-15T10:22:00.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWXdGN1JIUV9jTFJVamtBeGJzWHJZVV91VXFHZHR2OTlIQmpkb2loQXU5WDRlZUtnbDVLakRidldyUzJhRjlRZVJ6YkJQekJjMUlreGlVUEhaUDJCTVFsblM3NWFKeXlscUZlNXlFZUtZRUtLa2t6LWJVS0dYeHd0dmZOYkhqTkdyaU5saG0tUDdYbjV5bVJoaFZrSU5mdUpZaXlxTVZwLUZmY1",
+      "idioma": "es"
+    },
+    {
       "titulo": "La línea del AVE Madrid-Andalucía retoma este jueves el servicio tras casi dos meses de parón por el accidente de Urda",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdUl5UWxFd2VFWlF0enk0dE11cnFON1haU0lFUlhHUEJCOUhNTW9tb01kUlRKT2ZjVjVMWmxKVWNzRmVpaExPT0hYOWNhY1gwcjEwcGxHVUlPZjVLQUM3ODFDVC13WkdCbnYtcEhCQTdkNzRfanBvMy15NzE3M3Q4SDU4MV9TcEY5NGo0UE5saTV6ZHFqUjdaT2JaR2hGMFo3eGVwa2dra3V0NGvSAcYBQVVfeXFMTlQ1NjFma1B0ZS1aNExMTUJkcHVxZTRkcWJFd0ZCTnk1cTFJbXNKdnZCd1BhM3ZCelNNcXpGeFVqajhCaXRiZ2lxSjBGOXhEcEFyV0RXMUo5SG95T3Rsc1lmTlJLckhOQ2diUkdtbGNHbW9QVnR4OGdpdW1rQTdnTk1FQ0tFNnppeWR1S2hqS043M3RjRHJJOHpOOWFLX1FRMmlaSDBMVXppbm1rQTNpV0NfNDhMbkRWYXJlTUoxcmhkQ05UUVpB?oc=5",
       "fuente": "Infobae",
@@ -145,19 +154,12 @@
     },
     {
       "titulo": "La línea de alta velocidad Madrid-Sevilla reabre 51 días después con el 60% de los trenes que circulaban antes de la tragedia de Urda",
-      "url": "https://www.elmundo.es/economia/empresas/2026/12/15/6b210082fc6c83427b8b456f.html",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcGpRVDBmRWkwU3dyZEpSVVFJRDhfVFFsZDFVc0Z3RFBPcjFzdHhaejBWaXdwS3gyYnhQbTZMc2NJWEIxSGtPZ3U1cUNLdHplM0paRXVicVNNXzJTVmZGNE1EelVUU0wta2RNcnFYdXhwQVdzcHd4VWN6elZnUmExNFB2S1plZTBC0gGIAUFVX3lxTE5JZFE0OTNLR0QtOVVUbXhSa2duVkY0djZuYmZvR2lQZ1ZWaDdBWExmSWFzekdoaUR4Tkx6c3Jsckp2WTNYRTBkM3dYWW10TExreGpLY2daQTVoMWFNQTRnWmxKT09OTmdxajgxQlR2WWhEcl91WDhkdlZUNllZNTFGOHlQeTdNUmo?oc=5",
       "fuente": "El Mundo",
       "fecha": "2026-12-15T09:01:45.000Z",
-      "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973252848008.png",
-      "resumen": "Adif plantea una recuperación \"escalonada\" de los servicios, que no se completará hasta dentro de dos meses aproximadamente Leer"
-    },
-    {
-      "titulo": "Los trenes de alta velocidad entre Madrid y Andalucía volverán a circular este jueves 17 de diciembre",
-      "url": "https://www.eldiario.es/economia/trenes-alta-velocidad-madrid-andalucia-volveran-circular-jueves-17-diciembre_1_13736759.html",
-      "fuente": "eldiario.es",
-      "fecha": "2026-12-15T08:59:23.000Z",
-      "imagen": "https://static.eldiario.es/clip/c568d82f-0c89-4bc8-b78b-93f7d01ded6f_16-9-discover-aspect-ratio_default_0.jpg",
-      "resumen": "Adif da por finalizadas las pruebas de seguridad que permitirán recuperar la circulación casi dos meses después del accidente de Urda ¿Qué pasa con los billetes de tren entre Madrid y Andalucía? Los viajeros, a la espera de saber si circularán para Navidad Los trenes de alta velo"
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcGpRVDBmRWkwU3dyZEpSVVFJRDhfVFFsZDFVc0Z3RFBPcjFzdHhaejBWaXdwS3gyYnhQbTZMc2NJWEIxSGtPZ3U1cUNLdHplM0paRXVicVNNXzJTVmZGNE1EelVUU0wta2RNcnFYdXhwQVdzcHd4VWN6elZnUmExNFB2S1plZTBC0gGIAUFVX3lxTE5JZFE0OTNLR0QtOVVUbXhSa2duVkY0dj",
+      "idioma": "es"
     },
     {
       "titulo": "La Alta Velocidad entre Madrid y Andalucía reabre el 17 de diciembre de manera gradual y no estará al 100% hasta dentro de dos meses",
