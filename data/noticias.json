@@ -1,6 +1,14 @@
 {
-  "actualizado": "2026-12-17T18:17:29.382Z",
+  "actualizado": "2026-12-17T22:23:59.296Z",
   "noticias": [
+    {
+      "titulo": "A bordo del primer AVE Madrid-Sevilla tras la tragedia de Urda: “Hoy es más seguro que hace tres meses”",
+      "url": "https://elpais.com/espana/2026-12-17/a-bordo-del-primer-ave-madrid-sevilla-tras-la-tragedia-de-urda-hoy-es-mas-seguro-que-hace-tres-meses.html",
+      "fuente": "El País",
+      "fecha": "2026-12-17T18:31:05.000Z",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/TPETR4HCNJIRVHWUZFHEGTVLKQ.jpg?auth=1637c289348247fd6f42c07d0440df7571a9f2e46d3a2cca897212a690090f05",
+      "resumen": "La mayoría de los pasajeros viajó sin miedo, a pesar de que el tren se detuvo, por un problema técnico, a la altura de Adamuz, donde ocurrió el primer accidente en enero"
+    },
     {
       "titulo": "La mañana que volvimos a pasar por Urda y Adamuz",
       "url": "https://www.abc.es/espana/manana-volvimos-pasar-urda-adamuz-20261217110230-nt.html",
@@ -95,6 +103,15 @@
       "fecha": "2026-12-17T11:33:44.000Z",
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbWVpUE0wYzVfM0h0N0gtX0hlTTZPZ25nbjNmcWxLNENuTXluMW1sYmN2dVZvWVNLeWJhdXJXdnQwOEZPbEF5QkEwN19kTjVYRjU5NXh4Q09YYnJSTWJmbGVfWklVLUhUWlB3V0NxV2lQQWozMktxMk5uYzZCbHgyMklEeHBMOEQta1BtaHlMdnRhSlNNb1hyNTNmU2NXSTJKcXBtVTNtTlZGS0",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Adamuz y Urda baten récords de ventas de lotería de Navidad tras los accidentes de tren",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSTM5UUJOR3hEUl9ZZzRxaFhLbnNtUzJSc0lHRExjcGh4WGYzV2JHYUZTdDFqSUNtMnRRQmRlTzRac3otWEx3NXdpMHl2MXFMbEp1TjNxTVNUN0ZKOG84S2J0dEhpVmlwcXh1em1iWmJhUFUwekM3Q3l4NkZhMmpQSl9lVnhQS0JTbXVCYUtMSlU3ZjBpNXfSAZYBQVVfeXFMTjhfdEFIbDduR3FzWWloY1EtVXhHRkx0YWFoTVVmQWRsNDZENTFZNXhsWE1tVXdMY0ZfYmFCRHM2ZXl0eEgtczMxZFVnUWp5RzN3SXJ3WWM5UWJkazA1eTFRVkNtdVB5cGdYWl9lMkRZU2FyS0hOV3NpZjNGSjNLR0s0T1BpTjhmU3paVmdILVZIdmhKQWJ3?oc=5",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-17T11:11:05.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNSTM5UUJOR3hEUl9ZZzRxaFhLbnNtUzJSc0lHRExjcGh4WGYzV2JHYUZTdDFqSUNtMnRRQmRlTzRac3otWEx3NXdpMHl2MXFMbEp1TjNxTVNUN0ZKOG84S2J0dEhpVmlwcXh1em1iWmJhUFUwekM3Q3l4NkZhMmpQSl9lVnhQS0JTbXVCYUtMSlU3ZjBpNXfSAZYBQVVfeXFMTjhfdEFIbDduR3",
       "idioma": "es"
     },
     {
@@ -218,15 +235,6 @@
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUkNaT1Zod2pkWXVKX094X2IxUDV5Mzk3UXlXc3lTXzBpRFVRVmZvd3M4UU04elNnMjNiRXhOZkpHd1NpRWpzSnhPQkJoanNOZFAtVE9MNm9yaGRnanZuUnlLdUl0YUtzRWVISVBmZDI0X0luazNKaWZvQW43RWRaUXFMVmc5VFBmbm5PVUNWVVpna0dOY2Y5Zlo5anZZZnp1dVlGcWZLdm5Iei",
       "idioma": "es"
-    },
-    {
-      "titulo": "'Inexplicable' order probed as cause of train crash that killed at least 69: Official - ABC News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZzdYdG5iNnI5b0lKZkk0eGRmRU45RFJYSW9rUDZ3d2pVcGQ0YjVLYlB0a2NBaTl4OUdHQ3dWdFJPUUxJaXlFX0lYV2pjQXZHUzVnUFhEVWZHWXY3MjgzTmx1QW5VTkZ5WjdFUWhkbXFyQXh1WFZGUl9SV1dtTmkxMWROQnRoTHVMRFkzMEk2WDh3Y2JmM3dDUzJYekFaWk1DbkHSAacBQVVfeXFMUGhlMzZpel9WazFtWHJfU2dINk5ZLUYzNTZmRmFLSTQwNkxVT3NJUXFHLW4ybGZTeFRtSko2UVBuRGlvQVBkZ0hYME1VeTJSVnJzNjhmSjQwdEkzMk1YOWM4R2VUbjlQblVjekhJQTFNOE1PUTNfbUt0bjRZWWZnVHgzZExsYXA5WHBJMmhjM2ZMT01rMGtET3ZDN3hkc05ETEt3UzI3dlk?oc=5",
-      "fuente": "ABC News - Breaking News, Latest News and Videos",
-      "fecha": "2026-12-17T08:24:16.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPZzdYdG5iNnI5b0lKZkk0eGRmRU45RFJYSW9rUDZ3d2pVcGQ0YjVLYlB0a2NBaTl4OUdHQ3dWdFJPUUxJaXlFX0lYV2pjQXZHUzVnUFhEVWZHWXY3MjgzTmx1QW5VTkZ5WjdFUWhkbXFyQXh1WFZGUl9SV1dtTmkxMWROQnRoTHVMRFkzMEk2WDh3Y2JmM3dDUzJYekFaWk1DbkHSAacBQVVfeX",
-      "idioma": "en"
     },
     {
       "titulo": "Ave Andalucía-Madrid: Primer tren tras el accidente de Urda",
@@ -396,6 +404,15 @@
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiggJBVV95cUxPeGxMbHE2eldacE15bTRMZ0RqV2lxZlZyallqTWpiU0xNUlZvSjktM3lCRmlRdUVsbllncXVmdmxULTg1RThfSEJsMVhjUkFNdFVYUW5HY204dFZjZDA2NEV3bEI5SW1nWkZuRmpaanFIc2xWNVZGTHZaXzVvNWdMZWZCT1hfVDZjZnUxa1F1Z0xiWi1NcTJ4SnFxNWRXSC1SNzh5a214cWVnQl",
       "idioma": "es"
+    },
+    {
+      "titulo": "'Inexplicable' order probed as cause of train crash that killed at least 69: Official - ABC News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZzdYdG5iNnI5b0lKZkk0eGRmRU45RFJYSW9rUDZ3d2pVcGQ0YjVLYlB0a2NBaTl4OUdHQ3dWdFJPUUxJaXlFX0lYV2pjQXZHUzVnUFhEVWZHWXY3MjgzTmx1QW5VTkZ5WjdFUWhkbXFyQXh1WFZGUl9SV1dtTmkxMWROQnRoTHVMRFkzMEk2WDh3Y2JmM3dDUzJYekFaWk1DbkHSAacBQVVfeXFMUGhlMzZpel9WazFtWHJfU2dINk5ZLUYzNTZmRmFLSTQwNkxVT3NJUXFHLW4ybGZTeFRtSko2UVBuRGlvQVBkZ0hYME1VeTJSVnJzNjhmSjQwdEkzMk1YOWM4R2VUbjlQblVjekhJQTFNOE1PUTNfbUt0bjRZWWZnVHgzZExsYXA5WHBJMmhjM2ZMT01rMGtET3ZDN3hkc05ETEt3UzI3dlk?oc=5",
+      "fuente": "ABC News - Breaking News, Latest News and Videos",
+      "fecha": "2026-12-16T08:24:32.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPZzdYdG5iNnI5b0lKZkk0eGRmRU45RFJYSW9rUDZ3d2pVcGQ0YjVLYlB0a2NBaTl4OUdHQ3dWdFJPUUxJaXlFX0lYV2pjQXZHUzVnUFhEVWZHWXY3MjgzTmx1QW5VTkZ5WjdFUWhkbXFyQXh1WFZGUl9SV1dtTmkxMWROQnRoTHVMRFkzMEk2WDh3Y2JmM3dDUzJYekFaWk1DbkHSAacBQVVfeX",
+      "idioma": "en"
     },
     {
       "titulo": "Desconfianza y cautela ante la reapertura del AVE Madrid-Sevilla",
@@ -684,23 +701,6 @@
       "fecha": "2026-12-11T10:37:44.000Z",
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUXl4ZFN4YldsUmZINjdNYUItcDhfYllyQ2VuZWUxMUJURTA0U2RmVHdfX1FMblBFeGlteEhoSl9HUWNhQU5ZVHFqajNfMTkzaF9OR0lDQ2dZdXNzZG1qbGpQSjJYSm9ERWVSeGM3VXRTOEUyUmxPUzc2QWZoT0M2bzVXbzRhTVQtaGZrbWEyaEwxaHlsbE9tWFRXZS1YbDRCbHJCSDMxTFVKT0",
-      "idioma": "es"
-    },
-    {
-      "titulo": "La reapertura del AVE Madrid-Andalucía sigue sin fecha, pero las operadoras ya están probando el tramo de Urda",
-      "url": "https://www.eldiario.es/castilla-la-mancha/provincias/toledo/reapertura-ave-madrid-andalucia-sigue-fecha-operadoras-probando-tramo-urda_1_13729097.html",
-      "fuente": "eldiario.es",
-      "fecha": "2026-12-11T09:22:54.000Z",
-      "imagen": "https://static.eldiario.es/clip/07f23ae2-4656-4ba4-8508-84b474cecefc_16-9-discover-aspect-ratio_default_0.jpg",
-      "resumen": "El Gobierno todavía no ha confirmado cuándo reanudará el servicio en un tramo que también emplea el servicio Avant que conecta Ciudad Real y Puertollano con la capital de España Renfe retrasa hasta el 17 de diciembre la venta de billetes de tren entre Puertollano, Ciudad Real y M"
-    },
-    {
-      "titulo": "Los viajes en Alta Velocidad por tren caen un 1,8 % en octubre, el mes trágico en Urda",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPemdyNjlOTnB3RkhHMGwxV1lTLTJqY19nb2NBdE44ZFBvRUdycVpkRDR4dEJHYWM4bDBPY2xPVEtFMDV2dWZncFdKSElKa3g5bW1xbUMxbEt1d3JTT3hTSXdDa1V1ZU5xUnBOalpRZVNBendQekx3WlVGeERLTXhjNTFrV1RKSHAzb2NoQWhJMDFKX2lyc2tWTjVnQ0VtMGJJNkNYN3RENThGNFNJallRVWh6NkFHV1JkMW9kWkRLa0ktWHhRcDRRU0tSd0xoN3PSAeoBQVVfeXFMTnBXaW9ZTHlSNGM2eVRjaDBEWFl0V0NoaVNNZjZtak5fQjZwMUJtWFJHNzBWTzBPTTlVTXdmOXk2WW0wYTB2Mkc1eEZTdnJwdmZPeWlGOHUtV3R6N29FWEZqMENxN1o4UXVzR0hzMmVhbzNOMkluZkhsbkhSNUtYcDVqdi1qNjZ2NE1ySDIzMWdFUFFHb0RDbVJDY0tjbFVlZ0xtd29lTVQzZ085WWpFT283aWJ1N1VIcWl6QXNQWVlTSDdlZlBpaktNX2FyNkVIZG9RMU9QcC1KX3puZjZYWS15bEItWDk5QTdn?oc=5",
-      "fuente": "Infobae",
-      "fecha": "2026-12-11T08:47:00.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPemdyNjlOTnB3RkhHMGwxV1lTLTJqY19nb2NBdE44ZFBvRUdycVpkRDR4dEJHYWM4bDBPY2xPVEtFMDV2dWZncFdKSElKa3g5bW1xbUMxbEt1d3JTT3hTSXdDa1V1ZU5xUnBOalpRZVNBendQekx3WlVGeERLTXhjNTFrV1RKSHAzb2NoQWhJMDFKX2lyc2tWTjVnQ0VtMGJJNkNYN3RENThGNF",
       "idioma": "es"
     }
   ],
