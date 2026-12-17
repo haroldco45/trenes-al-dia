@@ -1,6 +1,23 @@
 {
-  "actualizado": "2026-12-16T23:55:46.113Z",
+  "actualizado": "2026-12-17T05:36:42.002Z",
   "noticias": [
+    {
+      "titulo": "Sale el primer tren AVE desde Andalucía a Madrid tras el accidente de Urda (Toledo)",
+      "url": "https://www.infobae.com/espana/agencias/2026/12/17/sale-el-primer-tren-ave-desde-andalucia-a-madrid-tras-el-accidente-de-urda-toledo/",
+      "fuente": "Infobae",
+      "fecha": "2026-12-17T05:15:20.000Z",
+      "imagen": "https://www.infobae.com/assets/images/logos/fallback-promo-image-1200x630.png",
+      "resumen": ""
+    },
+    {
+      "titulo": "Joaquín Torres, sobre el accidente ferroviario de Urda: “A la segunda persona que llamé fue a Fátima Báñez porque me la encontré en el tren”",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQ2pjOHVCdlFqZmF0ZDY0cnFvTUdYNFFnSlJIcVhxUVNUeDBCR3JVaWpGaWxYa3NKSjFNcmxDZHlTUWlFSmVUcE5MN1ZMbVN2WDJDNlVPSXZyRGdNaktSNnlRN0I4VnhYaVNBMC1CaW1UT2pyZWpxYzJVVjllSHFjSDlYd1ByM0tjY2dFR1NBRGt5VlFVMmF4ZUJtaUwyNUg1RlRIa0RTZnRYRmZwempHX3UwUXMwSU90QWFEZWRPMTRDaG1KZFltS3lR?oc=5",
+      "fuente": "Lecturas",
+      "fecha": "2026-12-17T05:00:00.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNQ2pjOHVCdlFqZmF0ZDY0cnFvTUdYNFFnSlJIcVhxUVNUeDBCR3JVaWpGaWxYa3NKSjFNcmxDZHlTUWlFSmVUcE5MN1ZMbVN2WDJDNlVPSXZyRGdNaktSNnlRN0I4VnhYaVNBMC1CaW1UT2pyZWpxYzJVVjllSHFjSDlYd1ByM0tjY2dFR1NBRGt5VlFVMmF4ZUJtaUwyNUg1RlRIa0RTZnRYRm",
+      "idioma": "es"
+    },
     {
       "titulo": "Castilla-La Mancha avala la reapertura del AVE Madrid-Andalucía tras el accidente de Urda: \"No hay motivos para desconfiar\"",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOekJyRk4zMUFMa1pIbVZ5SnBrTnVTMlQ0dmJ0Zjh1aTlPVTlfMkdXWjVXRVo4MDU5ZC1wQ0syQThoN0NCRklfdTBBZngtNHNoZ0xubFo5dnBaQjcwemZ5Y3pDc1MzakJRdDU2THM4d19RR3A1cndxdFkxTy1scnVXVi1PLVV5WVA1WDZoWGtKRlFnT0VkR1hybTJxUnZ3S0w5UzRITnUwWdIBpwFBVV95cUxPX0g4T28zV2FYTnNISUVjdmVhVTVlTnl6NFMyUTd6UU5rUGFaZGlTZmp6Q0l5d2NMTk5PUFVOQUpoNUlrRGxFaWdsX0lDV3poMHZUdWU4MHd6TjZHVXotc0hvZlJvTXVyS214TGs4QUs5eUQzeEZ6MHdFUGNqNTI5UzROZXNUWjJkS2ZCZGJRV3lXRGIzUUhrRm9VbFNPTnVwNEx0elc5cw?oc=5",
@@ -682,22 +699,6 @@
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMTZnTExXaTYwcG9uaEo4cHBKeHU0OXp2ZTNtYTYtaWdlMDlITTJ4N1o2cGJ3SjJIdURWc0ZWcFR2SmxUN3QzVmtGNTBrQjZCQkw4aVdTTjduWmFWSk9kb3ZQeXJwUXFBZnZ4cWhKdFkyU0xNS1E3YV9JUWt1Q1pwbjFoTy1IMTc1SjFtRGFhUU52Rkp0U1I3cFRQWjdKZFJnTzFkTTdwYXpiS1",
       "idioma": "es"
-    },
-    {
-      "titulo": "Ayuso lleva la Navidad de Sol a Urda: “A ver si espabilamos los que estamos vivos”",
-      "url": "https://elpais.com/espana/madrid/2026-12-05/ayuso-lleva-la-navidad-de-sol-a-urda-a-ver-si-espabilamos-los-que-estamos-vivos.html",
-      "fuente": "El País",
-      "fecha": "2026-12-05T16:30:16.000Z",
-      "imagen": "https://imagenes.elpais.com/resizer/v2/DP7R7MGAKJPRPC2XSXEBF7P3KY.jpg?auth=6f0879ddac62c4d7c9f7671ae7d6a3c6d033a26ed8d2205349b686222c85122c",
-      "resumen": "El Ejecutivo madrileño replica en la localidad toledana algunas de las actividades navideñas de la Puerta del Sol para paliar el “dolor” de sus vecinos tras el accidente ferroviario"
-    },
-    {
-      "titulo": "Ayuso se cuela en la Navidad de Urda tras la tragedia ferroviaria, que ya tenía sus propias actividades para estas fiestas",
-      "url": "https://www.eldiario.es/castilla-la-mancha/politica/ayuso-cuela-navidad-urda-tragedia-ferroviaria-tenia-propias-actividades-fiestas_1_13719256.html",
-      "fuente": "eldiario.es",
-      "fecha": "2026-12-05T16:07:34.000Z",
-      "imagen": "https://static.eldiario.es/clip/2a523d32-5ca3-4a29-85a2-ccacb9e713a4_16-9-discover-aspect-ratio_default_0.jpg",
-      "resumen": "La presidenta madrileña lleva a la localidad toledana un belén, el Árbol de los Deseos y un concierto de coros bajo la iniciativa 'De Sol a Urda en Navidad': \"Algo teníamos que hacer para recordar que la vida sigue\". La iniciativa ha generado críticas en redes sociales por consid"
     }
   ],
   "videos": [
