@@ -1,6 +1,62 @@
 {
-  "actualizado": "2026-12-17T05:36:42.002Z",
+  "actualizado": "2026-12-17T12:46:14.343Z",
   "noticias": [
+    {
+      "titulo": "La mañana que volvimos a pasar por Urda y Adamuz",
+      "url": "https://www.abc.es/espana/manana-volvimos-pasar-urda-adamuz-20261217110230-nt.html",
+      "fuente": "ABC",
+      "fecha": "2026-12-17T11:35:32.000Z",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/17/ave--758x531.jpeg",
+      "resumen": "Son las ocho de la mañana en la vía 11 de la estación Puerta de Atocha de Madrid. Hace cincuenta días que en esta estación no se escucha por megafonía: «Tren con destino Sevilla-Santa Justa. Vía…». Porque hace justo cincuenta días este mismo tren, el de las 8.00 horas, colisionó "
+    },
+    {
+      "titulo": "El primer AVE Madrid - Sevilla tras Urda sufre una incidencia en Adamuz: “Había tensión”",
+      "url": "https://www.lavanguardia.com/vida/20261217/11710843/primer-ave-madrid-sevilla-accidente-urda-sufre-incidencia-frente-restos-adamuz-habia-tension.html",
+      "fuente": "La Vanguardia",
+      "fecha": "2026-12-17T10:27:33.000Z",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/17/6b23b59a7d5a5.jpeg",
+      "resumen": "El maquinista detiene el tren durante 20 minutos al saltar la alarma de caldeo"
+    },
+    {
+      "titulo": "Una incidencia detiene el AVE a la altura de Adamuz durante 18 minutos el día de la reapertura de la vía",
+      "url": "https://www.20minutos.es/nacional/un-primer-tren-madrid-sevilla-detenido-18-minutos-adamuz-dia-reapertura-alta-velocidad-tras-accidente-urda_7074659_0.html",
+      "fuente": "20minutos",
+      "fecha": "2026-12-17T10:08:54.000Z",
+      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/17/6b23c03475c376-45072686.jpeg",
+      "resumen": "El parón se ha producido por una avería técnica a unos dos kilómetros de Adamuz, donde el pasado enero perdieron la vida 46 personas en el descarrilamiento y posterior choque de dos trenes."
+    },
+    {
+      "titulo": "Una avería técnica detiene el tren en Adamuz en el regreso de la alta velocidad entre Madrid y Andalucía 51 días después de la tragedia de Urda",
+      "url": "https://www.elmundo.es/economia/2026/12/17/6b22b40fe9cf4ab7348b456e.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-17T09:12:31.000Z",
+      "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974989875968.jpg",
+      "resumen": "Con el corredor arrancando con el 60% de los trenes que circulaban antes de la tragedia, Renfe ha programado unas 117 circulaciones semanales en ambos sentidos Leer"
+    },
+    {
+      "titulo": "Renfe, Ouigo e Iryo vuelven a circular entre Madrid y Andalucía 50 días después del accidente de Urda",
+      "url": "https://www.eldiario.es/economia/renfe-ouigo-e-iryo-vuelven-circular-madrid-andalucia-50-dias-despues-accidente-urda_1_13742650.html",
+      "fuente": "eldiario.es",
+      "fecha": "2026-12-17T06:46:39.000Z",
+      "imagen": "https://static.eldiario.es/clip/549301d3-06ed-42b4-98e1-1474c40b8e7e_16-9-discover-aspect-ratio_default_0.jpg",
+      "resumen": "Los primeros trenes de alta velocidad recorren este corredor, aunque la circulación se mantiene todavía en un 60% de su uso previo al accidente A las 6.05 horas de este jueves ha salido de Santa Justa, en Sevilla, el primer tren de Alta Velocidad que ha supuesto la puesta en marc"
+    },
+    {
+      "titulo": "Restablecido el AVE entre Madrid y Andalucía: circulan los primeros trenes casi dos meses después del accidente de Urda",
+      "url": "https://www.20minutos.es/nacional/sale-primer-tren-ave-desde-andalucia-madrid-casi-dos-meses-despues-accidente-urda_7074566_0.html",
+      "fuente": "20minutos",
+      "fecha": "2026-12-17T06:37:16.000Z",
+      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/17/6b23b1bd198491-82666406.png",
+      "resumen": "A las 6.05 horas de este jueves ha salido desde Santa Justa, en silencio y con un tercio del pasaje, el primer tren, de Renfe, con destino a Atocha, adonde ha llegado con casi media hora de retraso."
+    },
+    {
+      "titulo": "Joaquín Torres, que sobrevivió al accidente de Urda, ante la vuelta del AVE: \"Vuelvo a ese cuarto oscuro\"",
+      "url": "https://www.20minutos.es/television/joaquin-torres-superviviente-accidente-urda-ante-vuelta-ave-madrid-andalucia-vuelvo-ese-cuarto-oscuro_7074550_0.html",
+      "fuente": "20minutos",
+      "fecha": "2026-12-17T06:13:44.000Z",
+      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/17/6b2319b5af21c2-24877002.png",
+      "resumen": "El arquitecto confesó en 'La Mesa' por qué ya no quiere hablar del choque que dejó 69 víctimas mortales y de qué manera las noches le devuelven al baño de su vagón."
+    },
     {
       "titulo": "Sale el primer tren AVE desde Andalucía a Madrid tras el accidente de Urda (Toledo)",
       "url": "https://www.infobae.com/espana/agencias/2026/12/17/sale-el-primer-tren-ave-desde-andalucia-a-madrid-tras-el-accidente-de-urda-toledo/",
@@ -639,69 +695,33 @@
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWERPbnFZWV9aZEhZQWNwVmZEUU1kdFhTR0JFOC0xYkJua0F4eGcybUxXWFN0LTRhZWFmM2VUZUdTOWxnRTJsZ0ZYWkdraTJmblBOQ0pLNFg4cEQxWDNKc3ByTFhsT0pISkN6RUFSelhpRTFHUWRidk9Jb2Z4Q0o4Ujk3OUwzR00wVHc3WEdvR1dCNFpoSjF2dkQ2Z0hFWTdjSjl4WjQ1UHFpM2",
       "idioma": "es"
-    },
-    {
-      "titulo": "El detalle que salvó a reconocida actriz mexicana del accidente de trenes en España",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeEYtcHVJRjNkTi1WZ1dyNFNmU3k2WEJNLThCdDZnaDZIOVExZkdpYThDZjB5bFNPem5nLVJjTTk3TDVLYUU2RVA4eU9HcWV1Qy02WTBENENUVDF4THkzaFN5d2FXU1JKNExRaHJXMXZsM2h6aWhLUHlWQVdYUThRbFhQbzEyREdpQy1IVEJrSDFKNTFCM210MElqUjN0bFhqa3BzOUl5TERVOVNWZWNLSTJPd3NJQjB4LXlXbF9RZTQ?oc=5",
-      "fuente": "Televicentro",
-      "fecha": "2026-12-06T19:18:00.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeEYtcHVJRjNkTi1WZ1dyNFNmU3k2WEJNLThCdDZnaDZIOVExZkdpYThDZjB5bFNPem5nLVJjTTk3TDVLYUU2RVA4eU9HcWV1Qy02WTBENENUVDF4THkzaFN5d2FXU1JKNExRaHJXMXZsM2h6aWhLUHlWQVdYUThRbFhQbzEyREdpQy1IVEJrSDFKNTFCM210MElqUjN0bFhqa3BzOUl5TERVOV",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Cuerpo confía en reabrir el AVE Madrid-Sevilla antes de Navidad, pero advierte de que no se \"forzará nada\"",
-      "url": "https://www.elconfidencial.com/espana/2026-12-06/apertura-alta-velocidad-madrid-sevilla-1tna-1tps_4479666/",
-      "fuente": "El Confidencial",
-      "fecha": "2026-12-06T15:54:00.000Z",
-      "imagen": "https://images.ecestaticos.com/BbNj2cYpDGro5xnLqMeqZffwqcE=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F5de%2F973%2Fa0d%2F5de973a0d7b86560f84cb2f901a1bd74.jpg",
-      "resumen": "Las comprobaciones tras el accidente de Urda han terminado y un comité técnico decidirá si es seguro reanudar el servicio ferroviario antes de las fiestas navideñas"
-    },
-    {
-      "titulo": "El Gobierno abrirá la línea Madrid-Sevilla del AVE antes de Navidad si se dan las condiciones",
-      "url": "https://www.lavanguardia.com/vida/20261206/11702188/gobierno-abrira-linea-madrid-sevilla-ave-navidad-dan-condiciones.html",
-      "fuente": "La Vanguardia",
-      "fecha": "2026-12-06T13:36:58.000Z",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/06/6b1564b4519c6.r_d.2799-1970-0.jpeg",
-      "resumen": "La zona donde se produjo el accidente de Urda ya han finalizado y ahora se están haciendo “pruebas exhaustivas”, según el vicepresidente en funciones Carlos Cuerpo"
-    },
-    {
-      "titulo": "Transportes trabaja para reabrir el AVE entre Madrid y Sevilla antes de Navidad",
-      "url": "https://www.20minutos.es/nacional/transportes-trabaja-reabrir-ave-madrid-sevilla-antes-navidad_7070358_0.html",
-      "fuente": "20minutos",
-      "fecha": "2026-12-06T13:26:06.000Z",
-      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/19/6afedae7a125d4-51115563.jpeg",
-      "resumen": "Esta semana se han hecho las primeras pruebas tras las reparaciones realizadas en el tramo afectado por el siniestro, según el ministro en funciones, Carlos Cuerpo."
-    },
-    {
-      "titulo": "Adif ultima las pruebas de seguridad en el tramo de Urda para abrir la alta velocidad entre Madrid y Andalucía antes de Navidades",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOUmgzdVkzNUI2OGpoTC1pTE8yTFJhbEJPSmMyWXJjYUhQTHA5MllBSXQ5Sl9iVkdXYmM5OG1mQV9QLVlRYTdhc2d0Z1U0TlkxSHFhM2NOR2FqNkVnUGh1RERHUzRBN0k2SnY2dHM5LVh1NFp4MU9zVWswR0loeVVTcEVqR0NZMmE4Z1N0NnhlSVhYbk90d3JaNEt1YXR0V2xzZmExTWUtYUcyODNkZHEzWW9qOXF1dGRuTG1SaUFTZVdTVXQ3M2tteGNrQ216RVJhZzEyS0Q1UEVnZDF3VzJpZEI2d29qTlI0cjMxOW1FeGd4OWRXUk1lc3dKTWo5VUU5R1HSAZwCQVVfeXFMTlpuWE9yaUNDZEZ2ZlZocVNtampoSjFlNTBGM1EtelM3dEprcnpEVndhQW85a0lXZG92WGFWV1Y4TzlQZjdWcmE1YkllTF92Y3dxX2pMRmdaS3BWeUhTX0o3U1FlMGx6cExhdU00dEhidkdKdFRxa2x3Qkx3bzNhZzhvZ1Y1VHRZeTZ0WWRIX2NFcTFmdHRyRjY4cy1ZMkVIT1RrdXNGV2NIV2ZWdjQxM0l2SUVmZjNibEU3bmc1NkQ2cWZ0N2g0dXNBV095Mm5TMzhBbUprTExlcF9JNWUwRmZ5UmJpbWpITWgyZHlqbXY5RFNfd0x5ak54TE1ZeUJNQ3FxSnB4b0hjaEZEaDg4c29GeFZoYXVINnA5bmw?oc=5",
-      "fuente": "Infobae",
-      "fecha": "2026-12-06T13:16:00.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiggJBVV95cUxOUmgzdVkzNUI2OGpoTC1pTE8yTFJhbEJPSmMyWXJjYUhQTHA5MllBSXQ5Sl9iVkdXYmM5OG1mQV9QLVlRYTdhc2d0Z1U0TlkxSHFhM2NOR2FqNkVnUGh1RERHUzRBN0k2SnY2dHM5LVh1NFp4MU9zVWswR0loeVVTcEVqR0NZMmE4Z1N0NnhlSVhYbk90d3JaNEt1YXR0V2xzZmExTWUtYUcyOD",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Urda: el fin de las obras en la vía pone el foco en los informes de Adif",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcDd3NUdmNTVtOFhzNElvREI0VlRTa2NwNUJoQ0pULVM0TE5kMnBmcmdJME1BaEllaUI0LThKNVFDanZyX1AwTnByVkg2RDVjRjh4bDdtUG91TTRub3B5SERTUWc2T2dod24ycnN5RERXLWN6X0x2TFFGMlhVYmVjT3pkMjBTdTZyWmhjbDRNTXdTVml4Y0pDU2E2TWV1X0ZfaEY0R2VxQ195MWRJc3o00gHDAUFVX3lxTE1ZUUtndUtWRlgwWmVCdFNJbjloQnEybE14TmMwZEhUYUdtVWJUX1lsWDFEQ1ZwbU1hNGNCMTdUN0ktMVpieTk2THRsa043Y0s2Qm9FV25yRnBsTWJHakxpRVBTLWdIUTQ3aHBOcUJTSHNvckp2YTU1cEN6bTdPU2V1UzNSUFFCWWpnYXA5QjVzbzd3b3JoTDN5OTVPVmF3TVJ3LTZ0djRyV19oMC1XcFZ1cHdGSWcxcXpCX0lUeE52QUVxSQ?oc=5",
-      "fuente": "La Razón",
-      "fecha": "2026-12-06T02:16:08.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOcDd3NUdmNTVtOFhzNElvREI0VlRTa2NwNUJoQ0pULVM0TE5kMnBmcmdJME1BaEllaUI0LThKNVFDanZyX1AwTnByVkg2RDVjRjh4bDdtUG91TTRub3B5SERTUWc2T2dod24ycnN5RERXLWN6X0x2TFFGMlhVYmVjT3pkMjBTdTZyWmhjbDRNTXdTVml4Y0pDU2E2TWV1X0ZfaEY0R2VxQ195MW",
-      "idioma": "es"
-    },
-    {
-      "titulo": "De Sol a Urda: Ayuso lleva la Navidad madrileña al pueblo que se volcó con las víctimas del tren",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMTZnTExXaTYwcG9uaEo4cHBKeHU0OXp2ZTNtYTYtaWdlMDlITTJ4N1o2cGJ3SjJIdURWc0ZWcFR2SmxUN3QzVmtGNTBrQjZCQkw4aVdTTjduWmFWSk9kb3ZQeXJwUXFBZnZ4cWhKdFkyU0xNS1E3YV9JUWt1Q1pwbjFoTy1IMTc1SjFtRGFhUU52Rkp0U1I3cFRQWjdKZFJnTzFkTTdwYXpiS1BmeERfOFBXQTE4eEQySXhNWFRKbHNGeG16T1R5TV9qVnJOeHVlYlM40gHnAUFVX3lxTE1QdWxnX2FJN3V2M1JOSzl6WUVGbnk3U3lVSnVtakxrYkdMVFItc3ZRazRpY0EwcWRGVV9yOUpnOXk3dU00TXN2d2NVYVgwbjNPWVRnVmZuRjVIZlVSekVMLXV4aENjN1VMWUNNRVVZeFhJa0hLcUQ4RUg4WkNKQ3JucDMyMWZ2U3p0eWR2b1RCS29PbzhjMkZKcGNsdVo5QUNRWUNWLUJhUG5JSDBJb3JtNE9ibnpqbmRsNks4Y0FrY2RfRVc2Q3dmWUt3VXJkMUh5UTVtNTM1bmFFeG5yQ3pRSS1MTWN6cw?oc=5",
-      "fuente": "La Razón",
-      "fecha": "2026-12-05T17:22:38.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMTZnTExXaTYwcG9uaEo4cHBKeHU0OXp2ZTNtYTYtaWdlMDlITTJ4N1o2cGJ3SjJIdURWc0ZWcFR2SmxUN3QzVmtGNTBrQjZCQkw4aVdTTjduWmFWSk9kb3ZQeXJwUXFBZnZ4cWhKdFkyU0xNS1E3YV9JUWt1Q1pwbjFoTy1IMTc1SjFtRGFhUU52Rkp0U1I3cFRQWjdKZFJnTzFkTTdwYXpiS1",
-      "idioma": "es"
     }
   ],
   "videos": [
+    {
+      "id": "IYKTFoXJ_no",
+      "titulo": "Así se ve la zona del accidente de Urda en uno de los primeros trenes Madrid-Andalucía",
+      "canal": "El Mundo",
+      "fecha": "2026-12-17T12:44:29+00:00"
+    },
+    {
+      "id": "FoJY9_N5JSM",
+      "titulo": "Así se ve la zona del accidente de Urda en uno de los primeros trenes Madrid-Andalucía",
+      "canal": "El Mundo",
+      "fecha": "2026-12-17T12:42:10+00:00"
+    },
+    {
+      "id": "XPh0LOSDCXw",
+      "titulo": "Sale el primer tren AVE desde Madrid a Andalucía tras el accidente de Urda (Toledo)",
+      "canal": "El Mundo",
+      "fecha": "2026-12-17T09:29:35+00:00"
+    },
+    {
+      "id": "F3qt7W1q8zk",
+      "titulo": "Sale el primer tren AVE desde Madrid a Andalucía tras el accidente de Urda (Toledo)",
+      "canal": "El Mundo",
+      "fecha": "2026-12-17T09:19:50+00:00"
+    },
     {
       "id": "e2QVp_KATa0",
       "titulo": "🔴 DIRECTO | Ayuso presenta en Urda una iniciativa navideña tras el trágico accidente de tren",
@@ -821,30 +841,6 @@
       "titulo": "La Guardia Civil rinde homenaje a las 69 víctimas del accidente ferroviario en Urda #toledo",
       "canal": "El Mundo",
       "fecha": "2026-11-02T19:59:39+00:00"
-    },
-    {
-      "id": "e6in2b5w0Sc",
-      "titulo": "Junts denuncia a Renfe, Adif y dirección estatal de carreteras por el accidente de Gelida",
-      "canal": "Europa Press",
-      "fecha": "2026-11-02T15:19:41+00:00"
-    },
-    {
-      "id": "kBZaPVjCghk",
-      "titulo": "Los equipos de rescate peinan el terreno en la vías de los trenes que chocaron en Urda",
-      "canal": "RTVE Noticias",
-      "fecha": "2026-11-02T14:47:54+00:00"
-    },
-    {
-      "id": "Se6YIq1COIE",
-      "titulo": "Los partidos retoman su agenda política tras el accidente ferroviario de Urda",
-      "canal": "Europa Press",
-      "fecha": "2026-11-02T14:39:27+00:00"
-    },
-    {
-      "id": "kN0NyBdP-uA",
-      "titulo": "El PP anuncia que se personará en la causa por el accidente de tren de Urda #shorts",
-      "canal": "EL PAÍS",
-      "fecha": "2026-11-01T18:54:05+00:00"
     }
   ]
 }
