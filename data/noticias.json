@@ -1,6 +1,23 @@
 {
-  "actualizado": "2026-12-18T14:54:41.602Z",
+  "actualizado": "2026-12-18T19:37:43.558Z",
   "noticias": [
+    {
+      "titulo": "El informe que Transportes entregó al Gobierno andaluz admite que faltaban viajes de prueba antes de reabrir la línea",
+      "url": "https://www.abc.es/espana/andalucia/adif-informo-ayer-error-junta-faltaban-viajes-20261219162905-nts.html",
+      "fuente": "ABC",
+      "fecha": "2026-12-18T18:15:32.000Z",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/19/informe-adif.jpg-U20692121508m0H-RS3owvlmEobbi0ovRzdOcOM-1200x840@diario_abc.jpeg",
+      "resumen": "«Están pendientes las marchas blancas que permitirán garantizar la correcta recuperación del servicio». Esta es la última frase del documento elaborado por Adif y titulado 'Medidas para el restablecimiento de la circulación ferroviaria tras el accidente de Urda', que el Ministeri"
+    },
+    {
+      "titulo": "Plan ferroviario: 26 medidas de expertos tras el accidente de Urda",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLVR4MEZmOXlQUlZrUlJ5Wm5mNWdEcFEzUElTb3lKMVphS0MxVTlLZHo3aTdhSDJiNWw0ZTNaUXNTckxmYVdZVTI1YkhiSHdwb19PMkN1dkpEMjVZc0Y3NjJjUlg4djhIajU3WXJVZ1hfdVFycm9KOHVlTWNPeFp5NGVTMmFPU3lSM3k0QXNNOEtGQjRBLTVVeC1Ec24xVVVtWWlFMi1RWndhRlnSAbABQVVfeXFMT0JNMElSVGM2Vk9ZekFlNkVESnp2MDdDdXdqM3c0N1Q5Ym9vTS1La2pqS0g5ZlNnZElzZlV1SElVVW8tTHRFQXBJTDhyb1RESEdFSXpUREk5WHFRbEpTWnNVNUw4MnUxUVFhM3Z2X3VpMXRVMmQtR092SWJ6NUFKQkh3eVNQQ3lXV1dQZ1RoSW12UE1RRkZGZjl1X2hBc3FwcVlfTzJ1TTVvNVRMTkRTUHY?oc=5",
+      "fuente": "CLM24",
+      "fecha": "2026-12-18T17:34:24.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLVR4MEZmOXlQUlZrUlJ5Wm5mNWdEcFEzUElTb3lKMVphS0MxVTlLZHo3aTdhSDJiNWw0ZTNaUXNTckxmYVdZVTI1YkhiSHdwb19PMkN1dkpEMjVZc0Y3NjJjUlg4djhIajU3WXJVZ1hfdVFycm9KOHVlTWNPeFp5NGVTMmFPU3lSM3k0QXNNOEtGQjRBLTVVeC1Ec24xVVVtWWlFMi1RWndhRl",
+      "idioma": "es"
+    },
     {
       "titulo": "Adif asegura que la línea Madrid-Sevilla ha abierto con \"todas las garantías de seguridad\" y es una \"decisión técnica\"",
       "url": "https://www.eldiario.es/economia/adif-asegura-linea-madrid-sevilla-abierto-garantias-seguridad-decision-tecnica_1_13746441.html",
@@ -672,11 +689,11 @@
     },
     {
       "titulo": "Billetes del AVE Madrid-Andalucía: sin venta hasta el 17 y pruebas en Urda",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTHZ3clZ6TzdfakVBOHZCQm4zVm8yaktXUURSaDc0bWY3NGF5T1NqRDdwRFZ1bXp0T2ZXanJ4ZlJ5YWdMT0pybUNnYzVqdm1paG5NSGZxamtfcDJGUFAtc3VJYkRpbzVwVnJpc0xBNXZRRV9lS0hJTWkySGtzZnY3UmtyMFFmTWlVbjZpM2FzNmlCQWlNMU9fcVF1MkdVQW52M210SHBJYkdaRGhXZXBUeE9wcGxWTnMzNTVWNTRmUWRvc2RtVjBpNzVOLTlBeWFDbVppUVNiN3jSAdgBQVVfeXFMTkx2d3JWek83X2pFQTh2QkJuM1ZvMmpLV1FEUmg3NG1mNzRheU9TakQ3cERWdW16dE9mV2pyeGZSeWFnTE9Kcm1DZ2M1anZtaWhuTUhmcWprX3AyRlBQLXN1SWJEaW81cFZyaXNMQTV2UUVfZUtISU1pMkhrc2Z2N1JrcjBRZk1pVW42aTNhczZpQkFpTTFPX3FRdTJHVUFudjNtdEhwSWJHWkRoV2VwVHhPcHBsVk5zMzU1VjU0ZlFkb3NkbVYwaTc1Ti05QXlhQ21aaVFTYjd4?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLTdxQnd0X3RaM1BfM2FBOTV5dXZTMWpmR2NwekpYZE1uNkxSN19SVUxXNXN6QzVscUFnQUgxemwydUYtZVRGY3pyMDlpY3RpLUplQnlvbkozU1VZeHFQQ1I5SzBVaHlMcVV2YWxPMU5sMjJ4b3dJZ0FUNmRXaHZMMWxPd3BvblpDdjRtdWZ3cTlaMFBiV0s2eGtrcUpKYlNfczlKVlRNSTJzZWJSSG12Ymt2OE5Sb1hiNnJSbjZjREt5WGtmeHE2R016c0pUV1FwUG440gHYAUFVX3lxTE5MdndyVnpPN19qRUE4dkJCbjNWbzJqS1dRRFJoNzRtZjc0YXlPU2pEN3BEVnVtenRPZldqcnhmUnlhZ0xPSnJtQ2djNWp2bWlobk1IZnFqa19wMkZQUC1zdUliRGlvNXBWcmlzTEE1dlFFX2VLSElNaTJIa3NmdjdSa3IwUWZNaVVuNmkzYXM2aUJBaU0xT19xUXUyR1VBbnYzbXRIcEliR1pEaFdlcFR4T3BwbFZOczM1NVY1NGZRZG9zZG1WMGk3NU4tOUF5YUNtWmlRU2I3eA?oc=5",
       "fuente": "Estrella Digital",
       "fecha": "2026-12-13T06:30:00.000Z",
       "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTHZ3clZ6TzdfakVBOHZCQm4zVm8yaktXUURSaDc0bWY3NGF5T1NqRDdwRFZ1bXp0T2ZXanJ4ZlJ5YWdMT0pybUNnYzVqdm1paG5NSGZxamtfcDJGUFAtc3VJYkRpbzVwVnJpc0xBNXZRRV9lS0hJTWkySGtzZnY3UmtyMFFmTWlVbjZpM2FzNmlCQWlNMU9fcVF1MkdVQW52M210SHBJYkdaRG",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLTdxQnd0X3RaM1BfM2FBOTV5dXZTMWpmR2NwekpYZE1uNkxSN19SVUxXNXN6QzVscUFnQUgxemwydUYtZVRGY3pyMDlpY3RpLUplQnlvbkozU1VZeHFQQ1I5SzBVaHlMcVV2YWxPMU5sMjJ4b3dJZ0FUNmRXaHZMMWxPd3BvblpDdjRtdWZ3cTlaMFBiV0s2eGtrcUpKYlNfczlKVlRNSTJzZW",
       "idioma": "es"
     },
     {
@@ -686,22 +703,6 @@
       "fecha": "2026-12-11T20:23:51.000Z",
       "imagen": "https://static.eldiario.es/clip/bfce5613-0ac7-4351-af68-74c558d77eb7_16-9-discover-aspect-ratio_default_0_x1649y997.jpg",
       "resumen": "Los operadores ya realizan pruebas con trenes vacíos en la zona afectada por el accidente, pero no hay fecha para la reapertura mientras se realizan las comprobaciones de seguridad Renfe retrasa hasta el 17 de diciembre la venta de billetes de tren entre Puertollano, Ciudad Real "
-    },
-    {
-      "titulo": "Las Cortes piden seis meses de AVE gratis a usuarios afectados por el accidente de Urda y una nueva financiación autonómica",
-      "url": "https://www.encastillalamancha.es/politica-cat/las-cortes-piden-seis-meses-de-ave-gratis-a-usuarios-afectados-por-el-accidente-de-urda-y-una-nueva-financiacion-autonomica/",
-      "fuente": "encastillalamancha",
-      "fecha": "2026-12-11T16:18:24.000Z",
-      "imagen": "https://www.encastillalamancha.es/wp-content/uploads/2026/12/1-debate-estado-region-nunez-1200x628.jpg",
-      "resumen": "... The post Las Cortes piden seis meses de AVE gratis a usuarios afectados por el accidente de Urda y una nueva financiación autonómica appeared first on ENCLM ."
-    },
-    {
-      "titulo": "Renfe, Iryo y Ouigo realizan pruebas de trenes por Urda: Adif aún no pone fecha a la reapertura de la línea Madrid-Andalucía",
-      "url": "https://www.20minutos.es/nacional/renfe-iryo-ouigo-realizan-pruebas-trenes-por-urda-adif-aun-no-pone-fecha-reapertura-linea-madrid-andalucia_7072410_0.html",
-      "fuente": "20minutos",
-      "fecha": "2026-12-11T16:10:07.000Z",
-      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/02/17/69946df29972d9-77479877.jpeg",
-      "resumen": "La circulación se clausuró tras el accidente ferroviario ocurrido en la localidad toledana el 28 de octubre, que provocó el fallecimiento de 69 personas, y todavía no se ha restablecido."
     }
   ],
   "videos": [
