@@ -1,13 +1,30 @@
 {
-  "actualizado": "2026-12-18T01:40:08.545Z",
+  "actualizado": "2026-12-18T07:58:19.379Z",
   "noticias": [
     {
       "titulo": "Malestar en la UIMP por la designación como rectora de la jurista que elogió a Puente tras Urda",
       "url": "https://www.abc.es/sociedad/malestar-academia-entrega-extremis-rectorado-deseado-mariola-20261218011546-nt.html",
       "fuente": "ABC",
-      "fecha": "2026-12-18T00:17:09.000Z",
+      "fecha": "2026-12-18T07:10:02.000Z",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/sociedad/2026/12/17/1521555051-RPc5quJveeXSysJaeRJJeIJ-1200x840@diario_abc.jpg",
       "resumen": "Fue la jurista Mariola Urrea , escogida nueva rectora de la UIMP (Universidad Internacional Menéndez Pelayo), la que afirmó en una tertulia de ‘la SER’, que «Óscar Puente es, probablemente, el mejor ministro que ha tenido Pedro Sánchez». Lo dijo después del accidente ferroviario "
+    },
+    {
+      "titulo": "Los trenes de alta velocidad circulan de nuevo por Urda",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdGVvQ3pBbTVmdHdZdHFrWURkT3JTVmhXYkFMSkFoSTh3ME1TcVVnYzlfdVZTNmRpZjlMN1lYV2ZmMXVrS3ltYTRyVnpzdzRvWlRpNkhDQkFGdl92a20zSEFrWmVzODM4M25YSkUyR1NhZTJxbkMxTXN2blBmRC0zLVg1TTZBdDNaLVo1dmpVTmU3UTJIZl9sUw?oc=5",
+      "fuente": "Atlántico",
+      "fecha": "2026-12-18T02:30:00.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPdGVvQ3pBbTVmdHdZdHFrWURkT3JTVmhXYkFMSkFoSTh3ME1TcVVnYzlfdVZTNmRpZjlMN1lYV2ZmMXVrS3ltYTRyVnpzdzRvWlRpNkhDQkFGdl92a20zSEFrWmVzODM4M25YSkUyR1NhZTJxbkMxTXN2blBmRC0zLVg1TTZBdDNaLVo1dmpVTmU3UTJIZl9sUw?oc=5\" target=\"_blank\">L",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Pocos viajeros y \"un silencio especial\" en los primeros trenes entre Ciudad Real y Madrid tras el accidente de Urda",
+      "url": "https://www.eldiario.es/castilla-la-mancha/provincias/ciudad_real/viajeros-silencio-especial-primeros-trenes-ciudad-real-madrid-accidente-urda_1_13744234.html",
+      "fuente": "eldiario.es",
+      "fecha": "2026-12-17T19:51:52.000Z",
+      "imagen": "https://static.eldiario.es/clip/58dcd28e-f20c-4227-a3d9-d718a1f9f2d3_16-9-discover-aspect-ratio_default_0.jpg",
+      "resumen": "Celia y Aurora han vuelto este jueves al tren que las lleva a trabajar, 50 días después del siniestro en el que murieron 69 personas. Las ganas de recuperar la rutina y el recuerdo a las víctimas han protagonizado el trayecto El Avant entre Madrid, Ciudad Real y Puertollano recup"
     },
     {
       "titulo": "A bordo del primer AVE Madrid-Sevilla tras la tragedia de Urda: “Hoy es más seguro que hace tres meses”",
@@ -96,6 +113,15 @@
       "idioma": "es"
     },
     {
+      "titulo": "Los trenes vuelven a pasar por Adamuz 50 días después del accidente que se cobró la vida de 69 personas",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQeWdXbGFOUVFUSDFBTkY1bjdILW9ubVYtSUEwYVRUMk9wMXhwY3c1NU1Cay1taG8zQ0h6VE5fcy15QzhDdjFWbXcya3RwR1ZRSE9UU3JoQk5WZk1nRHZ2eEUzOXVuSlZhNXQwR1I3V3pZZnBmcU96bF9sMmxLaHJUME90elJXVFBsZFozSVM2cm5MNXAzTmJ2bWF4YXJWWEM4bUo5em1MU2ZJb1lta0FHc3IwVENCaGkya1ZCdVQyMFJpb1Fib1l2RURPLTM0bjJfN0twd213YkduNjlLbkNDcGlhcjI5LWM?oc=5",
+      "fuente": "Diario de Navarra",
+      "fecha": "2026-12-17T11:53:53.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxQeWdXbGFOUVFUSDFBTkY1bjdILW9ubVYtSUEwYVRUMk9wMXhwY3c1NU1Cay1taG8zQ0h6VE5fcy15QzhDdjFWbXcya3RwR1ZRSE9UU3JoQk5WZk1nRHZ2eEUzOXVuSlZhNXQwR1I3V3pZZnBmcU96bF9sMmxLaHJUME90elJXVFBsZFozSVM2cm5MNXAzTmJ2bWF4YXJWWEM4bUo5em1MU2ZJb1",
+      "idioma": "es"
+    },
+    {
       "titulo": "Ventas de récord de la Lotería de Navidad en Adamuz y Urda tras los accidentes de tren: “La gente viene con esperanza”",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbWVpUE0wYzVfM0h0N0gtX0hlTTZPZ25nbjNmcWxLNENuTXluMW1sYmN2dVZvWVNLeWJhdXJXdnQwOEZPbEF5QkEwN19kTjVYRjU5NXh4Q09YYnJSTWJmbGVfWklVLUhUWlB3V0NxV2lQQWozMktxMk5uYzZCbHgyMklEeHBMOEQta1BtaHlMdnRhSlNNb1hyNTNmU2NXSTJKcXBtVTNtTlZGS0l0Q2w0WkFucjloQl96dmZNSFhvaTVGVXZGQnFEVU02TFA4SklJMEhJTW00a9IB3AFBVV95cUxPczd1cU5KdFYwZ0o1cDNHNC14RVFpNFhoU0pjd2VnSFZwRUF1WUxOeFZJV0dUN1BQZkVoa2dYb1FBNV9hM3hFNnJuVFg1LU52VlY3MlVMNXRzaDZNZS11cHNKbzJ1b3JYZ2JFeWFXcEdEc1NnMlgzYTFxQ2d0YzJsUHVLeUdYTmhBdGhyaUowWHJGdWItMVpUczljMGRpYmhVZloxVkxZWU5Mc3VhWUtrWlVGeXBIYjdGSTJkMjJGb3FIcXNvLWpUcGhOZjlTcHlyWmpWaFpuTG9tTkJ5?oc=5",
       "fuente": "La Vanguardia",
@@ -141,14 +167,6 @@
       "idioma": "es"
     },
     {
-      "titulo": "El primer AVE a Sevilla tras Urda sufre una incidencia frente a los retos de Adamuz: “Había tensión”",
-      "url": "https://www.lavanguardia.com/vida/20261217/11710843/primer-ave-madrid-sevilla-accidente-urda-sufre-incidencia-frente-restos-adamuz-habia-tension.html",
-      "fuente": "La Vanguardia",
-      "fecha": "2026-12-17T10:27:33.000Z",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/17/6b23b59a7d5a5.jpeg",
-      "resumen": "El maquinista detiene el tren durante 20 minutos al saltar la alarma de caldeo"
-    },
-    {
       "titulo": "El primer AVE Madrid - Sevilla tras el accidente de Urda sufre una incidencia frente a los restos de Adamuz: “Había tensión”",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMjJUQ0gxX2ppTkxQLXk0c21FSEZ4NXRZcjVuZnVSNFpndkgyVzdpVGM0eW1GS043RXhzNHAxMzBTUnNOSWh3WVVNZ2J0WWxvbElNbi1Nd0ExbDlrTHZGNk9uYURwREg1bXhaOTk0M2JVN1ExYlZxY3dMWXl5X19tbjRsNVFjcnJEVjI3T2ZoZEJzMGFQTW13dXN5XzM3XzFoRWNSQ05RVE9RTEdtbGdGNGM2X0JSTEh6eU04aElnbW1NTDF3S2dvQWNfbmVCbTFEcGcwUjFlSy1SOU5qeE51SjduRdIB6AFBVV95cUxOOHNMd1FYVjloZ3R2aUNoWEJpNVZLTVBoOUNqSHVsMHVjeVUza08wbUNfYXh2ajNGaVN3ZGFIVnpwWlp5RE9LalFCQk1aSmZlTEpJUVNjeXBFRDJ2dm92SEFHelF6cndGenFPVHNMRDhkVDFyTTJISUpaemxVOGFVaHR3NjJUXzRvVVhUa3ZRUkludkFzQl9CUld5amJkdTNBb2Zyc0dHc1ZpUUNoUFJuZXp2cVlmeGF4d0JoX0sxVWc4SGZlSm9JSGVVZHFwajZzUENLdUtPdGtIUXRrUHRlcmx1U3JJbVhs?oc=5",
       "fuente": "La Vanguardia",
@@ -156,6 +174,14 @@
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMjJUQ0gxX2ppTkxQLXk0c21FSEZ4NXRZcjVuZnVSNFpndkgyVzdpVGM0eW1GS043RXhzNHAxMzBTUnNOSWh3WVVNZ2J0WWxvbElNbi1Nd0ExbDlrTHZGNk9uYURwREg1bXhaOTk0M2JVN1ExYlZxY3dMWXl5X19tbjRsNVFjcnJEVjI3T2ZoZEJzMGFQTW13dXN5XzM3XzFoRWNSQ05RVE9RTE",
       "idioma": "es"
+    },
+    {
+      "titulo": "El primer AVE a Sevilla tras Urda sufre una incidencia frente a los retos de Adamuz: “Había tensión”",
+      "url": "https://www.lavanguardia.com/vida/20261217/11710843/primer-ave-madrid-sevilla-accidente-urda-sufre-incidencia-frente-restos-adamuz-habia-tension.html",
+      "fuente": "La Vanguardia",
+      "fecha": "2026-12-17T10:27:33.000Z",
+      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/17/6b23b59a7d5a5.jpeg",
+      "resumen": "El maquinista detiene el tren durante 20 minutos al saltar la alarma de caldeo"
     },
     {
       "titulo": "El primer AVE Madrid - Sevilla tras Urda sufre una incidencia en Adamuz: “Había tensión”",
@@ -167,11 +193,12 @@
     },
     {
       "titulo": "Incidencia en el primer tren Madrid-Sevilla a la altura de Adamuz: parón de 18 minutos el día de la reapertura tras el accidente de Urda",
-      "url": "https://www.20minutos.es/nacional/un-primer-tren-madrid-sevilla-detenido-18-minutos-adamuz-dia-reapertura-alta-velocidad-tras-accidente-urda_7074659_0.html",
-      "fuente": "20minutos",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPX3hneDh4bHoxeHNZM2JtcW1YWnZxWFZPSU1KZ3J5bHhjcFlLa1BISDNhWlk5VmI3eXBjbWdiQzd3M2JjZDd1aW1NNVA2S1dNR1hodkYyYU16ZGZJZ29xcHVBU2VhQllFcnI2c1A3eWcyN1BhZXhIbXRMM1d3RG9rZFJEdGFXQUY1dWtmVWw5MmhvckdfLS1rSmFQZFJ0a1U5S0tXTDBkb21aSUl0Y29KQ1FfZWxWRFh1OHc4dG5qa2RZM1l5X2NnY1E1cXBFRHlxUTUzbDRHS0d4ckFrTmpPNEpNeU9DSlRibTZj0gHwAUFVX3lxTFBYRkh6QmRXdm5LMmFCdjJPNHpIUWZMSG5BMEdrdHBzNDExM0ItdnRweEJuaWtBbF9UYUxMRGNwQzBVSjNyaWdzUmNUdkxPZnZac2VQcEc5VUlpUGs3UjFla1pialBvdk13QlprNnJtTXFEc0ozSl9PalNPdUVJcDZla25FV0NPWERDbXl0NUVjeF9IWW1sWElLT25QQWxWVTVZRkJ0bVRYNDZPSzlmcUpWUS02U1FCbDFEd082czN2WnJlWkJ5ZDA1Z1RQTzlwNUFRaDBtRDA4X3V5dVNZTUZmeVBBbUxlVUxxa05ZeTBkRw?oc=5",
+      "fuente": "20 Minutos",
       "fecha": "2026-12-17T10:08:54.000Z",
-      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/17/6b23c03475c376-45072686.jpeg",
-      "resumen": "El parón se ha producido por una avería técnica a unos dos kilómetros de Adamuz, donde el pasado enero perdieron la vida 46 personas en el descarrilamiento y posterior choque de dos trenes."
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxPX3hneDh4bHoxeHNZM2JtcW1YWnZxWFZPSU1KZ3J5bHhjcFlLa1BISDNhWlk5VmI3eXBjbWdiQzd3M2JjZDd1aW1NNVA2S1dNR1hodkYyYU16ZGZJZ29xcHVBU2VhQllFcnI2c1A3eWcyN1BhZXhIbXRMM1d3RG9rZFJEdGFXQUY1dWtmVWw5MmhvckdfLS1rSmFQZFJ0a1U5S0tXTDBkb21aSU",
+      "idioma": "es"
     },
     {
       "titulo": "Una incidencia detiene el AVE a la altura de Adamuz durante 18 minutos el día de la reapertura de la vía",
@@ -676,31 +703,6 @@
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxObzRST1Jvd29oSDhNOUpkNnBaNU0weGE3Yl9BbFdtcnM5eG1zbk9tZDhDTTBPbGhHakV2bXNLbEd4NUxPVWRvc2FNZjJWUksxeDNmbVZ4QnJIYzNEQWF4MDBHcGJhdTc3OU0yc1pNWWZ0UmNBQzU4dmRKblA2OGZDWDljRnFwTnVGQTFUemxMSjNRQWtVNFIxcUIzT0JaV0ZyX1c3VEo1R3VPR2",
       "idioma": "es"
-    },
-    {
-      "titulo": "Renfe, Iryo y Ouigo ya prueban la vía de Urda",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcVpKbkkzTkh2MDhJNjNpeUVJMkdGOUtsY0hnTFo3MVlkOTRRYVAxTUp5a3IxOW5weGl1d3lCNVZtWVZfdGJxRnBhUEU0ODAxSE13OERyY2t6ZVY4MDlleF90QmEwNmx3bG5zUmh2Z18zblBJdHJnS1lITGlpbHRPekpTdVVXcDBOcFdMMnlUU3RQTDIyaDQ4bXBYcTFmV055LXFvZzFCZlJjSEl1d0RXeUlpRWE4aEVVdHhFSkhhbjVXNlhnckk4Qw?oc=5",
-      "fuente": "La Tribuna de Toledo",
-      "fecha": "2026-12-11T12:48:45.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcVpKbkkzTkh2MDhJNjNpeUVJMkdGOUtsY0hnTFo3MVlkOTRRYVAxTUp5a3IxOW5weGl1d3lCNVZtWVZfdGJxRnBhUEU0ODAxSE13OERyY2t6ZVY4MDlleF90QmEwNmx3bG5zUmh2Z18zblBJdHJnS1lITGlpbHRPekpTdVVXcDBOcFdMMnlUU3RQTDIyaDQ4bXBYcTFmV055LXFvZzFCZlJjSE",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Todos los planes gratis en Toledo esta Navidad: hinchables, circo y tren turístico barrio por barrio",
-      "url": "https://www.encastillalamancha.es/castilla-la-mancha-cat/toledo/todos-los-planes-gratis-en-toledo-esta-navidad-hinchables-circo-y-tren-turistico-barrio-por-barrio/",
-      "fuente": "encastillalamancha",
-      "fecha": "2026-12-11T11:40:50.000Z",
-      "imagen": "https://www.encastillalamancha.es/wp-content/uploads/2026/11/navidad-encendido-toledo-2026-49-1200x628.jpg",
-      "resumen": "... The post Todos los planes gratis en Toledo esta Navidad: hinchables, circo y tren turístico barrio por barrio appeared first on ENCLM ."
-    },
-    {
-      "titulo": "La fecha del accidente de trenes de Adamuz, uno de los números más buscados de la Lotería de Navidad 2026: ya se ha vendido íntegro en Valencia",
-      "url": "https://www.infobae.com/espana/2026/12/11/la-fecha-del-accidente-de-trenes-de-adamuz-uno-de-los-numeros-mas-buscados-de-la-loteria-de-navidad-2026-ya-se-ha-vendido-integro-en-valencia/",
-      "fuente": "Infobae",
-      "fecha": "2026-12-11T11:37:26.000Z",
-      "imagen": "https://www.infobae.com/resizer/v2/UMGUCONSBJFKLPKK6V2KH6UDBI.png?auth=23bdfc849237c4ec8b50f2996d407fa0a4b587d0c692542fe8eb8cf6fa12db61&smart=true&width=1280&height=720",
-      "resumen": "La administración que ha repartido estos décimos ha señalado que muchos han sido encargados desde Córdoba"
     }
   ],
   "videos": [
