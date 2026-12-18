@@ -1,6 +1,14 @@
 {
-  "actualizado": "2026-12-17T22:23:59.296Z",
+  "actualizado": "2026-12-18T01:40:08.545Z",
   "noticias": [
+    {
+      "titulo": "Malestar en la UIMP por la designación como rectora de la jurista que elogió a Puente tras Urda",
+      "url": "https://www.abc.es/sociedad/malestar-academia-entrega-extremis-rectorado-deseado-mariola-20261218011546-nt.html",
+      "fuente": "ABC",
+      "fecha": "2026-12-18T00:17:09.000Z",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/sociedad/2026/12/17/1521555051-RPc5quJveeXSysJaeRJJeIJ-1200x840@diario_abc.jpg",
+      "resumen": "Fue la jurista Mariola Urrea , escogida nueva rectora de la UIMP (Universidad Internacional Menéndez Pelayo), la que afirmó en una tertulia de ‘la SER’, que «Óscar Puente es, probablemente, el mejor ministro que ha tenido Pedro Sánchez». Lo dijo después del accidente ferroviario "
+    },
     {
       "titulo": "A bordo del primer AVE Madrid-Sevilla tras la tragedia de Urda: “Hoy es más seguro que hace tres meses”",
       "url": "https://elpais.com/espana/2026-12-17/a-bordo-del-primer-ave-madrid-sevilla-tras-la-tragedia-de-urda-hoy-es-mas-seguro-que-hace-tres-meses.html",
@@ -16,15 +24,6 @@
       "fecha": "2026-12-17T17:09:02.000Z",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/17/ave--758x531.jpeg",
       "resumen": "Son las ocho de la mañana en la vía 11 de la estación Puerta de Atocha de Madrid. Hace cincuenta días que en esta estación no se escucha por megafonía: «Tren con destino Sevilla-Santa Justa. Vía…». Porque hace justo cincuenta días este mismo tren, el de las 8.00 horas, colisionó "
-    },
-    {
-      "titulo": "Las víctimas de Adamuz desconfían de la apertura AVE y critican que \"no les han hecho caso\"",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRzIwWFJTVFA5THQ1LXVlY1ZnZ0cwcjVIQ3pfMGFESW04T2xQZjZGejVXMXF3cy1ud3hrOTZxRHkzNVhnMDJ6enpabmdPY3hDNnVMY1F3VjhPOGpfczFqZFQtUU5PY28xQmxQQkJMUy15T05qMHE4MWtSMEo0TmlwLS1wRS1xNVFRNW5aX0VNMVd2T194S2lPNWlfTDdLTHVVSzhSOGVfZEpvNThQ?oc=5",
-      "fuente": "Hoy Aragón",
-      "fecha": "2026-12-17T17:01:44.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNRzIwWFJTVFA5THQ1LXVlY1ZnZ0cwcjVIQ3pfMGFESW04T2xQZjZGejVXMXF3cy1ud3hrOTZxRHkzNVhnMDJ6enpabmdPY3hDNnVMY1F3VjhPOGpfczFqZFQtUU5PY28xQmxQQkJMUy15T05qMHE4MWtSMEo0TmlwLS1wRS1xNVFRNW5aX0VNMVd2T194S2lPNWlfTDdLTHVVSzhSOGVfZEpvNT",
-      "idioma": "es"
     },
     {
       "titulo": "En el regreso de la alta velocidad entre Madrid y Andalucía, 51 días después de la tragedia de Urda: \"Sé que no va a pasar nada pero como ya lo dijeron y volvió a pasar... No sé\"",
@@ -103,6 +102,15 @@
       "fecha": "2026-12-17T11:33:44.000Z",
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbWVpUE0wYzVfM0h0N0gtX0hlTTZPZ25nbjNmcWxLNENuTXluMW1sYmN2dVZvWVNLeWJhdXJXdnQwOEZPbEF5QkEwN19kTjVYRjU5NXh4Q09YYnJSTWJmbGVfWklVLUhUWlB3V0NxV2lQQWozMktxMk5uYzZCbHgyMklEeHBMOEQta1BtaHlMdnRhSlNNb1hyNTNmU2NXSTJKcXBtVTNtTlZGS0",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Las víctimas de Adamuz desconfían de la apertura AVE y critican que \"no les han hecho caso\"",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRzIwWFJTVFA5THQ1LXVlY1ZnZ0cwcjVIQ3pfMGFESW04T2xQZjZGejVXMXF3cy1ud3hrOTZxRHkzNVhnMDJ6enpabmdPY3hDNnVMY1F3VjhPOGpfczFqZFQtUU5PY28xQmxQQkJMUy15T05qMHE4MWtSMEo0TmlwLS1wRS1xNVFRNW5aX0VNMVd2T194S2lPNWlfTDdLTHVVSzhSOGVfZEpvNThQ?oc=5",
+      "fuente": "Hoy Aragón",
+      "fecha": "2026-12-17T11:11:58.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNRzIwWFJTVFA5THQ1LXVlY1ZnZ0cwcjVIQ3pfMGFESW04T2xQZjZGejVXMXF3cy1ud3hrOTZxRHkzNVhnMDJ6enpabmdPY3hDNnVMY1F3VjhPOGpfczFqZFQtUU5PY28xQmxQQkJMUy15T05qMHE4MWtSMEo0TmlwLS1wRS1xNVFRNW5aX0VNMVd2T194S2lPNWlfTDdLTHVVSzhSOGVfZEpvNT",
       "idioma": "es"
     },
     {
@@ -693,15 +701,6 @@
       "fecha": "2026-12-11T11:37:26.000Z",
       "imagen": "https://www.infobae.com/resizer/v2/UMGUCONSBJFKLPKK6V2KH6UDBI.png?auth=23bdfc849237c4ec8b50f2996d407fa0a4b587d0c692542fe8eb8cf6fa12db61&smart=true&width=1280&height=720",
       "resumen": "La administración que ha repartido estos décimos ha señalado que muchos han sido encargados desde Córdoba"
-    },
-    {
-      "titulo": "Los trenes pierden un 8,6% de sus viajeros en el mes del accidente de Urda",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUXl4ZFN4YldsUmZINjdNYUItcDhfYllyQ2VuZWUxMUJURTA0U2RmVHdfX1FMblBFeGlteEhoSl9HUWNhQU5ZVHFqajNfMTkzaF9OR0lDQ2dZdXNzZG1qbGpQSjJYSm9ERWVSeGM3VXRTOEUyUmxPUzc2QWZoT0M2bzVXbzRhTVQtaGZrbWEyaEwxaHlsbE9tWFRXZS1YbDRCbHJCSDMxTFVKT0dSRzRzajFudjZuYnh3ZHY4WUpNbVTSAcYBQVVfeXFMUE5MZEpKd0YtU3dQNlRreWcxZUFib0xydFhsaVpBbnkzNzFWMzZBdThVWFg1TWgtUDZBaHN0TlZVbERvak4zdlR0d2FzT20zWTdoVkJmVnNrQTRxU3VjWDU5Vy1Qa1ZqU2tYeFpyVUtjRUlxZ19oTl9NTk5FbHluRDNXWnMyaGtINDEzbEszYkdkaWRob183QnlxWUt2b3BUVEdhbTUtRXk1RnNnaHUyamtQdDRvUTBJdThIckU2U3NtdzBBY2RB?oc=5",
-      "fuente": "Vozpopuli",
-      "fecha": "2026-12-11T10:37:44.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUXl4ZFN4YldsUmZINjdNYUItcDhfYllyQ2VuZWUxMUJURTA0U2RmVHdfX1FMblBFeGlteEhoSl9HUWNhQU5ZVHFqajNfMTkzaF9OR0lDQ2dZdXNzZG1qbGpQSjJYSm9ERWVSeGM3VXRTOEUyUmxPUzc2QWZoT0M2bzVXbzRhTVQtaGZrbWEyaEwxaHlsbE9tWFRXZS1YbDRCbHJCSDMxTFVKT0",
-      "idioma": "es"
     }
   ],
   "videos": [
