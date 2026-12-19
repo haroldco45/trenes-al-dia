@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T02:35:38.296Z",
+  "actualizado": "2026-12-19T15:08:03.388Z",
   "noticias": [
     {
       "titulo": "El informe que Transportes entregó al Gobierno andaluz admite que faltaban viajes de prueba antes de reabrir la línea",
@@ -34,6 +34,15 @@
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSWk5bzNxZzk0Q0lnT01Oa3E1VXp3RHNmWUFGQ0FzSFd0RGEzcG9yd3NhWmpxSzNqMXhhcF9MZkZ0eEdFdGN6VGRINzcwRE9Yci1aWEVLSEd3UFBRUkhEMVNqSnNtNWZBaW9BVk0yNGNZQW8tT1BXN0pPVm51UFZyb2tOOXdFMlByX3FFMjJCcG9Cd0Y2V0JwNlBERC1vZW9uTS00M1JTMEh3Tk",
       "idioma": "es"
+    },
+    {
+      "titulo": "'Inexplicable' order probed as cause of train crash that killed at least 69: Official - ABC News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZzdYdG5iNnI5b0lKZkk0eGRmRU45RFJYSW9rUDZ3d2pVcGQ0YjVLYlB0a2NBaTl4OUdHQ3dWdFJPUUxJaXlFX0lYV2pjQXZHUzVnUFhEVWZHWXY3MjgzTmx1QW5VTkZ5WjdFUWhkbXFyQXh1WFZGUl9SV1dtTmkxMWROQnRoTHVMRFkzMEk2WDh3Y2JmM3dDUzJYekFaWk1DbkHSAacBQVVfeXFMUGhlMzZpel9WazFtWHJfU2dINk5ZLUYzNTZmRmFLSTQwNkxVT3NJUXFHLW4ybGZTeFRtSko2UVBuRGlvQVBkZ0hYME1VeTJSVnJzNjhmSjQwdEkzMk1YOWM4R2VUbjlQblVjekhJQTFNOE1PUTNfbUt0bjRZWWZnVHgzZExsYXA5WHBJMmhjM2ZMT01rMGtET3ZDN3hkc05ETEt3UzI3dlk?oc=5",
+      "fuente": "ABC News - Breaking News, Latest News and Videos",
+      "fecha": "2026-12-18T07:53:51.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPZzdYdG5iNnI5b0lKZkk0eGRmRU45RFJYSW9rUDZ3d2pVcGQ0YjVLYlB0a2NBaTl4OUdHQ3dWdFJPUUxJaXlFX0lYV2pjQXZHUzVnUFhEVWZHWXY3MjgzTmx1QW5VTkZ5WjdFUWhkbXFyQXh1WFZGUl9SV1dtTmkxMWROQnRoTHVMRFkzMEk2WDh3Y2JmM3dDUzJYekFaWk1DbkHSAacBQVVfeX",
+      "idioma": "en"
     },
     {
       "titulo": "Malestar en la UIMP por la designación como rectora de la jurista que elogió a Puente tras Urda",
@@ -298,6 +307,15 @@
       "idioma": "es"
     },
     {
+      "titulo": "Madrid-Andalusia high-speed line resumes after Urda crash with 60% of trains",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMEVBN1hqWG8xSGc4V0dnYXVBdVBMamVXYUVaMXFtSFpUejR5ME84M3JqZW5xdTZlSHBTTGZwQ1F3OEYzeGo5Qks2SVM1QXF3QWJ6d2xxRjVleGxfb1FhMVdwbFdObzQtbjdtZ2U0X2VQenI2M09JVFBHcmVIRERxenpQeTZQZkdhTTNOME5ybmV4ZGpGRHJqVXlNNjM3ajB1M2YzOVdvbS1RNk5vaEFqMUdHNHhRLWs?oc=5",
+      "fuente": "Newswav",
+      "fecha": "2026-12-17T09:04:43.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQMEVBN1hqWG8xSGc4V0dnYXVBdVBMamVXYUVaMXFtSFpUejR5ME84M3JqZW5xdTZlSHBTTGZwQ1F3OEYzeGo5Qks2SVM1QXF3QWJ6d2xxRjVleGxfb1FhMVdwbFdObzQtbjdtZ2U0X2VQenI2M09JVFBHcmVIRERxenpQeTZQZkdhTTNOME5ybmV4ZGpGRHJqVXlNNjM3ajB1M2YzOVdvbS1RNk",
+      "idioma": "en"
+    },
+    {
       "titulo": "Pasan por Urda los primeros trenes AVE tras el accidente",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUkNaT1Zod2pkWXVKX094X2IxUDV5Mzk3UXlXc3lTXzBpRFVRVmZvd3M4UU04elNnMjNiRXhOZkpHd1NpRWpzSnhPQkJoanNOZFAtVE9MNm9yaGRnanZuUnlLdUl0YUtzRWVISVBmZDI0X0luazNKaWZvQW43RWRaUXFMVmc5VFBmbm5PVUNWVVpna0dOY2Y5Zlo5anZZZnp1dVlGcWZLdm5Iei1iTklGVk5kanB6ZzRBSUF2dU9iRl9aRWxRamk1b2MxeDk0dTZMaFlHSzd6Tld3Q003YlVF0gHfAUFVX3lxTE80Z0lEaGhwTXpiNWRMdTdxeUZ6eGlIRkhxbFhFRnBlWTdSVUR2TjZWUFZaTjhEU1l1M3lKVDdrLWY1dlFIN1l3WTN6SjcxeUZxX2ZuQUJRQ2lhLUlvbUhkQnozSDRhTlNxQ1E5ZWVidzd6SWlHRnZnMkhwNlNLTk9ndXNHYkwzNjZDRDA5MU9kXzNvQV9lbk5SVmZNY0g1U0d6Ynl5NXE5ZHAzUHlEV3ItR3dhN0FDQUhLckhNeFlENkhqcEMtTlJWY3dmSjdqYzFFQkFMTUVtSDM1SHZ1b2c?oc=5",
       "fuente": "Onda Cero",
@@ -474,15 +492,6 @@
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiggJBVV95cUxPeGxMbHE2eldacE15bTRMZ0RqV2lxZlZyallqTWpiU0xNUlZvSjktM3lCRmlRdUVsbllncXVmdmxULTg1RThfSEJsMVhjUkFNdFVYUW5HY204dFZjZDA2NEV3bEI5SW1nWkZuRmpaanFIc2xWNVZGTHZaXzVvNWdMZWZCT1hfVDZjZnUxa1F1Z0xiWi1NcTJ4SnFxNWRXSC1SNzh5a214cWVnQl",
       "idioma": "es"
-    },
-    {
-      "titulo": "'Inexplicable' order probed as cause of train crash that killed at least 69: Official - ABC News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZzdYdG5iNnI5b0lKZkk0eGRmRU45RFJYSW9rUDZ3d2pVcGQ0YjVLYlB0a2NBaTl4OUdHQ3dWdFJPUUxJaXlFX0lYV2pjQXZHUzVnUFhEVWZHWXY3MjgzTmx1QW5VTkZ5WjdFUWhkbXFyQXh1WFZGUl9SV1dtTmkxMWROQnRoTHVMRFkzMEk2WDh3Y2JmM3dDUzJYekFaWk1DbkHSAacBQVVfeXFMUGhlMzZpel9WazFtWHJfU2dINk5ZLUYzNTZmRmFLSTQwNkxVT3NJUXFHLW4ybGZTeFRtSko2UVBuRGlvQVBkZ0hYME1VeTJSVnJzNjhmSjQwdEkzMk1YOWM4R2VUbjlQblVjekhJQTFNOE1PUTNfbUt0bjRZWWZnVHgzZExsYXA5WHBJMmhjM2ZMT01rMGtET3ZDN3hkc05ETEt3UzI3dlk?oc=5",
-      "fuente": "ABC News - Breaking News, Latest News and Videos",
-      "fecha": "2026-12-16T08:24:32.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPZzdYdG5iNnI5b0lKZkk0eGRmRU45RFJYSW9rUDZ3d2pVcGQ0YjVLYlB0a2NBaTl4OUdHQ3dWdFJPUUxJaXlFX0lYV2pjQXZHUzVnUFhEVWZHWXY3MjgzTmx1QW5VTkZ5WjdFUWhkbXFyQXh1WFZGUl9SV1dtTmkxMWROQnRoTHVMRFkzMEk2WDh3Y2JmM3dDUzJYekFaWk1DbkHSAacBQVVfeX",
-      "idioma": "en"
     },
     {
       "titulo": "Desconfianza y cautela ante la reapertura del AVE Madrid-Sevilla",
@@ -696,14 +705,6 @@
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLTdxQnd0X3RaM1BfM2FBOTV5dXZTMWpmR2NwekpYZE1uNkxSN19SVUxXNXN6QzVscUFnQUgxemwydUYtZVRGY3pyMDlpY3RpLUplQnlvbkozU1VZeHFQQ1I5SzBVaHlMcVV2YWxPMU5sMjJ4b3dJZ0FUNmRXaHZMMWxPd3BvblpDdjRtdWZ3cTlaMFBiV0s2eGtrcUpKYlNfczlKVlRNSTJzZW",
       "idioma": "es"
-    },
-    {
-      "titulo": "¿Qué pasa con los billetes de tren entre Madrid y Andalucía? Los viajeros, a la espera de saber si circularán para Navidad",
-      "url": "https://www.eldiario.es/economia/pasa-billetes-tren-madrid-andalucia-viajeros-espera-si-circularan-navidad_1_13730844.html",
-      "fuente": "eldiario.es",
-      "fecha": "2026-12-11T20:23:51.000Z",
-      "imagen": "https://static.eldiario.es/clip/bfce5613-0ac7-4351-af68-74c558d77eb7_16-9-discover-aspect-ratio_default_0_x1649y997.jpg",
-      "resumen": "Los operadores ya realizan pruebas con trenes vacíos en la zona afectada por el accidente, pero no hay fecha para la reapertura mientras se realizan las comprobaciones de seguridad Renfe retrasa hasta el 17 de diciembre la venta de billetes de tren entre Puertollano, Ciudad Real "
     }
   ],
   "videos": [
