@@ -1,6 +1,32 @@
 {
-  "actualizado": "2026-12-20T13:10:50.759Z",
+  "actualizado": "2026-12-20T17:54:34.305Z",
   "noticias": [
+    {
+      "titulo": "Un comité de expertos propone 26 medidas tras los accidentes ferroviarios de Adamuz y Urda: drones para la inspección de vías y sensores en los trenes de alta velocidad",
+      "url": "https://www.infobae.com/espana/2026/12/20/un-comite-de-expertos-propone-26-medidas-tras-los-accidentes-ferroviarios-de-adamuz-y-urda-drones-para-la-inspeccion-de-vias-y-sensores-en-los-trenes-de-alta-velocidad/",
+      "fuente": "Infobae",
+      "fecha": "2026-12-20T17:02:12.000Z",
+      "imagen": "https://www.infobae.com/resizer/v2/QGUSAWYZHRC2ND4O6SNR2KE75M.JPG?auth=a673ca5c1afbb7df2a03a3d808d91c0e88496554de2ea25f29324bde67018845&smart=true&width=5500&height=3667",
+      "resumen": "El Comité de Asesoramiento Técnico del Sistema Ferroviario ha entregado un paquete de recomendaciones con nuevas tecnologías, refuerzo de personal y evaluación constante de la infraestructura"
+    },
+    {
+      "titulo": "Grave accidente ferroviario en Toledo: Relato en primera persona tras el choque de trenes AVE e Iryo",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPX1JmZDN4Rmtnc1pEZ0piSHJWZDI3cTlSY2RkZG5IY2Fubl9rQjM4VGdSR1g3UVc0bnB0VjNkaEtGWXlyVDJBYWlqeGFfX1dRRzdyeHRobV80SnRpc19QWTVwN0Fha0RPaU1RZi1iV3ViZlZrN2hhUmRrYlhIaDAzVkt0Ti1Nc0RLZFc4VmR4X2I0Vk5GY01Sa3M1akJVekRBR24wVHpIMHNodng0eVBRekdDQmh2SFdHRlRGZERWbm5EQjBs?oc=5",
+      "fuente": "Enfoque Digital TV",
+      "fecha": "2026-12-20T14:46:03.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPX1JmZDN4Rmtnc1pEZ0piSHJWZDI3cTlSY2RkZG5IY2Fubl9rQjM4VGdSR1g3UVc0bnB0VjNkaEtGWXlyVDJBYWlqeGFfX1dRRzdyeHRobV80SnRpc19QWTVwN0Fha0RPaU1RZi1iV3ViZlZrN2hhUmRrYlhIaDAzVkt0Ti1Nc0RLZFc4VmR4X2I0Vk5GY01Sa3M1akJVekRBR24wVHpIMHNodn",
+      "idioma": "es"
+    },
+    {
+      "titulo": "'Inexplicable' order probed as cause of train crash that killed at least 69: Official - ABC News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZzdYdG5iNnI5b0lKZkk0eGRmRU45RFJYSW9rUDZ3d2pVcGQ0YjVLYlB0a2NBaTl4OUdHQ3dWdFJPUUxJaXlFX0lYV2pjQXZHUzVnUFhEVWZHWXY3MjgzTmx1QW5VTkZ5WjdFUWhkbXFyQXh1WFZGUl9SV1dtTmkxMWROQnRoTHVMRFkzMEk2WDh3Y2JmM3dDUzJYekFaWk1DbkHSAacBQVVfeXFMUGhlMzZpel9WazFtWHJfU2dINk5ZLUYzNTZmRmFLSTQwNkxVT3NJUXFHLW4ybGZTeFRtSko2UVBuRGlvQVBkZ0hYME1VeTJSVnJzNjhmSjQwdEkzMk1YOWM4R2VUbjlQblVjekhJQTFNOE1PUTNfbUt0bjRZWWZnVHgzZExsYXA5WHBJMmhjM2ZMT01rMGtET3ZDN3hkc05ETEt3UzI3dlk?oc=5",
+      "fuente": "ABC News - Breaking News, Latest News and Videos",
+      "fecha": "2026-12-20T11:21:55.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPZzdYdG5iNnI5b0lKZkk0eGRmRU45RFJYSW9rUDZ3d2pVcGQ0YjVLYlB0a2NBaTl4OUdHQ3dWdFJPUUxJaXlFX0lYV2pjQXZHUzVnUFhEVWZHWXY3MjgzTmx1QW5VTkZ5WjdFUWhkbXFyQXh1WFZGUl9SV1dtTmkxMWROQnRoTHVMRFkzMEk2WDh3Y2JmM3dDUzJYekFaWk1DbkHSAacBQVVfeX",
+      "idioma": "en"
+    },
     {
       "titulo": "Normalizada la circulación de alta velocidad entre Madrid y Andalucía tras retirar el árbol caído sobre la catenaria en Toledo",
       "url": "https://www.20minutos.es/nacional/normalizada-circulacion-alta-velocidad-entre-madrid-andalucia-tras-retirar-arbol-caido-sobre-catenaria-toledo_7075793_0.html",
@@ -103,15 +129,6 @@
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSWk5bzNxZzk0Q0lnT01Oa3E1VXp3RHNmWUFGQ0FzSFd0RGEzcG9yd3NhWmpxSzNqMXhhcF9MZkZ0eEdFdGN6VGRINzcwRE9Yci1aWEVLSEd3UFBRUkhEMVNqSnNtNWZBaW9BVk0yNGNZQW8tT1BXN0pPVm51UFZyb2tOOXdFMlByX3FFMjJCcG9Cd0Y2V0JwNlBERC1vZW9uTS00M1JTMEh3Tk",
       "idioma": "es"
-    },
-    {
-      "titulo": "'Inexplicable' order probed as cause of train crash that killed at least 69: Official - ABC News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZzdYdG5iNnI5b0lKZkk0eGRmRU45RFJYSW9rUDZ3d2pVcGQ0YjVLYlB0a2NBaTl4OUdHQ3dWdFJPUUxJaXlFX0lYV2pjQXZHUzVnUFhEVWZHWXY3MjgzTmx1QW5VTkZ5WjdFUWhkbXFyQXh1WFZGUl9SV1dtTmkxMWROQnRoTHVMRFkzMEk2WDh3Y2JmM3dDUzJYekFaWk1DbkHSAacBQVVfeXFMUGhlMzZpel9WazFtWHJfU2dINk5ZLUYzNTZmRmFLSTQwNkxVT3NJUXFHLW4ybGZTeFRtSko2UVBuRGlvQVBkZ0hYME1VeTJSVnJzNjhmSjQwdEkzMk1YOWM4R2VUbjlQblVjekhJQTFNOE1PUTNfbUt0bjRZWWZnVHgzZExsYXA5WHBJMmhjM2ZMT01rMGtET3ZDN3hkc05ETEt3UzI3dlk?oc=5",
-      "fuente": "ABC News - Breaking News, Latest News and Videos",
-      "fecha": "2026-12-18T07:53:51.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPZzdYdG5iNnI5b0lKZkk0eGRmRU45RFJYSW9rUDZ3d2pVcGQ0YjVLYlB0a2NBaTl4OUdHQ3dWdFJPUUxJaXlFX0lYV2pjQXZHUzVnUFhEVWZHWXY3MjgzTmx1QW5VTkZ5WjdFUWhkbXFyQXh1WFZGUl9SV1dtTmkxMWROQnRoTHVMRFkzMEk2WDh3Y2JmM3dDUzJYekFaWk1DbkHSAacBQVVfeX",
-      "idioma": "en"
     },
     {
       "titulo": "Malestar en la UIMP por la designación como rectora de la jurista que elogió a Puente tras Urda",
@@ -685,23 +702,6 @@
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxQM09xcklzVGVYOWFSelZObldNaV9QcVZ0NGVobW4zSlhRT0N0bW5lRXk0UUlOdUtsbU1icjV0MGRPX2NQNjY0eW9hMDlZZG1CdnZjNDFaWFgzRTdEN2lVallncU9vVWh5R2pVb0VDZHpyWWZTLWFNSHNMd1Zxbm5hem1JRXNGOFZ0X1VtWWsxU2hJQ0F3TDRGQ2oxVkZsaWs3WndZUW9vUWJGQm",
       "idioma": "es"
-    },
-    {
-      "titulo": "La línea de alta velocidad Madrid-Sevilla reabre 51 días después con el 60% de los trenes que circulaban antes de la tragedia de Urda",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcGpRVDBmRWkwU3dyZEpSVVFJRDhfVFFsZDFVc0Z3RFBPcjFzdHhaejBWaXdwS3gyYnhQbTZMc2NJWEIxSGtPZ3U1cUNLdHplM0paRXVicVNNXzJTVmZGNE1EelVUU0wta2RNcnFYdXhwQVdzcHd4VWN6elZnUmExNFB2S1plZTBC0gGIAUFVX3lxTE5JZFE0OTNLR0QtOVVUbXhSa2duVkY0djZuYmZvR2lQZ1ZWaDdBWExmSWFzekdoaUR4Tkx6c3Jsckp2WTNYRTBkM3dYWW10TExreGpLY2daQTVoMWFNQTRnWmxKT09OTmdxajgxQlR2WWhEcl91WDhkdlZUNllZNTFGOHlQeTdNUmo?oc=5",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-15T09:01:45.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcGpRVDBmRWkwU3dyZEpSVVFJRDhfVFFsZDFVc0Z3RFBPcjFzdHhaejBWaXdwS3gyYnhQbTZMc2NJWEIxSGtPZ3U1cUNLdHplM0paRXVicVNNXzJTVmZGNE1EelVUU0wta2RNcnFYdXhwQVdzcHd4VWN6elZnUmExNFB2S1plZTBC0gGIAUFVX3lxTE5JZFE0OTNLR0QtOVVUbXhSa2duVkY0dj",
-      "idioma": "es"
-    },
-    {
-      "titulo": "La Alta Velocidad entre Madrid y Andalucía reabre el 17 de diciembre de manera gradual y no estará al 100% hasta dentro de dos meses",
-      "url": "https://www.20minutos.es/nacional/adif-confirma-que-este-jueves-se-restablece-circulacion-linea-alta-velocidad-madrid-sevilla-tras-accidente-urda_7073547_0.html",
-      "fuente": "20minutos",
-      "fecha": "2026-12-15T08:55:41.000Z",
-      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/15/6b212acf1b71f8-08261197.jpeg",
-      "resumen": "Adif comunica la reapertura este jueves de la circulación entre Madrid y Córdoba que permanecía suspendida desde el accidente de Urda y que bloqueaba la Alta Velocicidad hacia Andalucía. Renfe, Ouigo e Iryo adaptan sus circulaciones a la reapertura gradual."
     }
   ],
   "videos": [
