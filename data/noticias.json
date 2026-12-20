@@ -1,6 +1,15 @@
 {
-  "actualizado": "2026-12-19T22:28:39.791Z",
+  "actualizado": "2026-12-20T01:23:14.600Z",
   "noticias": [
+    {
+      "titulo": "Interrumpidos los trenes entre Madrid y Andalucía por un fallo en la catenaria en Toledo 48 horas después de reabrir tras el accidente",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbWc4bk8yNXlPanVpT0dOcGRqZThhWEhLUkxDcmZkV25xN3d3YkdVT3UxcVRJSkRLcXltRlNITzc5NWROLXNMcWNjenZ1Z196OG11U1EwVVRxTGxBM3dEV2FwODI4dVRsVFVjMU9ucnBTTnZJNExjem5UUlVDeWJXcmFMZC1nZi1TV3VWemItMkVRVmlzelk0dGlibGdoeGpOczJDMlQ3ZHZ3YWFFelJZ?oc=5",
+      "fuente": "Hoy Aragón",
+      "fecha": "2026-12-19T18:01:15.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPbWc4bk8yNXlPanVpT0dOcGRqZThhWEhLUkxDcmZkV25xN3d3YkdVT3UxcVRJSkRLcXltRlNITzc5NWROLXNMcWNjenZ1Z196OG11U1EwVVRxTGxBM3dEV2FwODI4dVRsVFVjMU9ucnBTTnZJNExjem5UUlVDeWJXcmFMZC1nZi1TV3VWemItMkVRVmlzelk0dGlibGdoeGpOczJDMlQ3ZHZ3YW",
+      "idioma": "es"
+    },
     {
       "titulo": "Interrumpida la circulación ferroviaria entre Madrid y Andalucía por una incidencia en la electrificación por el viento",
       "url": "https://www.abc.es/espana/castilla-la-mancha/interrumpida-circulacion-ferroviaria-madrid-andalucia-incidencia-electrificacion-20261219171011-nt.html",
@@ -693,15 +702,6 @@
       "fecha": "2026-12-14T12:29:29.000Z",
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxQak8tTVN1Wk1ieXVTWkM2Y2JvOUxRYmo1NHIyN2NMYU5VNGJaeHZsVnpQQTBMNWRsY2FFSzhLWl9udnNJcUh2S3hPblk2dGt0MW1Eay1JTnZmZnpKRDRzcTNpQjZrQjY4MFlYYTc4ZlM3ZVAtUEp5RFpPdW1qOGQ3RUhCclZuSHQtMkV4elJ6Y29fb29BeWtzMUtRMEMwMzdmcGMzcFhVeWxBcH",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Renfe detecta \"anomalías\" en la vía fuera del tramo del accidente ferroviario de Urda",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPR19oRkt3aXVtRERLdUZsMjh5alVfTG1MeU1DbVp5b2hzYThUQkNJS3A2UklmREF1d0xjQkNaYUFJRGV1MERQdHZGbzJVTENObF9lTUhZSDdYU1hWaXpBN3VValIzNVNMTlJaQk5lMVlWTVZYQjE4NGNlbHRoTXdBaGhFZkRlTjFoSEZ1VnRVTHdqc3A3YTNNQ3Q5dzBIbW1pVmtaSmxHLThGVFJmbzZLOUtYVHhmVVFNbVRfd2JYSzZfcGhueVVkd0UxcmhPYVFHbDRMZdIB2gFBVV95cUxNWmJ6VXpXVFRpMllMSnJkSi0ycXp6QmtsSzRtZk9NeGRPU3dOSkZiM1RSTXFDbmpZS3A4U0N4OFhwM0N0MjNiNElHb3k1enR2V0hXb3ZkRTh0WVltOVJYcjllT09NYkRtdkJwVVZnUFpCZTl1QjduSkJoWEFjVXBfeUgtNTBfQllrQ2F1VjM1UVhVNzh6X2pXTDdwTlllZWFIbnhBTUpkMm44STdSblRXUzlycU82eHg0ekFUNjJYWGZzQXY4RWxINF9ib2JNYW01MW9mZXB1RWoyQQ?oc=5",
-      "fuente": "Aragón Digital",
-      "fecha": "2026-12-14T12:28:05.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxPR19oRkt3aXVtRERLdUZsMjh5alVfTG1MeU1DbVp5b2hzYThUQkNJS3A2UklmREF1d0xjQkNaYUFJRGV1MERQdHZGbzJVTENObF9lTUhZSDdYU1hWaXpBN3VValIzNVNMTlJaQk5lMVlWTVZYQjE4NGNlbHRoTXdBaGhFZkRlTjFoSEZ1VnRVTHdqc3A3YTNNQ3Q5dzBIbW1pVmtaSmxHLThGVF",
       "idioma": "es"
     }
   ],
