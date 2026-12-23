@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T01:12:07.042Z",
+  "actualizado": "2026-12-23T07:45:10.816Z",
   "noticias": [
     {
       "titulo": "La jueza que investiga el accidente de tren de Urda (Toledo) prorroga otro mes más el secreto de sumario",
@@ -20,14 +20,6 @@
       "idioma": "es"
     },
     {
-      "titulo": "María, superviviente del accidente de tren, recibe el alta después de casi dos meses hospitalizada",
-      "url": "https://www.20minutos.es/nacional/maria-una-las-supervivientes-accidente-tren-urda-recibe-alta-tras-casi-dos-meses-hospitalizada_7076847_0.html",
-      "fuente": "20minutos",
-      "fecha": "2026-12-22T16:32:05.000Z",
-      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/22/6b2aa490663f92-59231862.jpeg",
-      "resumen": "La joven de 28 años, que sufrió graves fracturas en la pelvis y la cadera, se ha despedido del hospital tocando una campana ante sus familiares y el personal sanitario."
-    },
-    {
       "titulo": "María, superviviente del accidente de tren de Urda, recibe el alta tras casi dos meses hospitalizada",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSUxBNzlYVWJMajV3UlhGb3p6NHFtbzZWdEhqV3JOdThfTjVkZkpTZ0FpbC1hSWotT3dLMFF0TXRNRVVsb3Y3akM0bmdEakJGZkFFbzIzNF8xd1cyZWVJb1RLaWMzYmhEbXdMcy1GTEJRWEI4cnNuLTU0bVRfZnFPWVFhY3hXUmZRZkhjZjJyc1pnU2ZpWmtxSFdkdy1rNXc1eEdidEU5V1pETlo0WWV5Q3lqcklEdmNuNGxjbWU3bTlaTHlUbkxOY0R4OVI5VnpVVHBPTnpTUG1xNEnSAeABQVVfeXFMTWUtdmFwN0p5aTc0NWtvdjdyMEZNczBRbmhPOXlsdGdHQjJxUy1abkhYejk4NGhKTjU4cHdfNkk1SUtGTy0wdlEyeUJ3eG9CZzB5UGpDandNY2tqTFRXOEZwRkxzemU5UmIzb0NxTjFhT0poSmZmTnRBbW1VcWhTTmtHU2ZTS0RLZU85bGl6UDFDUDBpa1J1MmUzT2RfNENsbjl5c2hUX3U3WGZQdHZJeG1iVzl2NzRMUkFja3VaTjNlZFhfVUlhYlJhcHdoOHI1NTc3OHhWMXcxODk1NDFCZlk?oc=5",
       "fuente": "20 Minutos",
@@ -35,6 +27,14 @@
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSUxBNzlYVWJMajV3UlhGb3p6NHFtbzZWdEhqV3JOdThfTjVkZkpTZ0FpbC1hSWotT3dLMFF0TXRNRVVsb3Y3akM0bmdEakJGZkFFbzIzNF8xd1cyZWVJb1RLaWMzYmhEbXdMcy1GTEJRWEI4cnNuLTU0bVRfZnFPWVFhY3hXUmZRZkhjZjJyc1pnU2ZpWmtxSFdkdy1rNXc1eEdidEU5V1pETl",
       "idioma": "es"
+    },
+    {
+      "titulo": "María, superviviente del accidente de tren, recibe el alta después de casi dos meses hospitalizada",
+      "url": "https://www.20minutos.es/nacional/maria-una-las-supervivientes-accidente-tren-urda-recibe-alta-tras-casi-dos-meses-hospitalizada_7076847_0.html",
+      "fuente": "20minutos",
+      "fecha": "2026-12-22T16:32:05.000Z",
+      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/22/6b2aa490663f92-59231862.jpeg",
+      "resumen": "La joven de 28 años, que sufrió graves fracturas en la pelvis y la cadera, se ha despedido del hospital tocando una campana ante sus familiares y el personal sanitario."
     },
     {
       "titulo": "La jueza decreta una nueva prórroga del secreto de sumario del accidente ferroviario de Urda",
@@ -532,11 +532,11 @@
     },
     {
       "titulo": "Madrid-Andalusia high-speed line resumes after Urda crash with 60% of trains",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMEVBN1hqWG8xSGc4V0dnYXVBdVBMamVXYUVaMXFtSFpUejR5ME84M3JqZW5xdTZlSHBTTGZwQ1F3OEYzeGo5Qks2SVM1QXF3QWJ6d2xxRjVleGxfb1FhMVdwbFdObzQtbjdtZ2U0X2VQenI2M09JVFBHcmVIRERxenpQeTZQZkdhTTNOME5ybmV4ZGpGRHJqVXlNNjM3ajB1M2YzOVdvbS1RNk5vaEFqMUdHNHhRLWs?oc=5",
-      "fuente": "Newswav",
-      "fecha": "2026-12-17T09:04:43.000Z",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeU9PMGpPQU1CaTUzdC1PQzdxdG8wcENWMnpHNDdPVlJrbDAwd2pJNHlES2RpaXNiSE9GRkw4aXdrMzYzNmdXTHByWVFtR1hNZ3lYdUdBTFp3ZXlYRVc1aTR0T0lMY19RT0NvZTl3Sk5adURWaUN0YlFObFh6ams1WUhOTDAtY2F5aFU1OWxCTUlwdUxodzhVdGhWWDkzU1p2TjBoLTlDY1p0dzBUTEk2eQ?oc=5",
+      "fuente": "Euronews.com",
+      "fecha": "2026-12-17T08:57:59.000Z",
       "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQMEVBN1hqWG8xSGc4V0dnYXVBdVBMamVXYUVaMXFtSFpUejR5ME84M3JqZW5xdTZlSHBTTGZwQ1F3OEYzeGo5Qks2SVM1QXF3QWJ6d2xxRjVleGxfb1FhMVdwbFdObzQtbjdtZ2U0X2VQenI2M09JVFBHcmVIRERxenpQeTZQZkdhTTNOME5ybmV4ZGpGRHJqVXlNNjM3ajB1M2YzOVdvbS1RNk",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQeU9PMGpPQU1CaTUzdC1PQzdxdG8wcENWMnpHNDdPVlJrbDAwd2pJNHlES2RpaXNiSE9GRkw4aXdrMzYzNmdXTHByWVFtR1hNZ3lYdUdBTFp3ZXlYRVc1aTR0T0lMY19RT0NvZTl3Sk5adURWaUN0YlFObFh6ams1WUhOTDAtY2F5aFU1OWxCTUlwdUxodzhVdGhWWDkzU1p2TjBoLTlDY1p0dz",
       "idioma": "en"
     },
     {
