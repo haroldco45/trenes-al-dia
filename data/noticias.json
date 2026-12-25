@@ -1,15 +1,6 @@
 {
-  "actualizado": "2026-12-25T08:50:44.201Z",
+  "actualizado": "2026-12-25T16:24:56.410Z",
   "noticias": [
-    {
-      "titulo": "Grave accidente ferroviario en Toledo: Relato en primera persona tras el choque de trenes AVE e Iryo",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPX1JmZDN4Rmtnc1pEZ0piSHJWZDI3cTlSY2RkZG5IY2Fubl9rQjM4VGdSR1g3UVc0bnB0VjNkaEtGWXlyVDJBYWlqeGFfX1dRRzdyeHRobV80SnRpc19QWTVwN0Fha0RPaU1RZi1iV3ViZlZrN2hhUmRrYlhIaDAzVkt0Ti1Nc0RLZFc4VmR4X2I0Vk5GY01Sa3M1akJVekRBR24wVHpIMHNodng0eVBRekdDQmh2SFdHRlRGZERWbm5EQjBs?oc=5",
-      "fuente": "Enfoque Digital TV",
-      "fecha": "2026-12-25T06:31:27.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPX1JmZDN4Rmtnc1pEZ0piSHJWZDI3cTlSY2RkZG5IY2Fubl9rQjM4VGdSR1g3UVc0bnB0VjNkaEtGWXlyVDJBYWlqeGFfX1dRRzdyeHRobV80SnRpc19QWTVwN0Fha0RPaU1RZi1iV3ViZlZrN2hhUmRrYlhIaDAzVkt0Ti1Nc0RLZFc4VmR4X2I0Vk5GY01Sa3M1akJVekRBR24wVHpIMHNodn",
-      "idioma": "es"
-    },
     {
       "titulo": "Renfe despide al maquinista de Málaga que advirtió de un nuevo accidente en el AVE: las claves del caso",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxON05qX3JvYW5xcnBrcUlheFdDcUM5cWs2LXFGekxfd0lmRG9WNFFadFJxNE14dmNmYXhhTVVUVXlkWkdYcHJKS3d5cy14b0Y0M2htaGtYSF93X2hVcmdmVjlBLTBJOC1YOFRyMktsVmVKWDVDazhfUi1vNGJqcjJrSF9fNUFDdw?oc=5",
@@ -72,6 +63,15 @@
       "idioma": "en"
     },
     {
+      "titulo": "(VÍDEOS) España de luto: nuevo choque de trenes deja al menos 30 muertos",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbXEzcThhSFkwZUk5ZXpYeEFneVJnVnNFR0hxVHFRWUoyNm9XZUJ0NWU2ay1vZUJpdjJ2WjZ0QXYtSXBwa0s1V3hYNTE4Sm9XalFnNndKMkVuUzNRamJuamNIY0xlUHZILVJKMy1tb2p5WHgwS3BCZDlTWDZpTDFtR2kxVWQ3eFdBSjhOT3F0ZDdFY3RBWDVVREt0NGxoWmMwWHc?oc=5",
+      "fuente": "CRC 891",
+      "fecha": "2026-12-23T13:27:20.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNbXEzcThhSFkwZUk5ZXpYeEFneVJnVnNFR0hxVHFRWUoyNm9XZUJ0NWU2ay1vZUJpdjJ2WjZ0QXYtSXBwa0s1V3hYNTE4Sm9XalFnNndKMkVuUzNRamJuamNIY0xlUHZILVJKMy1tb2p5WHgwS3BCZDlTWDZpTDFtR2kxVWQ3eFdBSjhOT3F0ZDdFY3RBWDVVREt0NGxoWmMwWHc?oc=5\" targ",
+      "idioma": "es"
+    },
+    {
       "titulo": "Núñez Feijóo y Susanna Griso en Madrid asisten a un funeral de Fátima Báñez, muerta en el accidente de trenes de Urda",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcS10WGJvQXd6NGpkSVVUSEFIVU5KU0tVY1pweUZhOXpXTWdtVHBHMmNJaFM3NDNGd3lTZlJhbEg1X1p0bzIyRFdJUi1LZTBFUGMtQmtKN0dIOFhjeXk5NWlfNlhNallldHQwMHBnRl8wSG1ub1lScWNKRW82OEFFVFZpbTFuMlZuRkhTUVA4QWhVN3lJUGJ0QS04bHJfODdDNUc0VVItNWRUYVlFVW1lOUk4NVhGXy1adFcyNVBxODlIMGhFWXJXblZ4dS1yNUg3MXVJdUJxTQ?oc=5",
       "fuente": "20 Minutos",
@@ -104,6 +104,15 @@
       "fecha": "2026-12-23T08:00:00.000Z",
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNQUliNGtPeDN6bG5fUjdGT1N6eEx4QVlqRXVJUVpxVXBmSW5NZjJwcHl5elhMcDhvWFM1RGE2dEd5Yi1aa20zVWVVQVhaVUQxVl9kLWlWdkJFR054S0lJQW9HSUJNZU5UTFN2bWcxeUFDZkxFMm1KMEUtOEl3YWw3bjViXzRVLV91a2lmaXB2RWZJQ3pLUUE?oc=5\" target=\"_blank\">Trág",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Recibe el alta María Jiménez, la joven que quedó atrapada en un vagón del tren de Urda (Toledo)",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQVdCOHZLQ3I5SHNfT2F3Qk5YMVRVZElLR3dmeEItb1dVVHBkazZkeUpZWUN1ZjEtdDhYTUYyeUp2bmttX2xLdzBSQ3JPOTVUeWplNkJnRFNNVTdSeWNQM25zOEpvOU1tMGp4OWtrZXlfeUxkZmd1Njl4V2RNRVRQT3BB0gGCAUFVX3lxTE5kWWhkeTJyTGJmWFl0SHJsQVFyTk9JQ1NWMDhVekpKOGJxZkI1WnZmakN6Y3FoTnVoS0duV05NV0dBeXZrbmZ3bHRtRlpCem5LcXpuRmFGbTNuaExQR0h2MUxlb0VCV0dBQzhwV3BtRWdDQlRvVmNQRUNmaFVqRFZZSHc?oc=5",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-22T20:55:48.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQQVdCOHZLQ3I5SHNfT2F3Qk5YMVRVZElLR3dmeEItb1dVVHBkazZkeUpZWUN1ZjEtdDhYTUYyeUp2bmttX2xLdzBSQ3JPOTVUeWplNkJnRFNNVTdSeWNQM25zOEpvOU1tMGp4OWtrZXlfeUxkZmd1Njl4V2RNRVRQT3BB0gGCAUFVX3lxTE5kWWhkeTJyTGJmWFl0SHJsQVFyTk9JQ1NWMDhVek",
       "idioma": "es"
     },
     {
@@ -193,6 +202,15 @@
       "fecha": "2026-12-22T15:26:01.000Z",
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZUh0cWk4NjRyZVpZeDRmbTFUNHQ4WmhacUxCV3ROVkZXT1N3X2hBTXE3V0ptekRqN1RfdEdOR0pUSTh4a0lzMXlQRHBwYXV2dk9ybDZNY1Zqa3dPNWlWaVJVNmtWUVlYNXZKMUZNa1lmQ1BNUTNQTndmbkJLMWZZM1k3dU1aUXl4M2ZnWVQ2T0lyQ1c1Z1pzOHdmai1zUHVPbXRKbFBsSnJfal",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Grave accidente ferroviario en Toledo: Relato en primera persona tras el choque de trenes AVE e Iryo",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPX1JmZDN4Rmtnc1pEZ0piSHJWZDI3cTlSY2RkZG5IY2Fubl9rQjM4VGdSR1g3UVc0bnB0VjNkaEtGWXlyVDJBYWlqeGFfX1dRRzdyeHRobV80SnRpc19QWTVwN0Fha0RPaU1RZi1iV3ViZlZrN2hhUmRrYlhIaDAzVkt0Ti1Nc0RLZFc4VmR4X2I0Vk5GY01Sa3M1akJVekRBR24wVHpIMHNodng0eVBRekdDQmh2SFdHRlRGZERWbm5EQjBs?oc=5",
+      "fuente": "Enfoque Digital TV",
+      "fecha": "2026-12-22T11:21:46.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPX1JmZDN4Rmtnc1pEZ0piSHJWZDI3cTlSY2RkZG5IY2Fubl9rQjM4VGdSR1g3UVc0bnB0VjNkaEtGWXlyVDJBYWlqeGFfX1dRRzdyeHRobV80SnRpc19QWTVwN0Fha0RPaU1RZi1iV3ViZlZrN2hhUmRrYlhIaDAzVkt0Ti1Nc0RLZFc4VmR4X2I0Vk5GY01Sa3M1akJVekRBR24wVHpIMHNodn",
       "idioma": "es"
     },
     {
@@ -340,6 +358,15 @@
       "fecha": "2026-12-19T17:22:46.000Z",
       "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/19/1521775281-k1h-U40964444918XPE-1200x840@diario_abc.jpg",
       "resumen": "Una incidencia en la electrificación provocada por fuertes vientos ha obligado a interrumpir la circulación ferroviaria de trenes de larga y media distancia de alta velocidad que conectan Madrid con Puertollano y Andalucía en ambas vías a la altura de La Sagra, Mora y Orgaz ( Tol"
+    },
+    {
+      "titulo": "Una incidencia en la catenaria por el viento interrumpe la circulación ferroviaria entre Madrid y Andalucía a la altura de Toledo",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOODJFc1FleFk1WWlhVndwS3VuQ1lmYzhEVHlLM0N1OEFzMDlRRXhPbEJ0YzhMY1VmcW91ZVNXX2xJb1lDT2lRWmNhR1Z1dmVfQ0xILWFyZ3EzZlQxanhfQWgyMFpHVFFuU25nYmY1ZVdCMFZ6LTBuTUNheEwtUE1wTzBzVWFNZ3M0U18ya1hMRFlfdDBidXRXMXBtZ042Y1psOUVxTUdzTjhiaDY3bmxRY1ZFX0Rkb3ZOS2J4eVdUeWJZcXZwUkJQVFNzQW13T2lXazdNajVlVk5hSkNkNWdvczlFY9IB9wFBVV95cUxQZE51c0xnc1hzSDNrUkpnQjNpOVh1STVjTF9reG5fay15M0w5TXZuVGFRWTJQeXVVNDBCVnQwa2d2clYwMjBMUDdRV0ZEVUN3eGdEUHVYd2FpYUw1a1R6S3lTSVd3VFBEaG4yU29xZDRoWXRpa19mR1I1VFprbDRyMnprTWNkRVJyNXpnTXFiT3pNSnVmR2ozZFZjZi1QamdvSDFNVndfaVVVeUtzNkpaVjhSN0Z6XzF4bFhOaE1xN1dJZU53Y0h6VVRtcEpfR2R3NkM4MUZzX3hRRmFCUVBZVHlHdk9yNG9WNHJ5aW1BU3hXUzhmUE1Z?oc=5",
+      "fuente": "El HuffPost",
+      "fecha": "2026-12-19T16:29:44.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOODJFc1FleFk1WWlhVndwS3VuQ1lmYzhEVHlLM0N1OEFzMDlRRXhPbEJ0YzhMY1VmcW91ZVNXX2xJb1lDT2lRWmNhR1Z1dmVfQ0xILWFyZ3EzZlQxanhfQWgyMFpHVFFuU25nYmY1ZVdCMFZ6LTBuTUNheEwtUE1wTzBzVWFNZ3M0U18ya1hMRFlfdDBidXRXMXBtZ042Y1psOUVxTUdzTjhiaD",
+      "idioma": "es"
     },
     {
       "titulo": "Interrumpido el AVE entre Madrid y Andalucía por una incidencia en Toledo dos días después de reabrirse la línea",
@@ -671,33 +698,6 @@
       "fecha": "2026-12-17T09:38:12.000Z",
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi-AFBVV95cUxNa1B0cDFXa0VlRWlDblduN0JZcGFqM3RFRjF4aXI0bHEzekhXMmxjTWJsZjFKcFRTX2tRMHloZlhKbi1KZzJ1MkZpb2FCYXdBajk3SEtRNEhDaUswbnlKUmlKdHJJSVFGaU5jbFZnNWNqeEdMU2JMa2NoTDlaTkFLUmluNk1INUlzVUcwUkotX1ZXYWtFNTg1cVE1emk1dnVPdmhia1ZwVGkydl",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Reabre la línea Madrid-Sevilla y un tren con pasajeros vuelve a pasar por Urda, un mes y medio después del accidente",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQM0R1MUMxYVVudzZrbEZlMHFqdjN3RXBqUlIzZkZmZGpsT3ZxVjAtVmlEMVZYYVUtRmlURHR3TG1UWnVoNUdvc201d09yUTI5cVNWVjNSMlo4dHhVdjZkYkhTd3lKSnRnR2VMckZWdWxqdlFnaXZaV0c1cEEwUU94Si1uNFZzWkhsNkFFWmcyVDYybHVRWE81ZkpxclFCVkVhVkNOaFMwcVZqTEFMc01Ndjd1YjZteVhuNm1ncnBEZE11ZWfSAd4BQVVfeXFMTk9NOUtSUEVVZnN2MDlIblkxbFdGWHZQLXV5cHpEYk0xQ01jaUREUlZ0aXFNQUkySHpLX2pDazNkbWZIdWhtaGFUeDRoMFlkOUtrLUdGMW9DT1JaUHVDWVFQaWpFMGg4QXhzUnl5NTlZSXJfT0NwY3NhaTBUZ0dKOHg2VFJIb19YVGFyWmJHeWtVNjQwbmpsOTZTZU14bjY4NDRKQlRyS0JfZzZWemRjVkMtaW5rc0RlMl82WUEwTlRrOU5Pdkx3bTliX1NyZDJGa0habjZyYm5oWnl5ZjlR?oc=5",
-      "fuente": "Infobae",
-      "fecha": "2026-12-17T09:32:00.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQM0R1MUMxYVVudzZrbEZlMHFqdjN3RXBqUlIzZkZmZGpsT3ZxVjAtVmlEMVZYYVUtRmlURHR3TG1UWnVoNUdvc201d09yUTI5cVNWVjNSMlo4dHhVdjZkYkhTd3lKSnRnR2VMckZWdWxqdlFnaXZaV0c1cEEwUU94Si1uNFZzWkhsNkFFWmcyVDYybHVRWE81ZkpxclFCVkVhVkNOaFMwcVZqTE",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Una avería técnica detiene el tren en Adamuz en el regreso de la alta velocidad entre Madrid y Andalucía 51 días después de la tragedia de Urda",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0bVR2VXFaeDhSZ01FbEFVWEYtWG9ta2JYLUo0bTNSZlVNT1hjMXZnNlR2SjUxbVJqQW8wMU5LdmY5MGh1WEh3WHR1Y1poMDBjNUVLRnZHVExBUTRBRVR2RVJPazZTQUkwcWpYRTQ1SEJZLThSLVhJcXdVN2rSAXxBVV95cUxPV1E3dS1iRnFheDhPaEhfWmhPQTZzTDJnMjJGeVFKTmpzaVRkZG5tSGFXVFFQRmdfM3RGWWdQNXZMWTV6Y3BNVGlWVWNjakRlMkdHLUxvS1F3Zk1XVlo4RE00Yml3NEVzZUpTS0M0X1cxeWdFbmRRUzVYODZw?oc=5",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-17T09:12:31.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTFB0bVR2VXFaeDhSZ01FbEFVWEYtWG9ta2JYLUo0bTNSZlVNT1hjMXZnNlR2SjUxbVJqQW8wMU5LdmY5MGh1WEh3WHR1Y1poMDBjNUVLRnZHVExBUTRBRVR2RVJPazZTQUkwcWpYRTQ1SEJZLThSLVhJcXdVN2rSAXxBVV95cUxPV1E3dS1iRnFheDhPaEhfWmhPQTZzTDJnMjJGeVFKTmpzaVRkZG",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Joaquín Torres se rompe al recordar el accidente de tren de Urda: \"Estoy roto y vivo con miedo\"",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWW10Q0FDTVZ4VUVJSVBieFFrYUo1MXg3a1dLbDhWYVpqWWdsOVQyUURDVVJHVVlGc0JBVlU1N0FJNTJERDRIVzgyYTlGZkpNWUM5VWJEMDV3WjJCd09RaXZQUF94X0NZemRpSzdHSTNDNUp6blc5Z2d6SGtFN2g4MElpdzYzWXR6R09KeDZTaWpXQjBVMi1MSVFQU3VNeTJ2RGFHY0diZlM1YTRWeFdiUGo3MUZGSEJPOUUwbnJhQXNkSGg3eV9KTtIBzgFBVV95cUxQSWxKNm8xS2NLMkRmVmt5YVI0YnI0clRGUEswYW9VV2xEUU9FN0JRXzVwTktoTzRUMzFkZzNNU1piREJrUE5XRWlpUXFnYjhzMTd1d3lXMW80aFp5SThLcHRocmIwTjFvZk5FYXp4a1FzREVjeS1wNUNWWThtVnlobzc4SG1zbDVpSURHMUxXanE0R180dlpqU3c2ZVBwbzc3WGo3WEF2REl1dWFycXJYSFA0aDJDUTR4NURiWWRDRXZIRzI2YXJDRnJNU0ludw?oc=5",
-      "fuente": "Deia",
-      "fecha": "2026-12-17T09:11:48.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWW10Q0FDTVZ4VUVJSVBieFFrYUo1MXg3a1dLbDhWYVpqWWdsOVQyUURDVVJHVVlGc0JBVlU1N0FJNTJERDRIVzgyYTlGZkpNWUM5VWJEMDV3WjJCd09RaXZQUF94X0NZemRpSzdHSTNDNUp6blc5Z2d6SGtFN2g4MElpdzYzWXR6R09KeDZTaWpXQjBVMi1MSVFQU3VNeTJ2RGFHY0diZlM1YT",
       "idioma": "es"
     }
   ],
