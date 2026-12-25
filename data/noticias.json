@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T16:24:56.410Z",
+  "actualizado": "2026-12-25T21:29:19.700Z",
   "noticias": [
     {
       "titulo": "Renfe despide al maquinista de Málaga que advirtió de un nuevo accidente en el AVE: las claves del caso",
@@ -61,6 +61,15 @@
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNSkVLRjluR1hYVElmLUVGNVd5bmRXTjBETjFqSkJZbkFIWjJYR0tLbHhwWk1PeE11bUZKS3pVUkxGQm9WcXVLb19tVkJWM3pJdGIyTjJYTXQxVGRUN0VGY2R3bVpISjdxRmd1YTRaSFlFWjhIekFqUWpYdDQ4YW95TFJ3?oc=5\" target=\"_blank\">Why Does Spain Keep Having Dead",
       "idioma": "en"
+    },
+    {
+      "titulo": "El detalle que salvó a reconocida actriz mexicana del accidente de trenes en España",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeEYtcHVJRjNkTi1WZ1dyNFNmU3k2WEJNLThCdDZnaDZIOVExZkdpYThDZjB5bFNPem5nLVJjTTk3TDVLYUU2RVA4eU9HcWV1Qy02WTBENENUVDF4THkzaFN5d2FXU1JKNExRaHJXMXZsM2h6aWhLUHlWQVdYUThRbFhQbzEyREdpQy1IVEJrSDFKNTFCM210MElqUjN0bFhqa3BzOUl5TERVOVNWZWNLSTJPd3NJQjB4LXlXbF9RZTQ?oc=5",
+      "fuente": "Televicentro",
+      "fecha": "2026-12-23T17:52:00.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeEYtcHVJRjNkTi1WZ1dyNFNmU3k2WEJNLThCdDZnaDZIOVExZkdpYThDZjB5bFNPem5nLVJjTTk3TDVLYUU2RVA4eU9HcWV1Qy02WTBENENUVDF4THkzaFN5d2FXU1JKNExRaHJXMXZsM2h6aWhLUHlWQVdYUThRbFhQbzEyREdpQy1IVEJrSDFKNTFCM210MElqUjN0bFhqa3BzOUl5TERVOV",
+      "idioma": "es"
     },
     {
       "titulo": "(VÍDEOS) España de luto: nuevo choque de trenes deja al menos 30 muertos",
@@ -689,15 +698,6 @@
       "fecha": "2026-12-17T09:55:23.000Z",
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOMGJwQWJNOHpYdGdIcDZGTEVsQmpJaHA0c1gtNWdhWmtld1Rab3lBZUlxM0JBdHhyN0JQM0xxTDhwb1hMWkdDRVJXN1gwNHk0cklOVDZrRVo1S2YwX3ZCeDQwLThuRV9hblFtX2pQdU85WVByMXcxNGtoY0xxSGJ6bktTdzJPdEpZaTBmS0RrbDNjQkFoaWJlbG5YM1h6WkUwMmfSAaIBQVVfeX",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Avería cerca de Adamuz: parado durante 20 minutos el AVE que reabre la línea Madrid-Sevilla tras la tragedia de Urda",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNa1B0cDFXa0VlRWlDblduN0JZcGFqM3RFRjF4aXI0bHEzekhXMmxjTWJsZjFKcFRTX2tRMHloZlhKbi1KZzJ1MkZpb2FCYXdBajk3SEtRNEhDaUswbnlKUmlKdHJJSVFGaU5jbFZnNWNqeEdMU2JMa2NoTDlaTkFLUmluNk1INUlzVUcwUkotX1ZXYWtFNTg1cVE1emk1dnVPdmhia1ZwVGkydlNjM3RvWl9kbWdvQWlpUWI5UENoNkkwYkkxekdhZlNwbTZ0aXVIeVh1MXpTc0RQd05vTTREaFpVRnp0eEtjbTh0LUVxemVJTmU3djd6Yw?oc=5",
-      "fuente": "lavozdelsur.es",
-      "fecha": "2026-12-17T09:38:12.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi-AFBVV95cUxNa1B0cDFXa0VlRWlDblduN0JZcGFqM3RFRjF4aXI0bHEzekhXMmxjTWJsZjFKcFRTX2tRMHloZlhKbi1KZzJ1MkZpb2FCYXdBajk3SEtRNEhDaUswbnlKUmlKdHJJSVFGaU5jbFZnNWNqeEdMU2JMa2NoTDlaTkFLUmluNk1INUlzVUcwUkotX1ZXYWtFNTg1cVE1emk1dnVPdmhia1ZwVGkydl",
       "idioma": "es"
     }
   ],
