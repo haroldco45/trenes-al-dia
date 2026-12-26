@@ -1,6 +1,15 @@
 {
-  "actualizado": "2026-12-26T08:28:30.310Z",
+  "actualizado": "2026-12-26T15:12:46.469Z",
   "noticias": [
+    {
+      "titulo": "Accidente de trenes en Toledo: al menos 68 muertos tras el choque entre un Iryo y un AVE en la línea de Madrid-Andalucía",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPeGxMbHE2eldacE15bTRMZ0RqV2lxZlZyallqTWpiU0xNUlZvSjktM3lCRmlRdUVsbllncXVmdmxULTg1RThfSEJsMVhjUkFNdFVYUW5HY204dFZjZDA2NEV3bEI5SW1nWkZuRmpaanFIc2xWNVZGTHZaXzVvNWdMZWZCT1hfVDZjZnUxa1F1Z0xiWi1NcTJ4SnFxNWRXSC1SNzh5a214cWVnQlltUHZ4UkNDVTVzay1GeXZFdlFiY0ROUGx4UTRRY1czenljZDU3ekF6cDRfSW5ycThQbzRGYVlmaW5LMXZqTFBFV0RTeXFNQmlzU0ktWmszcDhBQV9SdlE?oc=5",
+      "fuente": "diariolavanguardia.com",
+      "fecha": "2026-12-26T00:35:27.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiggJBVV95cUxPeGxMbHE2eldacE15bTRMZ0RqV2lxZlZyallqTWpiU0xNUlZvSjktM3lCRmlRdUVsbllncXVmdmxULTg1RThfSEJsMVhjUkFNdFVYUW5HY204dFZjZDA2NEV3bEI5SW1nWkZuRmpaanFIc2xWNVZGTHZaXzVvNWdMZWZCT1hfVDZjZnUxa1F1Z0xiWi1NcTJ4SnFxNWRXSC1SNzh5a214cWVnQl",
+      "idioma": "es"
+    },
     {
       "titulo": "Los 51 días sin AVE (otra vez) que han asfixiado negocios y han dejado una factura en Andalucía de \"al menos\" dos décimas del PIB",
       "url": "https://www.elmundo.es/andalucia/2026/12/25/6b2a5f7321efa06b248b4596.html",
@@ -157,6 +166,15 @@
       "fecha": "2026-12-22T18:14:10.000Z",
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQ2hNaDhPSndFVHhjTnpTMEYyRkVHb1k5UUdYcUxQT2tGNnJ5ckxydjdXVEdsa2JmSS05WVBRVm5pcWd0SElRVU9Fb0ZrbHpoQUpJZWh1dldrS0JkYVJMWlpVUXVienBnNXQ3d0tvSEF5OFdDOF85SzZhUzczWXZIY2NWTl9udFpSX3lsZjZqNVVRSDBZeTFpZklfcjlnTWVYU1lHR1BRU0gyRH",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Cómo saber si tu AVE Madrid-Andalucía del domingo 20 está afectado tras el corte en Toledo",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0wX0l4cE5namZiQnJnakNEb2N3Q0V2UmlqM0tkQk04YlpQTUE1aTJjS2hsZHNzMExjeXBUalNkS05ZMFlqSWdNUWhUYjVkcG5SNzN2b29sQm0tRjZVX3E1SXdqQi1Xc0NmQTE4dzlTNVZQdGfSAXhBVV95cUxQN1pyRUJqN2ZXWS1oRy0yOTR0ZVlCUHg5WHFPZzNCTGhkX09RbUcyYVZ3Z1Qxd0I4dXZaMmdpREtHaElzOFpITmRENTdmRU5MQ2k5VjN2Z3BycVNuOUhOenNGcjgzSE5sRG1fYW1EcjhUMGcwT0tkRTQ?oc=5",
+      "fuente": "Demócrata",
+      "fecha": "2026-12-22T17:14:24.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE0wX0l4cE5namZiQnJnakNEb2N3Q0V2UmlqM0tkQk04YlpQTUE1aTJjS2hsZHNzMExjeXBUalNkS05ZMFlqSWdNUWhUYjVkcG5SNzN2b29sQm0tRjZVX3E1SXdqQi1Xc0NmQTE4dzlTNVZQdGfSAXhBVV95cUxQN1pyRUJqN2ZXWS1oRy0yOTR0ZVlCUHg5WHFPZzNCTGhkX09RbUcyYVZ3Z1Qxd0",
       "idioma": "es"
     },
     {
@@ -351,15 +369,6 @@
       "idioma": "es"
     },
     {
-      "titulo": "Cómo saber si tu AVE Madrid-Andalucía del domingo 20 está afectado tras el corte en Toledo",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0wX0l4cE5namZiQnJnakNEb2N3Q0V2UmlqM0tkQk04YlpQTUE1aTJjS2hsZHNzMExjeXBUalNkS05ZMFlqSWdNUWhUYjVkcG5SNzN2b29sQm0tRjZVX3E1SXdqQi1Xc0NmQTE4dzlTNVZQdGfSAXhBVV95cUxQN1pyRUJqN2ZXWS1oRy0yOTR0ZVlCUHg5WHFPZzNCTGhkX09RbUcyYVZ3Z1Qxd0I4dXZaMmdpREtHaElzOFpITmRENTdmRU5MQ2k5VjN2Z3BycVNuOUhOenNGcjgzSE5sRG1fYW1EcjhUMGcwT0tkRTQ?oc=5",
-      "fuente": "Demócrata",
-      "fecha": "2026-12-19T17:40:59.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE0wX0l4cE5namZiQnJnakNEb2N3Q0V2UmlqM0tkQk04YlpQTUE1aTJjS2hsZHNzMExjeXBUalNkS05ZMFlqSWdNUWhUYjVkcG5SNzN2b29sQm0tRjZVX3E1SXdqQi1Xc0NmQTE4dzlTNVZQdGfSAXhBVV95cUxQN1pyRUJqN2ZXWS1oRy0yOTR0ZVlCUHg5WHFPZzNCTGhkX09RbUcyYVZ3Z1Qxd0",
-      "idioma": "es"
-    },
-    {
       "titulo": "Interrumpida la circulación ferroviaria entre Madrid y Andalucía por una incidencia en la electrificación por el viento",
       "url": "https://www.abc.es/espana/castilla-la-mancha/interrumpida-circulacion-ferroviaria-madrid-andalucia-incidencia-electrificacion-20261219171011-nt.html",
       "fuente": "ABC",
@@ -410,15 +419,6 @@
       "fecha": "2026-12-19T16:19:00.000Z",
       "imagen": "https://images.ecestaticos.com/h_BFE73uvLCBOsqteZ7NQmtLdak=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F907%2F582%2F944%2F9075829440bf63e9f5d038b0917e0648.jpg",
       "resumen": "Los fuertes vientos de la borrasca Diane dañan la electrificación en Toledo y afectan a trenes hacia Puertollano, dos días después de reanudarse el servicio. Adif dice que el servicio seguirá suspendido dos horas"
-    },
-    {
-      "titulo": "Accidente de trenes en Toledo: al menos 68 muertos tras el choque entre un Iryo y un AVE en la línea de Madrid-Andalucía",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPeGxMbHE2eldacE15bTRMZ0RqV2lxZlZyallqTWpiU0xNUlZvSjktM3lCRmlRdUVsbllncXVmdmxULTg1RThfSEJsMVhjUkFNdFVYUW5HY204dFZjZDA2NEV3bEI5SW1nWkZuRmpaanFIc2xWNVZGTHZaXzVvNWdMZWZCT1hfVDZjZnUxa1F1Z0xiWi1NcTJ4SnFxNWRXSC1SNzh5a214cWVnQlltUHZ4UkNDVTVzay1GeXZFdlFiY0ROUGx4UTRRY1czenljZDU3ekF6cDRfSW5ycThQbzRGYVlmaW5LMXZqTFBFV0RTeXFNQmlzU0ktWmszcDhBQV9SdlE?oc=5",
-      "fuente": "diariolavanguardia.com",
-      "fecha": "2026-12-19T14:51:32.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiggJBVV95cUxPeGxMbHE2eldacE15bTRMZ0RqV2lxZlZyallqTWpiU0xNUlZvSjktM3lCRmlRdUVsbllncXVmdmxULTg1RThfSEJsMVhjUkFNdFVYUW5HY204dFZjZDA2NEV3bEI5SW1nWkZuRmpaanFIc2xWNVZGTHZaXzVvNWdMZWZCT1hfVDZjZnUxa1F1Z0xiWi1NcTJ4SnFxNWRXSC1SNzh5a214cWVnQl",
-      "idioma": "es"
     },
     {
       "titulo": "El informe que Transportes entregó al Gobierno andaluz admite que faltaban viajes de prueba antes de reabrir la línea",
