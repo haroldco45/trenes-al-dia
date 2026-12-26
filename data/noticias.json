@@ -1,15 +1,6 @@
 {
-  "actualizado": "2026-12-26T15:12:46.469Z",
+  "actualizado": "2026-12-26T19:38:02.636Z",
   "noticias": [
-    {
-      "titulo": "Accidente de trenes en Toledo: al menos 68 muertos tras el choque entre un Iryo y un AVE en la línea de Madrid-Andalucía",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPeGxMbHE2eldacE15bTRMZ0RqV2lxZlZyallqTWpiU0xNUlZvSjktM3lCRmlRdUVsbllncXVmdmxULTg1RThfSEJsMVhjUkFNdFVYUW5HY204dFZjZDA2NEV3bEI5SW1nWkZuRmpaanFIc2xWNVZGTHZaXzVvNWdMZWZCT1hfVDZjZnUxa1F1Z0xiWi1NcTJ4SnFxNWRXSC1SNzh5a214cWVnQlltUHZ4UkNDVTVzay1GeXZFdlFiY0ROUGx4UTRRY1czenljZDU3ekF6cDRfSW5ycThQbzRGYVlmaW5LMXZqTFBFV0RTeXFNQmlzU0ktWmszcDhBQV9SdlE?oc=5",
-      "fuente": "diariolavanguardia.com",
-      "fecha": "2026-12-26T00:35:27.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiggJBVV95cUxPeGxMbHE2eldacE15bTRMZ0RqV2lxZlZyallqTWpiU0xNUlZvSjktM3lCRmlRdUVsbllncXVmdmxULTg1RThfSEJsMVhjUkFNdFVYUW5HY204dFZjZDA2NEV3bEI5SW1nWkZuRmpaanFIc2xWNVZGTHZaXzVvNWdMZWZCT1hfVDZjZnUxa1F1Z0xiWi1NcTJ4SnFxNWRXSC1SNzh5a214cWVnQl",
-      "idioma": "es"
-    },
     {
       "titulo": "Los 51 días sin AVE (otra vez) que han asfixiado negocios y han dejado una factura en Andalucía de \"al menos\" dos décimas del PIB",
       "url": "https://www.elmundo.es/andalucia/2026/12/25/6b2a5f7321efa06b248b4596.html",
@@ -54,6 +45,15 @@
       "resumen": "Felipe VI recuerda las \"tragedias ferroviarias de Adamuz y Urda\" o el \"asalto masivo\" a Ceuta, sin mencionar a Marruecos, mientras alerta de la \"sensación de deterioro del Estado del bienestar\", de la \"degradación de los servicios públicos\" o de \"la pérdida de poder adquisitivo\" "
     },
     {
+      "titulo": "CGT denuncia el despido de un maquinista del AVE que expresó su miedo tras el accidente de Adamuz",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSFRFcEo5VXJMODRPaW1nOHphbTY5VW1MeVkyaVRfTXM4N2dDdFNQSkRqS3VRU01KU2RLdkl4Mm1fTUNWTHpscG9JbHh2QmRWRktYeHF6R0trNXRfQVllU3JzOGNnY2s2QTVPeTdWWllXMWpBdFNmNWdRbGJPZ2o2OEZR0gGHAUFVX3lxTE9CaDRNaS16RGZtRkRfZDRoUGFidHR6bWhiMEJNRlZDVkRIZWlLeV8yenVvY1Q0UHhmVE9DUzFLU0swS0lMRGptSUpmZ1JVZjlDd3ZfZHJtLUVyR1cxdnAyNEZVMVFvOHkwRkNUUy1GV0F1eFVfYkdXcV9TV3FQVEZmWDNvVS1uQQ?oc=5",
+      "fuente": "Demócrata",
+      "fecha": "2026-12-24T16:57:58.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQSFRFcEo5VXJMODRPaW1nOHphbTY5VW1MeVkyaVRfTXM4N2dDdFNQSkRqS3VRU01KU2RLdkl4Mm1fTUNWTHpscG9JbHh2QmRWRktYeHF6R0trNXRfQVllU3JzOGNnY2s2QTVPeTdWWllXMWpBdFNmNWdRbGJPZ2o2OEZR0gGHAUFVX3lxTE9CaDRNaS16RGZtRkRfZDRoUGFidHR6bWhiMEJNRl",
+      "idioma": "es"
+    },
+    {
       "titulo": "Renfe despide a un maquinista en Málaga que mostró su miedo a trabajar: «Puede volver a ocurrir un accidente»",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZmNlcVpvTEVyU0Z3RlV4ZUVsS1llbURxVGlwQmdLYkpvRnk0dHVYZGlLTG1FLTJjTFFmekJicW04Z0UtSElXOGpWaDdhNzFJZ3FDSFdfUFo1eFZVMFpLSDU4Y0ljYXA4UWt5a0ZnQ3pScW5ESUxpZm9ybUFjN2xkV1hoQzd0ZXZvck0xbEpnbnRrWEF3LVE5Vy1JTWlVeEhjXzZPTE15NWR1Vm5IMk00Wlg4UzEtbjVja0VMUNIBwgFBVV95cUxPLThPMFFPTzdMMmozVkhoUjlwclRMeTBYRGtwTkQ0dVlWMWVsakg3OHR6WGNySGVURjdkeFltSEg2akZ6dmI4R0RlX2pzM3gxbFRxUGxJek5DN1pWRFo3Z05rbjdHRmgxeDRwUXlpWlRzQmRLQlBPQThsTUQwYzg1bzN0ZlVfUFpwczdKNzBlTjVJRDBxZzZHanUwQ1dfMEM3Z1dtXzJ3Rms5Zk1WaFh3X1NkblpMV0NGbi1DaEVNek1WUQ?oc=5",
       "fuente": "ABC",
@@ -63,12 +63,48 @@
       "idioma": "es"
     },
     {
+      "titulo": "Renfe despide a un maquinista del AVE tras expresar su miedo por el accidente de Adamuz: CGT denuncia un intento de silenciarlo",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQS0NZdUgyTzhrQUZLYkFYLWpJNFZhUWlIMlVJcTdzSDhRSUFpekZYa085aE9LYzJTeGVyR1pBNXFVa19UdlY3cDhndXBoS05TY2dBRmZta1R4azBuZVlydnI2eWYtSnZSTXNweXhoazMzakRZXzdOaDctUmVYcVRjdWdwREl4YWZVVm00RFNZTUo2c0pQc1dySXdjaTByZWJiT1FmTXdWcFBHY1QzVHZKVEdnOWpTQ1pwa0w3SlM4ektRcHdvYlBaSnY3YndXLWk2d2EzdXowSURsWl9IM2FLeHdyTEVJUWEzUThn?oc=5",
+      "fuente": "Telecinco",
+      "fecha": "2026-12-24T13:27:06.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxQS0NZdUgyTzhrQUZLYkFYLWpJNFZhUWlIMlVJcTdzSDhRSUFpekZYa085aE9LYzJTeGVyR1pBNXFVa19UdlY3cDhndXBoS05TY2dBRmZta1R4azBuZVlydnI2eWYtSnZSTXNweXhoazMzakRZXzdOaDctUmVYcVRjdWdwREl4YWZVVm00RFNZTUo2c0pQc1dySXdjaTByZWJiT1FmTXdWcFBHY1",
+      "idioma": "es"
+    },
+    {
       "titulo": "CGT denuncia el despido de un maquinista tras el accidente de Adamuz y acusa a Renfe de \"silenciar\" las voces críticas",
       "url": "https://www.20minutos.es/andalucia/malaga/cgt-denuncia-despido-un-maquinista-tras-accidente-adamuz-acusa-renfe-silenciar-las-voces-criticas_7077587_0.html",
       "fuente": "20minutos",
       "fecha": "2026-12-24T13:13:01.000Z",
       "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/24/6b2d16f1a717c5-43954925.jpeg",
       "resumen": "El sindicato reclama la readmisión del trabajador y acusa a Renfe de intentar \"silenciar\" las voces críticas del colectivo ferroviario."
+    },
+    {
+      "titulo": "Renfe despide a un maquinista que confesó que tenía miedo por la seguridad ferroviaria tras el accidente de Urda",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbVotczAwdEE0bndyanBBX081cThIZWZSb2Ztb2lZOG90TlpibXFhU0duUmtrVXNoNi1HaGl6bEowLWJXZlo4azdPQktSTzVRbGxQWmtRc0VIZDAxLTY4MnhuOTNERW1uZ3ZzdlQ3UHpEb0J5eFZXQ2pESU9BbjdCOEtxM013NlBVdDhXVnh4aEFHY201YUFaRTQyaDFfN29Sclo4dFBFQnVRb04yenJXU0dHcDk2Z1Z3R0RyNnBoUmZFb092d3ZROFFiZ0Q0eVFOakdlLVc1U1E2X3VUcDdhXzFxdmZKeTFJaElV0gGGAkFVX3lxTE9tSzVLb2E3dTBMMlNDS2IwZ3pyVFdnTFQwbExXeXFHZUxoWDAya0JlSmVPNllNR0hfM1JabGxMSUVUb2ZfM2xGNW5PY0xGSDhJSi12SmpkdXNESnJFSmNCbHkxOXlsWnF3bVNVWGdhTVRERm1xeTktZl9tLVU3QUVzbDF0X0FiMkJIU3hxU3NsWGhERjlZeXpIRm4zcENQcGVwNmw3Y0NDX0Z6Y2NQZ0VvOTVHNUdNeUU5eFV2S2FZSWJvRDl1OWNXRUpUYno4UE5Fb3BUNGtHX0J5VGxEM2ptajVpSkd2Z0hycW4tbzMtR05pOGh1bEhDblpVYUgxc01mZUo1alE?oc=5",
+      "fuente": "Infobae",
+      "fecha": "2026-12-24T12:18:00.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbVotczAwdEE0bndyanBBX081cThIZWZSb2Ztb2lZOG90TlpibXFhU0duUmtrVXNoNi1HaGl6bEowLWJXZlo4azdPQktSTzVRbGxQWmtRc0VIZDAxLTY4MnhuOTNERW1uZ3ZzdlQ3UHpEb0J5eFZXQ2pESU9BbjdCOEtxM013NlBVdDhXVnh4aEFHY201YUFaRTQyaDFfN29Sclo4dFBFQnVRb0",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Renfe despide a un maquinista de alta velocidad por expresar su miedo tras el accidente de Adamuz que dejó 46 muertos en enero",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPMktRS3NabFVka21mQVY4M3lSR2JfdTNiTDZfb1ZvLXpZQTJoM0gya3RjcTllWHFMSHJuNUE3em5KalU1a2d2d04zSWEyMHBGOGJIWDk1TDdFV2RkMmhnd2J1SjQ3Mkl6VXFMUmhzdWYwdnVPZFozNWUwSl85eFZtYUczSzM4UExZU25WdlZVT1lSTzRhaHIwM1FtbG9OMTZNZlhQMnRtSEpiMW50VDc2YVpqb2piREsxWUszUFNRbkxSUjVqOWxJSmN2NXd4QTNXOEdSclptdkZWR3prcC1sMUMxcGVPaEFqVk5fSXFfVlRmVlF4ZkVPeW80NDNoTk1nZ3VFRlJIQ1FxUGtrd3UzSVI5THR1M0JDRWY3VFZfT1VOUWfSAbcCQVVfeXFMTnVzNkhaWGNCY3BoLUpnTmtGdjN6clBIS3NQZ0ZqbFBDXzNDUDBnNURZY3RwVFJjRGh5VE8zSENzODI2NnpWNDdQVnVtckJwdzlOYmNueEhEQm9PMS11MVkzT2p4WWpUNmZaZVBDRTZOdm44djk0SXFEcGFNNk5VYV9XVlMtN0RTeTNGUTl3aDhuNVBjVHRtQl9JeVRCOVgxXzNndDdkYjZ5TjY3UXp3X19samt4bU9Dc0pFcnBKeGhJcE1vS0wtRl9aZDQzWWZ5Nm1tOVlGSmI0eWVzVS1JV0I3TXozTklpV1l3SmN0MmNYUXdvb2h2YXRzT09SYjBOQ25xcmJwc2M0TzVsSWthU3FPRmdzQjJSb0hBZThTbHJsb1pZY3VDdTJSUDVuQTU5WDhLVlNGdlU?oc=5",
+      "fuente": "La Razón",
+      "fecha": "2026-12-24T12:04:48.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiowJBVV95cUxPMktRS3NabFVka21mQVY4M3lSR2JfdTNiTDZfb1ZvLXpZQTJoM0gya3RjcTllWHFMSHJuNUE3em5KalU1a2d2d04zSWEyMHBGOGJIWDk1TDdFV2RkMmhnd2J1SjQ3Mkl6VXFMUmhzdWYwdnVPZFozNWUwSl85eFZtYUczSzM4UExZU25WdlZVT1lSTzRhaHIwM1FtbG9OMTZNZlhQMnRtSEpiMW",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Adif recuerda a las víctimas de los accidentes en su felicitación navideña tras un año \"especialmente doloroso\"",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWnFOOERMWEQ4elduSVQ4cDhzbDRQMkdJZzBWZ3I1ZjcxLVc5LWNTMGE3VGtZUW11SVBsaDliWmpNanVIdkVocTR3bTdZRWpITlA5c3FobGxDR0JpNXNGMTJFTElRcDdxYzVuTHg0Yl9VYk9CRmFEZG1FZWNwYlNmZmpzbjR3N1EtZUpzWEdvVzA4aWRhZkw4cXMyZTJYMDkzWUpSdkZFSXZxcUl3QnBXMzVJNW9FV0thUUd1dXpNMkpvV1lzdzB2SWtfTkU1cDNfNzhNaW0wUzlRU0FXX21QUjNpVljSAeoBQVVfeXFMT2lqRjJ6SzUzSWtjcm42andZVG41SUZFRHpwU3V3NGhnOVExU3VPU0NPb01JS1FqZUFJdmt5bjBtUHZhNTFsUHJOTWF2cVNBWWpRb0pldklpZ2VrLUs2R1E1eUpGb2JRU3E2RVQtTy1VWjJiREVHbzJGaW1JUi00M29tT2ItMTEtUXViMWpLRG5DNkxaQlMxcm0ySlNudkswNTNsUzFjeERia0ppYWx6eWNDWlJMTDBXaDJabzQ4a0N2cHFYd1RzaGtESWNsZnpJNDJVZUdnamR5LXVESmR5NTI3TWlOQ0VfMXJn?oc=5",
+      "fuente": "20 Minutos",
+      "fecha": "2026-12-24T10:26:24.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWnFOOERMWEQ4elduSVQ4cDhzbDRQMkdJZzBWZ3I1ZjcxLVc5LWNTMGE3VGtZUW11SVBsaDliWmpNanVIdkVocTR3bTdZRWpITlA5c3FobGxDR0JpNXNGMTJFTElRcDdxYzVuTHg0Yl9VYk9CRmFEZG1FZWNwYlNmZmpzbjR3N1EtZUpzWEdvVzA4aWRhZkw4cXMyZTJYMDkzWUpSdkZFSXZxcU",
+      "idioma": "es"
     },
     {
       "titulo": "Denuncian el despido de un maquinista de AVE en Málaga por unas declaraciones en las que mostró \"miedo\" tras el accidente de Urda",
@@ -249,6 +285,15 @@
       "idioma": "es"
     },
     {
+      "titulo": "Caos ferroviario. Tras los accidentes de Adamuz y Urda, Renfe pagará un 128% más por el seguro de los viajeros",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVks2LWx1UDh2R1FYeXd6eGFnLXgzdEpDbFdlNElUVHJjWnJMdl9fRnN0SWV0ZVlfc0JJUDRSRXc4V3NabHhqbkZCRVIyX1lGNnhmRWluaFp4ZzR6c0F5LVQ1VFJoM1l5clk2R3NMaHpYcVJJREJjT3NJbzgzZ3dBVjhZS3dGbWxqZEI2UFlaNEFUV0NmUmxra21udDNjQmN2ZFlEYlpfYkJuV0l4SFJoTlQ5bWk2dmZ3M2c?oc=5",
+      "fuente": "Hispanidad",
+      "fecha": "2026-12-22T10:52:20.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPVks2LWx1UDh2R1FYeXd6eGFnLXgzdEpDbFdlNElUVHJjWnJMdl9fRnN0SWV0ZVlfc0JJUDRSRXc4V3NabHhqbkZCRVIyX1lGNnhmRWluaFp4ZzR6c0F5LVQ1VFJoM1l5clk2R3NMaHpYcVJJREJjT3NJbzgzZ3dBVjhZS3dGbWxqZEI2UFlaNEFUV0NmUmxra21udDNjQmN2ZFlEYlpfYkJuV0",
+      "idioma": "es"
+    },
+    {
       "titulo": "María, a survivor of the Urda train tragedy, rings the bell with a smile",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ245aGJITXlJamtsUlI4dXlac0Fmck9NWTQyWHF3OXNLMFNnczUwWDQxY3pXVlFVU1pfS3ktdzNReGZFZ2I3Tlc0YjQwQlZtYnRJa3ItQms0VjNkRGEwSGVFTWlMQXlIazg0em50dV9JZ1RGZEdlMHU3NW5XbFluc0F4OU1fV3pwZXo1X2hQNkFoZmhGeFFtMmZZYXNxajFhR01TcG5IbDNZbnYyRm9lalE3bTgyZGRqa2FYQTlfejExWW44Z3c?oc=5",
       "fuente": "Evangelical Focus",
@@ -256,6 +301,15 @@
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ245aGJITXlJamtsUlI4dXlac0Fmck9NWTQyWHF3OXNLMFNnczUwWDQxY3pXVlFVU1pfS3ktdzNReGZFZ2I3Tlc0YjQwQlZtYnRJa3ItQms0VjNkRGEwSGVFTWlMQXlIazg0em50dV9JZ1RGZEdlMHU3NW5XbFluc0F4OU1fV3pwZXo1X2hQNkFoZmhGeFFtMmZZYXNxajFhR01TcG5IbDNZbn",
       "idioma": "en"
+    },
+    {
+      "titulo": "El AVE a Barcelona perdió 1,3 millones de viajeros antes de Urda y agravó su crisis después",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdEttWWxBYmM0Zm9uRW9ycXFaQWw0SkdHcE1yNjhaa1hnU1FvVjhmc3JzZUkyU1Rycnh1TEdCaHpUX21uNVJyTGp2Q3JUcjhNTXhmR3NJemxRWU5ZYXlWb3p4eUlESXdobjJIQ1g5a3JPUnZLQnRlbWZ0cXlQWHQ3ZnNGT1ZOMGZ6czJQSFROV3RMQXJCLWVJdzhjVnV2YjFYOXBPTlVXMVpmeWhBcXJLOTU0cm1vVXA2X1VUbGtTSzNWTmhpd3V0cEVHY09EVGc2?oc=5",
+      "fuente": "El Nacional.cat",
+      "fecha": "2026-12-22T04:30:00.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdEttWWxBYmM0Zm9uRW9ycXFaQWw0SkdHcE1yNjhaa1hnU1FvVjhmc3JzZUkyU1Rycnh1TEdCaHpUX21uNVJyTGp2Q3JUcjhNTXhmR3NJemxRWU5ZYXlWb3p4eUlESXdobjJIQ1g5a3JPUnZLQnRlbWZ0cXlQWHQ3ZnNGT1ZOMGZ6czJQSFROV3RMQXJCLWVJdzhjVnV2YjFYOXBPTlVXMVpmeW",
+      "idioma": "es"
     },
     {
       "titulo": "El Gobierno también indulta al maquinista del accidente de Angrois",
@@ -316,6 +370,15 @@
       "resumen": "La medida de gracia conmuta la pena privativa de libertad por otra de dos años, por lo que Francisco José Garzón Amo evitará la cárcel Las víctimas del Alvia, desoladas tras la absolución del excargo de Adif: “Terrible para los que viajaban en el tren y para la sociedad” El Conse"
     },
     {
+      "titulo": "Accidente de trenes en Toledo: al menos 68 muertos tras el choque entre un Iryo y un AVE en la línea de Madrid-Andalucía",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcktSUkcyUHgyUTA3bmh5Snl0bVh5OVpjLThmQzdBNUtZYlRyRU9fSnF2NXBhbDAxcXVRYnFiZTlqb0J1cVZKUjgyNVFhaWtSdXZETUpDQnluTjhkUUVuWXdqekQ5WWFyUWtuTENoUnRKa3VIeHdLSTBFVzZTdEVoLUc3UVdRLW93czd4R0toZks1TVJFN2R3ZnZDeHYtMEdKQUxLWjVVM2gyQ0RNbExRdHdTZU1aR3VOa3dqT21XWVF6NUFIamxXYlRINWhUSFhQMER6RWctamRrbVczUEpRcjZaLUp0dkJyMnk3dTNhTklnQXpJYk5xamFwNA?oc=5",
+      "fuente": "diariolavanguardia.com",
+      "fecha": "2026-12-20T20:25:10.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcktSUkcyUHgyUTA3bmh5Snl0bVh5OVpjLThmQzdBNUtZYlRyRU9fSnF2NXBhbDAxcXVRYnFiZTlqb0J1cVZKUjgyNVFhaWtSdXZETUpDQnluTjhkUUVuWXdqekQ5WWFyUWtuTENoUnRKa3VIeHdLSTBFVzZTdEVoLUc3UVdRLW93czd4R0toZks1TVJFN2R3ZnZDeHYtMEdKQUxLWjVVM2gyQ0",
+      "idioma": "es"
+    },
+    {
       "titulo": "Conmoción en el equipo de 'De Viernes' por la muerte del reportero Raúl Triguero en el accidente de tren: \"No hay palabras para tanta tristeza\"",
       "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPTG1KeGdBUUpEQWtkOVlIcjJaaXBCM0NMUmJZd25qSk13RzFkcUx0Z3RxNjZoNktKdFEyTzRhbi1BNDJEZGFiQWNsUUU3N3NVVmcwTHB3X2Ftb3dMUTNJRTM0SW9wMUlpWmpQMVhLcmptbUxDODc4Zk5YaXZIc2xNRGpRaDQ0UHlHaGk1aHhPdVhKSTdxdU5ta2RESmNLT0trenFLeEphNnJxeXNnWm5qbTRObGVUc29Db0VZYUsyVk1abWo4SVhRdVBOTFNCdlJEUmFHQmFkZVg5S0doenJPdHgxdDl1aVg5RENaazZFLTJBTS1PVnVhOFVkajVSb0s4NXdkRzNLY0k5cFZXX2NuN25vWW5nU1J3MW5lOE9USDR4aDZyTmdOM3VidlhxVFpKTFlGS0ZlVFlCcVdTR3fSAagCQVVfeXFMTzFMVVpJUlp5cmN4cFhVd2RVeG5nZjFSeDFCbk1mNjNzaGk5U3FiYTMzQkJ6VVdrNUtfSlhpdzBhcXBoOFZYNGRadjdJNVZyVy1vODNnbzYzbV9CR3VjUXJRLTZfZ3Z2NS1COEloSTdFSmo5NklhNWdIWTRPa2xCSDQ4TnVuM2NURFFFYjVuOVJwY0p0UTJ2cUZ1SGJ4dUFNLTUxRU5TNFZMYzlUZkNyLVA5aHdGR0g0U2I3ZGl2eG1fUUtSZUJuMXFlVElEajNBU1owZmQ2LTFMXzJ5ZUR5M1NoZnVQOWJENldNaG9kV1ZZOFBfSzZCZXQxY1VBTXhDWUdrLUZVUTBuT3puMlJSMjJGcFE3eEJpX1ZTVHV0R1VnT241YmxpN0Q?oc=5",
       "fuente": "El Economista",
@@ -340,6 +403,15 @@
       "fecha": "2026-12-20T09:27:53.000Z",
       "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/20/6b279f68ccf665-36573390.jpeg",
       "resumen": "Tanto Adif como Renfe han informado a través de sus perfiles en X de que los trenes circulan ya por ambas vías."
+    },
+    {
+      "titulo": "Cómo recuperar la confianza en el tren tras los accidentes de Urda y Adamuz",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPM09DaEpEZ0x0ZGNRTFFOU2R1cnd1V284RklkdjNHM2RhRm05dGo4bWttUG9KczQ0TnIwUS14TmJicDJYUDlrNlpUd1ZFQUZSMnZzM2JRWmtnRV96bG9LNHZEUWdpWnM5WE9XbllPaDlrcWdWZ0I3b1BEWlIzQ0VTSXhRQUJuRTdzbHZtU0hldVhiZHg0c2VTYzhaTnVNTDJTbW1hX3kzWFVhVWJlYXo5ZjVpVVlZWUo1N0hTT3dXVk9iTU03cWdfdnIweGxrbFJoSXlN0gHnAUFVX3lxTFBfcnFhWk9HcmJ1a3FoY2JnZDJ4ZGVHZFJEQ3lGa2JTWnFxNm9veURHdmlyd1d2SURUd2JMdGpyNDRSck1aY2p3QzJsWDQwWndsRUwyZTFOcWI0Xzk1SXRldDJnV0g2ajV0STZHOGVDZWZtZkxiaUxHdEdpVk1kYjVrTzI1OHFKeVdUVGk4V2tUblJoUFVRSExRN21tWUpWcjJvN0VWdnpadjV1TXF6V0VHcE1teXcxVDlBZFo2Wmpzbko2eHNJMHAzLXA5TFdtREJ6Z1pTSVBleWQ0RTIwbzdXTU1SN1FrRQ?oc=5",
+      "fuente": "Cinco Días",
+      "fecha": "2026-12-20T04:30:00.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxPM09DaEpEZ0x0ZGNRTFFOU2R1cnd1V284RklkdjNHM2RhRm05dGo4bWttUG9KczQ0TnIwUS14TmJicDJYUDlrNlpUd1ZFQUZSMnZzM2JRWmtnRV96bG9LNHZEUWdpWnM5WE9XbllPaDlrcWdWZ0I3b1BEWlIzQ0VTSXhRQUJuRTdzbHZtU0hldVhiZHg0c2VTYzhaTnVNTDJTbW1hX3kzWFVhVW",
+      "idioma": "es"
     },
     {
       "titulo": "Un árbol sobre la catenaria provoca nuevos problemas ferroviarios en la línea Madrid-Andalucía tras el accidente de Urda",
@@ -628,75 +700,6 @@
       "fecha": "2026-12-17T11:11:05.000Z",
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNSTM5UUJOR3hEUl9ZZzRxaFhLbnNtUzJSc0lHRExjcGh4WGYzV2JHYUZTdDFqSUNtMnRRQmRlTzRac3otWEx3NXdpMHl2MXFMbEp1TjNxTVNUN0ZKOG84S2J0dEhpVmlwcXh1em1iWmJhUFUwekM3Q3l4NkZhMmpQSl9lVnhQS0JTbXVCYUtMSlU3ZjBpNXfSAZYBQVVfeXFMTjhfdEFIbDduR3",
-      "idioma": "es"
-    },
-    {
-      "titulo": "El tren vuelve a pasar por Urda 50 días después del accidente que dejó 69 fallecidos",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeUN3NFBZRk5ISGVGaFl4TllvZEhLaGt1SjdwNWZSRTJwb1JXNXpYbnNZcXRpS0dxemk5NktWYnBvUkdKT2p2Zkpwb2FKVzN2cGF0M2d3VjhuazlJempMMkN6bTh2TmxoaDRpUVFwWVAzNGh3d2xzTlhyaGh3UlFSSHRzc1dQMnJUWEhRenV4T3FZcnZaLWphWWctT0lSRzJmcjhOVWZRcG5BeTJ1MDRpNXRYLTNLbEE?oc=5",
-      "fuente": "101TV",
-      "fecha": "2026-12-17T10:36:00.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNeUN3NFBZRk5ISGVGaFl4TllvZEhLaGt1SjdwNWZSRTJwb1JXNXpYbnNZcXRpS0dxemk5NktWYnBvUkdKT2p2Zkpwb2FKVzN2cGF0M2d3VjhuazlJempMMkN6bTh2TmxoaDRpUVFwWVAzNGh3d2xzTlhyaGh3UlFSSHRzc1dQMnJUWEhRenV4T3FZcnZaLWphWWctT0lSRzJmcjhOVWZRcG5BeT",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Imágenes del lugar del accidente de Urda (Toledo) desde el AVE Madrid-Sevilla",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcWRER1FLUnU0RHhIcklXbjBWTEJtZFE0d1J3aWxRdEhuX3FzYjFvS1h0MjRRa09uRk5HMVA2NEpRR21VZ25sVWcwVl92Tmc1Y2VkMFhyel9EbFBYdlczbFF4a2lQaGlyX1pQQkxoUHY0TjNKcWIyYTUtcnpKVFVZaXpvamF2bXpkNTF3Ry1ZNzZfa0NpRW5pMmFDbDVMWnIxM0hSNGFn0gGrAUFVX3lxTFBUaGR0S0lxYVFIS25POXFSSlkwSUdWVzlXeWo4WUxqZExscXRMNUdKa1JuaFZSYzlVVjBwWEZ1c0xaZ0NSRktIOHNRZGVWWm5fNUMzdmFXcnY4Ui05RzlNT0FKdXA5VkVnU1NRVUdFSm9fMTJORDNRd085NXhla24wSHpBazJ2U29EUWJNR2tVYy1WQmRCNWQ0dW5FRzhRNEJJNXlIMzV6UHp4QQ?oc=5",
-      "fuente": "ABC",
-      "fecha": "2026-12-17T10:27:42.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOcWRER1FLUnU0RHhIcklXbjBWTEJtZFE0d1J3aWxRdEhuX3FzYjFvS1h0MjRRa09uRk5HMVA2NEpRR21VZ25sVWcwVl92Tmc1Y2VkMFhyel9EbFBYdlczbFF4a2lQaGlyX1pQQkxoUHY0TjNKcWIyYTUtcnpKVFVZaXpvamF2bXpkNTF3Ry1ZNzZfa0NpRW5pMmFDbDVMWnIxM0hSNGFn0gGrAU",
-      "idioma": "es"
-    },
-    {
-      "titulo": "El primer AVE Madrid - Sevilla tras el accidente de Urda sufre una incidencia frente a los restos de Adamuz: “Había tensión”",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMjJUQ0gxX2ppTkxQLXk0c21FSEZ4NXRZcjVuZnVSNFpndkgyVzdpVGM0eW1GS043RXhzNHAxMzBTUnNOSWh3WVVNZ2J0WWxvbElNbi1Nd0ExbDlrTHZGNk9uYURwREg1bXhaOTk0M2JVN1ExYlZxY3dMWXl5X19tbjRsNVFjcnJEVjI3T2ZoZEJzMGFQTW13dXN5XzM3XzFoRWNSQ05RVE9RTEdtbGdGNGM2X0JSTEh6eU04aElnbW1NTDF3S2dvQWNfbmVCbTFEcGcwUjFlSy1SOU5qeE51SjduRdIB6AFBVV95cUxOOHNMd1FYVjloZ3R2aUNoWEJpNVZLTVBoOUNqSHVsMHVjeVUza08wbUNfYXh2ajNGaVN3ZGFIVnpwWlp5RE9LalFCQk1aSmZlTEpJUVNjeXBFRDJ2dm92SEFHelF6cndGenFPVHNMRDhkVDFyTTJISUpaemxVOGFVaHR3NjJUXzRvVVhUa3ZRUkludkFzQl9CUld5amJkdTNBb2Zyc0dHc1ZpUUNoUFJuZXp2cVlmeGF4d0JoX0sxVWc4SGZlSm9JSGVVZHFwajZzUENLdUtPdGtIUXRrUHRlcmx1U3JJbVhs?oc=5",
-      "fuente": "La Vanguardia",
-      "fecha": "2026-12-17T10:27:33.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMjJUQ0gxX2ppTkxQLXk0c21FSEZ4NXRZcjVuZnVSNFpndkgyVzdpVGM0eW1GS043RXhzNHAxMzBTUnNOSWh3WVVNZ2J0WWxvbElNbi1Nd0ExbDlrTHZGNk9uYURwREg1bXhaOTk0M2JVN1ExYlZxY3dMWXl5X19tbjRsNVFjcnJEVjI3T2ZoZEJzMGFQTW13dXN5XzM3XzFoRWNSQ05RVE9RTE",
-      "idioma": "es"
-    },
-    {
-      "titulo": "El primer AVE a Sevilla tras Urda sufre una incidencia frente a los retos de Adamuz: “Había tensión”",
-      "url": "https://www.lavanguardia.com/vida/20261217/11710843/primer-ave-madrid-sevilla-accidente-urda-sufre-incidencia-frente-restos-adamuz-habia-tension.html",
-      "fuente": "La Vanguardia",
-      "fecha": "2026-12-17T10:27:33.000Z",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/17/6b23b59a7d5a5.jpeg",
-      "resumen": "El maquinista detiene el tren durante 20 minutos al saltar la alarma de caldeo"
-    },
-    {
-      "titulo": "El primer AVE Madrid - Sevilla tras Urda sufre una incidencia en Adamuz: “Había tensión”",
-      "url": "https://www.lavanguardia.com/vida/20261217/11710843/primer-ave-madrid-sevilla-accidente-urda-sufre-incidencia-frente-restos-adamuz-habia-tension.html",
-      "fuente": "La Vanguardia",
-      "fecha": "2026-12-17T10:27:33.000Z",
-      "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/17/6b23b59a7d5a5.jpeg",
-      "resumen": "El maquinista detiene el tren durante 20 minutos al saltar la alarma de caldeo"
-    },
-    {
-      "titulo": "Incidencia en el primer tren Madrid-Sevilla a la altura de Adamuz: parón de 18 minutos el día de la reapertura tras el accidente de Urda",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPX3hneDh4bHoxeHNZM2JtcW1YWnZxWFZPSU1KZ3J5bHhjcFlLa1BISDNhWlk5VmI3eXBjbWdiQzd3M2JjZDd1aW1NNVA2S1dNR1hodkYyYU16ZGZJZ29xcHVBU2VhQllFcnI2c1A3eWcyN1BhZXhIbXRMM1d3RG9rZFJEdGFXQUY1dWtmVWw5MmhvckdfLS1rSmFQZFJ0a1U5S0tXTDBkb21aSUl0Y29KQ1FfZWxWRFh1OHc4dG5qa2RZM1l5X2NnY1E1cXBFRHlxUTUzbDRHS0d4ckFrTmpPNEpNeU9DSlRibTZj0gHwAUFVX3lxTFBYRkh6QmRXdm5LMmFCdjJPNHpIUWZMSG5BMEdrdHBzNDExM0ItdnRweEJuaWtBbF9UYUxMRGNwQzBVSjNyaWdzUmNUdkxPZnZac2VQcEc5VUlpUGs3UjFla1pialBvdk13QlprNnJtTXFEc0ozSl9PalNPdUVJcDZla25FV0NPWERDbXl0NUVjeF9IWW1sWElLT25QQWxWVTVZRkJ0bVRYNDZPSzlmcUpWUS02U1FCbDFEd082czN2WnJlWkJ5ZDA1Z1RQTzlwNUFRaDBtRDA4X3V5dVNZTUZmeVBBbUxlVUxxa05ZeTBkRw?oc=5",
-      "fuente": "20 Minutos",
-      "fecha": "2026-12-17T10:08:54.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxPX3hneDh4bHoxeHNZM2JtcW1YWnZxWFZPSU1KZ3J5bHhjcFlLa1BISDNhWlk5VmI3eXBjbWdiQzd3M2JjZDd1aW1NNVA2S1dNR1hodkYyYU16ZGZJZ29xcHVBU2VhQllFcnI2c1A3eWcyN1BhZXhIbXRMM1d3RG9rZFJEdGFXQUY1dWtmVWw5MmhvckdfLS1rSmFQZFJ0a1U5S0tXTDBkb21aSU",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Una incidencia detiene el AVE a la altura de Adamuz durante 18 minutos el día de la reapertura de la vía",
-      "url": "https://www.20minutos.es/nacional/un-primer-tren-madrid-sevilla-detenido-18-minutos-adamuz-dia-reapertura-alta-velocidad-tras-accidente-urda_7074659_0.html",
-      "fuente": "20minutos",
-      "fecha": "2026-12-17T10:08:54.000Z",
-      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/17/6b23c03475c376-45072686.jpeg",
-      "resumen": "El parón se ha producido por una avería técnica a unos dos kilómetros de Adamuz, donde el pasado enero perdieron la vida 46 personas en el descarrilamiento y posterior choque de dos trenes."
-    },
-    {
-      "titulo": "Circulan los primeros trenes entre Andalucía y Madrid tras el accidente de Urda con retrasos y una incidencia técnica",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRFZYcFJsYkFsVE1kU0hiNHgtWVFCdGtBZXVsNjBZNDRaRGdxOGhJQjFGbFRxeHRPbWZydERiai1YM2hWVWxpeXdRS1Bad1NMQm1aeGlFdGw5VHJZWlozLUpwQjBxWDhfaEt1bmI1eFFKdlRzc0VDbXR5Z29mMTRBUjhBOWk5V05wVjRxN9IBkgFBVV95cUxOY19Ka01HRkNsNlpUYmcyRm5yb21wVUphX1ozZUJLRURHTGVjOHJZNDZIRmVYOHdLdlMya2FKNU1WV0FpcG1DU1c3TERidndwRGtZb0RibG9jNjlYMU5sa1VrUnNNNmxiVXlUWERnQVB2SXVKeTl1RWZQZm9SWWwwUHdQeWlnVkpacV9jV2lpT2tNQQ?oc=5",
-      "fuente": "Diario Público",
-      "fecha": "2026-12-17T10:01:06.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNRFZYcFJsYkFsVE1kU0hiNHgtWVFCdGtBZXVsNjBZNDRaRGdxOGhJQjFGbFRxeHRPbWZydERiai1YM2hWVWxpeXdRS1Bad1NMQm1aeGlFdGw5VHJZWlozLUpwQjBxWDhfaEt1bmI1eFFKdlRzc0VDbXR5Z29mMTRBUjhBOWk5V05wVjRxN9IBkgFBVV95cUxOY19Ka01HRkNsNlpUYmcyRm5yb2",
       "idioma": "es"
     }
   ],
