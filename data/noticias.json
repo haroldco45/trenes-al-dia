@@ -1,6 +1,23 @@
 {
-  "actualizado": "2026-12-25T21:29:19.700Z",
+  "actualizado": "2026-12-26T01:40:35.310Z",
   "noticias": [
+    {
+      "titulo": "Los 51 días sin AVE (otra vez) que han asfixiado negocios y han dejado una factura en Andalucía de \"al menos\" dos décimas del PIB",
+      "url": "https://www.elmundo.es/andalucia/2026/12/25/6b2a5f7321efa06b248b4596.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-26T00:16:31.000Z",
+      "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/24/17981008733269.jpg",
+      "resumen": "El turismo nacional es, de nuevo, el más golpeado por la interrupción de la alta velocidad tras el accidente de Urda en octubre y la recuperación se espera lenta Leer"
+    },
+    {
+      "titulo": "'Inexplicable' order probed as cause of train crash that killed at least 69: Official - ABC News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZzdYdG5iNnI5b0lKZkk0eGRmRU45RFJYSW9rUDZ3d2pVcGQ0YjVLYlB0a2NBaTl4OUdHQ3dWdFJPUUxJaXlFX0lYV2pjQXZHUzVnUFhEVWZHWXY3MjgzTmx1QW5VTkZ5WjdFUWhkbXFyQXh1WFZGUl9SV1dtTmkxMWROQnRoTHVMRFkzMEk2WDh3Y2JmM3dDUzJYekFaWk1DbkHSAacBQVVfeXFMUGhlMzZpel9WazFtWHJfU2dINk5ZLUYzNTZmRmFLSTQwNkxVT3NJUXFHLW4ybGZTeFRtSko2UVBuRGlvQVBkZ0hYME1VeTJSVnJzNjhmSjQwdEkzMk1YOWM4R2VUbjlQblVjekhJQTFNOE1PUTNfbUt0bjRZWWZnVHgzZExsYXA5WHBJMmhjM2ZMT01rMGtET3ZDN3hkc05ETEt3UzI3dlk?oc=5",
+      "fuente": "ABC News - Breaking News, Latest News and Videos",
+      "fecha": "2026-12-25T10:34:01.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPZzdYdG5iNnI5b0lKZkk0eGRmRU45RFJYSW9rUDZ3d2pVcGQ0YjVLYlB0a2NBaTl4OUdHQ3dWdFJPUUxJaXlFX0lYV2pjQXZHUzVnUFhEVWZHWXY3MjgzTmx1QW5VTkZ5WjdFUWhkbXFyQXh1WFZGUl9SV1dtTmkxMWROQnRoTHVMRFkzMEk2WDh3Y2JmM3dDUzJYekFaWk1DbkHSAacBQVVfeX",
+      "idioma": "en"
+    },
     {
       "titulo": "Renfe despide al maquinista de Málaga que advirtió de un nuevo accidente en el AVE: las claves del caso",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxON05qX3JvYW5xcnBrcUlheFdDcUM5cWs2LXFGekxfd0lmRG9WNFFadFJxNE14dmNmYXhhTVVUVXlkWkdYcHJKS3d5cy14b0Y0M2htaGtYSF93X2hVcmdmVjlBLTBJOC1YOFRyMktsVmVKWDVDazhfUi1vNGJqcjJrSF9fNUFDdw?oc=5",
@@ -43,15 +60,6 @@
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVlNzM2FfNEp5VHBfOWxrbG5BRDd0ZVlsLWRVaG9NU3NEQmVEN2JXQ2FabndJQ0I4cDFseTFyRU0tNVRhQmg2bzJtaWViUTVYLTRfR1ZWYmNpWGlJY3JNbUxnazJYbEtBMml2Um1IVUFZYTE3ZVQwbWozOVlhSURsNzZXNm5LYVRQMS1tRkVUSS02SzRnb2QtZ051YVB1TzlSbTJHVDZ5dnp6bG",
       "idioma": "es"
-    },
-    {
-      "titulo": "'Inexplicable' order probed as cause of train crash that killed at least 69: Official - ABC News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZzdYdG5iNnI5b0lKZkk0eGRmRU45RFJYSW9rUDZ3d2pVcGQ0YjVLYlB0a2NBaTl4OUdHQ3dWdFJPUUxJaXlFX0lYV2pjQXZHUzVnUFhEVWZHWXY3MjgzTmx1QW5VTkZ5WjdFUWhkbXFyQXh1WFZGUl9SV1dtTmkxMWROQnRoTHVMRFkzMEk2WDh3Y2JmM3dDUzJYekFaWk1DbkHSAacBQVVfeXFMUGhlMzZpel9WazFtWHJfU2dINk5ZLUYzNTZmRmFLSTQwNkxVT3NJUXFHLW4ybGZTeFRtSko2UVBuRGlvQVBkZ0hYME1VeTJSVnJzNjhmSjQwdEkzMk1YOWM4R2VUbjlQblVjekhJQTFNOE1PUTNfbUt0bjRZWWZnVHgzZExsYXA5WHBJMmhjM2ZMT01rMGtET3ZDN3hkc05ETEt3UzI3dlk?oc=5",
-      "fuente": "ABC News - Breaking News, Latest News and Videos",
-      "fecha": "2026-12-24T07:50:56.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPZzdYdG5iNnI5b0lKZkk0eGRmRU45RFJYSW9rUDZ3d2pVcGQ0YjVLYlB0a2NBaTl4OUdHQ3dWdFJPUUxJaXlFX0lYV2pjQXZHUzVnUFhEVWZHWXY3MjgzTmx1QW5VTkZ5WjdFUWhkbXFyQXh1WFZGUl9SV1dtTmkxMWROQnRoTHVMRFkzMEk2WDh3Y2JmM3dDUzJYekFaWk1DbkHSAacBQVVfeX",
-      "idioma": "en"
     },
     {
       "titulo": "Why Does Spain Keep Having Deadly Rail Accidents?",
@@ -290,15 +298,6 @@
       "resumen": "La medida de gracia conmuta la pena privativa de libertad por otra de dos años, por lo que Francisco José Garzón Amo evitará la cárcel Las víctimas del Alvia, desoladas tras la absolución del excargo de Adif: “Terrible para los que viajaban en el tren y para la sociedad” El Conse"
     },
     {
-      "titulo": "Accidente de trenes en Toledo: al menos 68 muertos tras el choque entre un Iryo y un AVE en la línea de Madrid-Andalucía",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcktSUkcyUHgyUTA3bmh5Snl0bVh5OVpjLThmQzdBNUtZYlRyRU9fSnF2NXBhbDAxcXVRYnFiZTlqb0J1cVZKUjgyNVFhaWtSdXZETUpDQnluTjhkUUVuWXdqekQ5WWFyUWtuTENoUnRKa3VIeHdLSTBFVzZTdEVoLUc3UVdRLW93czd4R0toZks1TVJFN2R3ZnZDeHYtMEdKQUxLWjVVM2gyQ0RNbExRdHdTZU1aR3VOa3dqT21XWVF6NUFIamxXYlRINWhUSFhQMER6RWctamRrbVczUEpRcjZaLUp0dkJyMnk3dTNhTklnQXpJYk5xamFwNA?oc=5",
-      "fuente": "diariolavanguardia.com",
-      "fecha": "2026-12-20T20:25:10.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcktSUkcyUHgyUTA3bmh5Snl0bVh5OVpjLThmQzdBNUtZYlRyRU9fSnF2NXBhbDAxcXVRYnFiZTlqb0J1cVZKUjgyNVFhaWtSdXZETUpDQnluTjhkUUVuWXdqekQ5WWFyUWtuTENoUnRKa3VIeHdLSTBFVzZTdEVoLUc3UVdRLW93czd4R0toZks1TVJFN2R3ZnZDeHYtMEdKQUxLWjVVM2gyQ0",
-      "idioma": "es"
-    },
-    {
       "titulo": "Conmoción en el equipo de 'De Viernes' por la muerte del reportero Raúl Triguero en el accidente de tren: \"No hay palabras para tanta tristeza\"",
       "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPTG1KeGdBUUpEQWtkOVlIcjJaaXBCM0NMUmJZd25qSk13RzFkcUx0Z3RxNjZoNktKdFEyTzRhbi1BNDJEZGFiQWNsUUU3N3NVVmcwTHB3X2Ftb3dMUTNJRTM0SW9wMUlpWmpQMVhLcmptbUxDODc4Zk5YaXZIc2xNRGpRaDQ0UHlHaGk1aHhPdVhKSTdxdU5ta2RESmNLT0trenFLeEphNnJxeXNnWm5qbTRObGVUc29Db0VZYUsyVk1abWo4SVhRdVBOTFNCdlJEUmFHQmFkZVg5S0doenJPdHgxdDl1aVg5RENaazZFLTJBTS1PVnVhOFVkajVSb0s4NXdkRzNLY0k5cFZXX2NuN25vWW5nU1J3MW5lOE9USDR4aDZyTmdOM3VidlhxVFpKTFlGS0ZlVFlCcVdTR3fSAagCQVVfeXFMTzFMVVpJUlp5cmN4cFhVd2RVeG5nZjFSeDFCbk1mNjNzaGk5U3FiYTMzQkJ6VVdrNUtfSlhpdzBhcXBoOFZYNGRadjdJNVZyVy1vODNnbzYzbV9CR3VjUXJRLTZfZ3Z2NS1COEloSTdFSmo5NklhNWdIWTRPa2xCSDQ4TnVuM2NURFFFYjVuOVJwY0p0UTJ2cUZ1SGJ4dUFNLTUxRU5TNFZMYzlUZkNyLVA5aHdGR0g0U2I3ZGl2eG1fUUtSZUJuMXFlVElEajNBU1owZmQ2LTFMXzJ5ZUR5M1NoZnVQOWJENldNaG9kV1ZZOFBfSzZCZXQxY1VBTXhDWUdrLUZVUTBuT3puMlJSMjJGcFE3eEJpX1ZTVHV0R1VnT241YmxpN0Q?oc=5",
       "fuente": "El Economista",
@@ -411,6 +410,15 @@
       "fecha": "2026-12-19T16:19:00.000Z",
       "imagen": "https://images.ecestaticos.com/h_BFE73uvLCBOsqteZ7NQmtLdak=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F907%2F582%2F944%2F9075829440bf63e9f5d038b0917e0648.jpg",
       "resumen": "Los fuertes vientos de la borrasca Diane dañan la electrificación en Toledo y afectan a trenes hacia Puertollano, dos días después de reanudarse el servicio. Adif dice que el servicio seguirá suspendido dos horas"
+    },
+    {
+      "titulo": "Accidente de trenes en Toledo: al menos 68 muertos tras el choque entre un Iryo y un AVE en la línea de Madrid-Andalucía",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPeGxMbHE2eldacE15bTRMZ0RqV2lxZlZyallqTWpiU0xNUlZvSjktM3lCRmlRdUVsbllncXVmdmxULTg1RThfSEJsMVhjUkFNdFVYUW5HY204dFZjZDA2NEV3bEI5SW1nWkZuRmpaanFIc2xWNVZGTHZaXzVvNWdMZWZCT1hfVDZjZnUxa1F1Z0xiWi1NcTJ4SnFxNWRXSC1SNzh5a214cWVnQlltUHZ4UkNDVTVzay1GeXZFdlFiY0ROUGx4UTRRY1czenljZDU3ekF6cDRfSW5ycThQbzRGYVlmaW5LMXZqTFBFV0RTeXFNQmlzU0ktWmszcDhBQV9SdlE?oc=5",
+      "fuente": "diariolavanguardia.com",
+      "fecha": "2026-12-19T14:51:32.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiggJBVV95cUxPeGxMbHE2eldacE15bTRMZ0RqV2lxZlZyallqTWpiU0xNUlZvSjktM3lCRmlRdUVsbllncXVmdmxULTg1RThfSEJsMVhjUkFNdFVYUW5HY204dFZjZDA2NEV3bEI5SW1nWkZuRmpaanFIc2xWNVZGTHZaXzVvNWdMZWZCT1hfVDZjZnUxa1F1Z0xiWi1NcTJ4SnFxNWRXSC1SNzh5a214cWVnQl",
+      "idioma": "es"
     },
     {
       "titulo": "El informe que Transportes entregó al Gobierno andaluz admite que faltaban viajes de prueba antes de reabrir la línea",
@@ -689,15 +697,6 @@
       "fecha": "2026-12-17T10:01:06.000Z",
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNRFZYcFJsYkFsVE1kU0hiNHgtWVFCdGtBZXVsNjBZNDRaRGdxOGhJQjFGbFRxeHRPbWZydERiai1YM2hWVWxpeXdRS1Bad1NMQm1aeGlFdGw5VHJZWlozLUpwQjBxWDhfaEt1bmI1eFFKdlRzc0VDbXR5Z29mMTRBUjhBOWk5V05wVjRxN9IBkgFBVV95cUxOY19Ka01HRkNsNlpUYmcyRm5yb2",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Urda recupera el tráfico ferroviario 50 días después del accidente de tren",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMGJwQWJNOHpYdGdIcDZGTEVsQmpJaHA0c1gtNWdhWmtld1Rab3lBZUlxM0JBdHhyN0JQM0xxTDhwb1hMWkdDRVJXN1gwNHk0cklOVDZrRVo1S2YwX3ZCeDQwLThuRV9hblFtX2pQdU85WVByMXcxNGtoY0xxSGJ6bktTdzJPdEpZaTBmS0RrbDNjQkFoaWJlbG5YM1h6WkUwMmfSAaIBQVVfeXFMUFlUSmZiWFh2dEhPVm5VNDk5bFV6VkxLN29JUmdLS1BVQXlPdjBuc3FocGM2MzdJSi1fa0J3bUluWS1fbDdiNmwteXlJTE10c04zSGVlZnNmSjNSQ2pCN2stS3lURkxueXc3ZmhhZGJLUnRmQTFBS2o3STNFYzJwcXo3RFJYbkgzcmcwdmFsSEZfeWRhOXFuNEE5QXFWcG1zV1Nn?oc=5",
-      "fuente": "El Periódico de España",
-      "fecha": "2026-12-17T09:55:23.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOMGJwQWJNOHpYdGdIcDZGTEVsQmpJaHA0c1gtNWdhWmtld1Rab3lBZUlxM0JBdHhyN0JQM0xxTDhwb1hMWkdDRVJXN1gwNHk0cklOVDZrRVo1S2YwX3ZCeDQwLThuRV9hblFtX2pQdU85WVByMXcxNGtoY0xxSGJ6bktTdzJPdEpZaTBmS0RrbDNjQkFoaWJlbG5YM1h6WkUwMmfSAaIBQVVfeX",
       "idioma": "es"
     }
   ],
