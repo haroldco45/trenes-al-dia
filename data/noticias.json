@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T16:55:02.487Z",
+  "actualizado": "2026-12-27T21:20:17.539Z",
   "noticias": [
     {
       "titulo": "Al menos un muerto y un herido en una colisión de dos trenes al norte de El Cairo",
@@ -68,6 +68,15 @@
       "fecha": "2026-12-24T16:57:58.000Z",
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQSFRFcEo5VXJMODRPaW1nOHphbTY5VW1MeVkyaVRfTXM4N2dDdFNQSkRqS3VRU01KU2RLdkl4Mm1fTUNWTHpscG9JbHh2QmRWRktYeHF6R0trNXRfQVllU3JzOGNnY2s2QTVPeTdWWllXMWpBdFNmNWdRbGJPZ2o2OEZR0gGHAUFVX3lxTE9CaDRNaS16RGZtRkRfZDRoUGFidHR6bWhiMEJNRl",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Renfe despide a un maquinista del AVE tras confesar su miedo por el accidente de Adamuz y CGT denuncia un intento de silenciarlo",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbFZDeUZZS01IdVc4UC1Wd3dnY0M1cFZSNFhjQkJrTWVmRWtkcjRPNHQ5Y0RXc2FHazBkQmx3ekZlZTJRejkybXZ0TmtIRWJEU1BCXzdpd3BLQUV5UE9iMzJfTHNPelc4TzlOLTRJY1Q0VTl0bFVCQTB1Q3VFWWtXN3pjZWdQbGFCTkszeHdGWGFuRk9LVG5SNWpFSzJ6OTlNUWVvQmJ6Q1ZBc29qbzZBdHNoZVdwNXhYbTlwNGZhOWc3c2NpSkZBWlByMjRCVVVRa29nR3pfUHpFRGdQRVhzb2gycWdoQdIB5gFBVV95cUxOZXlyR3JWNldHWjhuXzhzTDZmNDBMVkk0Vmt0c2NPbUxVSUs1aE5GaU1xbmtEbjdHYlZNcmowblNXZFNhN2ZRLVlESVRFT3NIb0dGQU1oblBfNF9DcXR2UFVRdVUwTTQzZ2YzNnhVLVRVaEJPcVJsMjlCRWlGLVlzSnlVWFVqeFVYd1Jlc2U2alVYc3lFWGtnMXBBcnlYVkt6WnNWeVF4V3QxcjJlZ3N5TGpuLUpjLWxGSGlPR2ZZTjRMM0F3WUJBWUtsSHg2U0l1Y0plWmw5eUxqMGRkM21uZjNNRjIwZw?oc=5",
+      "fuente": "MARCA",
+      "fecha": "2026-12-24T16:11:07.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbFZDeUZZS01IdVc4UC1Wd3dnY0M1cFZSNFhjQkJrTWVmRWtkcjRPNHQ5Y0RXc2FHazBkQmx3ekZlZTJRejkybXZ0TmtIRWJEU1BCXzdpd3BLQUV5UE9iMzJfTHNPelc4TzlOLTRJY1Q0VTl0bFVCQTB1Q3VFWWtXN3pjZWdQbGFCTkszeHdGWGFuRk9LVG5SNWpFSzJ6OTlNUWVvQmJ6Q1ZBc2",
       "idioma": "es"
     },
     {
@@ -690,15 +699,6 @@
       "fecha": "2026-12-17T12:58:13.000Z",
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOcThpSTZQTm5GNEU3cFFyWG4zQXNmVWhfeDNqSDhqT19sZ3Q3MkdUZ0xWNGZYQWU2TE05MVZETElDVnRMbl9WbGlQX1BfZTZLWi1VQVgwYW1GLXZwTXQ1dDhON2s3UUxuRUtlUmR4dzV1emRGZm5WdllENHBHM2t6SmVXVkFZeVZIT0JTcDU1V1ZRMzZTMjRROV9uc3Q0Q0t6Y3pGSUNrQ0VLSD",
-      "idioma": "es"
-    },
-    {
-      "titulo": "AVE Madrid-Andalucía vuelve a pasar por Urda 50 días después",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTXZKMTlxYXZwaUxmTzlsZ1dTTlZXRVNaTnQ0ZU1Zb3BmcHpnRGpVMWZBOWRfcm90NUhNemI1VFhjRU9sVHhsNWtQZXJKT3J1amJjSkFBZlNva3RVdXBMdlR6bHBxWVNzTjVqRUVTeEhfNkcxcTFKN3JFdHlzYU96akpUeUJQSS1DUkpwTlQ1T20yZ3VMTmFMc2dVQXFHeVdwUHM5OWtYSE9BWFFhVHBz0gG0AUFVX3lxTE5UemdKbXl3UXI0Z0F6Y1NoMjQ4SXZSWV9KYXdjUTNvQ2pERXdSVFdEN3hELWlMa0hYZlhrWWp3YTBYN1ZjeUkyQ3d2OHBUaVJjYllMN3RyU3otOUlGS2tXbG50WHhSUXJmbGF2VzJoUDZsVzc1MHlMZlNmRnFBU1ljcENtNC04U0VyRU9YWU1VTDBDb3dEN0tIVWpIc1J1QnBVS3c0Qk45b3VhcmVtWkpaNE4yMw?oc=5",
-      "fuente": "CLM24",
-      "fecha": "2026-12-17T12:19:29.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNTXZKMTlxYXZwaUxmTzlsZ1dTTlZXRVNaTnQ0ZU1Zb3BmcHpnRGpVMWZBOWRfcm90NUhNemI1VFhjRU9sVHhsNWtQZXJKT3J1amJjSkFBZlNva3RVdXBMdlR6bHBxWVNzTjVqRUVTeEhfNkcxcTFKN3JFdHlzYU96akpUeUJQSS1DUkpwTlQ1T20yZ3VMTmFMc2dVQXFHeVdwUHM5OWtYSE9BWF",
       "idioma": "es"
     }
   ],
