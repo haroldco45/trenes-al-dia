@@ -1,6 +1,14 @@
 {
-  "actualizado": "2026-12-26T23:30:08.192Z",
+  "actualizado": "2026-12-27T02:48:32.138Z",
   "noticias": [
+    {
+      "titulo": "Al menos un muerto y un herido en una colisión de dos trenes al norte de El Cairo",
+      "url": "https://www.infobae.com/america/agencias/2026/12/27/al-menos-un-muerto-y-un-herido-en-una-colision-de-dos-trenes-al-norte-de-el-cairo/",
+      "fuente": "Infobae",
+      "fecha": "2026-12-27T02:30:36.000Z",
+      "imagen": "https://www.infobae.com/resizer/v2/YNWXXEG2WRGKXLSTCCVJYUV2EY.jpg?auth=93a78523f5c47d65a44182981dde520dbfe7c6aab25c2a0e18195c99d98095fa&smart=true&width=1920&height=1280",
+      "resumen": ""
+    },
     {
       "titulo": "Accidente de trenes en Toledo: al menos 68 muertos tras el choque entre un Iryo y un AVE en la línea de Madrid-Andalucía",
       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPeGxMbHE2eldacE15bTRMZ0RqV2lxZlZyallqTWpiU0xNUlZvSjktM3lCRmlRdUVsbllncXVmdmxULTg1RThfSEJsMVhjUkFNdFVYUW5HY204dFZjZDA2NEV3bEI5SW1nWkZuRmpaanFIc2xWNVZGTHZaXzVvNWdMZWZCT1hfVDZjZnUxa1F1Z0xiWi1NcTJ4SnFxNWRXSC1SNzh5a214cWVnQlltUHZ4UkNDVTVzay1GeXZFdlFiY0ROUGx4UTRRY1czenljZDU3ekF6cDRfSW5ycThQbzRGYVlmaW5LMXZqTFBFV0RTeXFNQmlzU0ktWmszcDhBQV9SdlE?oc=5",
@@ -691,15 +699,6 @@
       "fecha": "2026-12-17T11:11:58.000Z",
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNRzIwWFJTVFA5THQ1LXVlY1ZnZ0cwcjVIQ3pfMGFESW04T2xQZjZGejVXMXF3cy1ud3hrOTZxRHkzNVhnMDJ6enpabmdPY3hDNnVMY1F3VjhPOGpfczFqZFQtUU5PY28xQmxQQkJMUy15T05qMHE4MWtSMEo0TmlwLS1wRS1xNVFRNW5aX0VNMVd2T194S2lPNWlfTDdLTHVVSzhSOGVfZEpvNT",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Adamuz y Urda baten récords de ventas de lotería de Navidad tras los accidentes de tren",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSTM5UUJOR3hEUl9ZZzRxaFhLbnNtUzJSc0lHRExjcGh4WGYzV2JHYUZTdDFqSUNtMnRRQmRlTzRac3otWEx3NXdpMHl2MXFMbEp1TjNxTVNUN0ZKOG84S2J0dEhpVmlwcXh1em1iWmJhUFUwekM3Q3l4NkZhMmpQSl9lVnhQS0JTbXVCYUtMSlU3ZjBpNXfSAZYBQVVfeXFMTjhfdEFIbDduR3FzWWloY1EtVXhHRkx0YWFoTVVmQWRsNDZENTFZNXhsWE1tVXdMY0ZfYmFCRHM2ZXl0eEgtczMxZFVnUWp5RzN3SXJ3WWM5UWJkazA1eTFRVkNtdVB5cGdYWl9lMkRZU2FyS0hOV3NpZjNGSjNLR0s0T1BpTjhmU3paVmdILVZIdmhKQWJ3?oc=5",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-17T11:11:05.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNSTM5UUJOR3hEUl9ZZzRxaFhLbnNtUzJSc0lHRExjcGh4WGYzV2JHYUZTdDFqSUNtMnRRQmRlTzRac3otWEx3NXdpMHl2MXFMbEp1TjNxTVNUN0ZKOG84S2J0dEhpVmlwcXh1em1iWmJhUFUwekM3Q3l4NkZhMmpQSl9lVnhQS0JTbXVCYUtMSlU3ZjBpNXfSAZYBQVVfeXFMTjhfdEFIbDduR3",
       "idioma": "es"
     }
   ],
