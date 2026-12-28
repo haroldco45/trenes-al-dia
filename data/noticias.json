@@ -1,6 +1,33 @@
 {
-  "actualizado": "2026-12-27T21:20:17.539Z",
+  "actualizado": "2026-12-28T09:37:11.066Z",
   "noticias": [
+    {
+      "titulo": "Urgente: Nuevo accidente de un AVE en España: esta vez cerca de Barcelona",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMEdPbVBSczdYa1lUTnJPMDdPaWZEODhEelZGVWFVV2FiWnl1NlpnbGZvaE5jZEtidFpxZTYyVWNEVmJIWlVyNWhBc2JKbUJWSENfdEVMendmaWhteW9pdEI4b3pXb0NnMnhxOVQ0UEpHZFBnb0hOZ2E4WURFMUZhYmRnUDh6VElYNlBHV3ZzWk00QQ?oc=5",
+      "fuente": "e-noticies.cat",
+      "fecha": "2026-12-28T07:33:00.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOMEdPbVBSczdYa1lUTnJPMDdPaWZEODhEelZGVWFVV2FiWnl1NlpnbGZvaE5jZEtidFpxZTYyVWNEVmJIWlVyNWhBc2JKbUJWSENfdEVMendmaWhteW9pdEI4b3pXb0NnMnhxOVQ0UEpHZFBnb0hOZ2E4WURFMUZhYmRnUDh6VElYNlBHV3ZzWk00QQ?oc=5\" target=\"_blank\">Urgente: ",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Accidente de tren en Subirats, Barcelona: un Ouigo choca contra un grupo de jabalíes",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRHFnQ1YtMl9JXzZKOHN5SXRoZXJmN0hGWTFFVHE0LWd6VFZXQTE2TVA5Y0pncDJ2emhueGoyNlZVVEgzTkN3NjJFVXFpRkJ4eUZYLVpVOUhYNkNBXy1xYWIzSXB5M0RtSDZoMGN6TjhmOWN4S000ZWZpTjVGdDczTDFCQjVtTDJXX0hYSTJiM2Y3TVQxRDVmVmtXV2tJOGhhTTBoNGFiT1BMcE9ENDM5YXhqRkNkc2xVcWJ4UGVidVBYVm12R0ZER2JtOTdKbE80VGlsSEhDTzJLRXFWRUpZ?oc=5",
+      "fuente": "Telecinco",
+      "fecha": "2026-12-28T06:54:09.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRHFnQ1YtMl9JXzZKOHN5SXRoZXJmN0hGWTFFVHE0LWd6VFZXQTE2TVA5Y0pncDJ2emhueGoyNlZVVEgzTkN3NjJFVXFpRkJ4eUZYLVpVOUhYNkNBXy1xYWIzSXB5M0RtSDZoMGN6TjhmOWN4S000ZWZpTjVGdDczTDFCQjVtTDJXX0hYSTJiM2Y3TVQxRDVmVmtXV2tJOGhhTTBoNGFiT1BMcE",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Segovia guarda silencio por las víctimas del accidente ferroviario de Toledo, que deja al menos 68 muertos",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVGNfUzEzVkRhN2VkMUU4SENta2c5Wks1TzRDUTJYaF85d1JQUG82SWpYZ242Rkl5RkphUlVMQWhUUndFNU1ScnJRbjZoaEVKMUx5UlNEU2ZUbWlIQ1NpRG5EcmpwdWhFbVgxM3VOc3RYQ2FTRGpRWWVKSXlUd1NkUWwweTZIa3FRRE5sVWN5NWsxMGI0QkJmMmQ5amVDTHZWVThPSkZ3emFaRHFSb0tPbEtCTC1xcmt1R09Tby1Ybkpnbm9hd3hVMw?oc=5",
+      "fuente": "Segoviaudaz",
+      "fecha": "2026-12-27T11:23:55.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVGNfUzEzVkRhN2VkMUU4SENta2c5Wks1TzRDUTJYaF85d1JQUG82SWpYZ242Rkl5RkphUlVMQWhUUndFNU1ScnJRbjZoaEVKMUx5UlNEU2ZUbWlIQ1NpRG5EcmpwdWhFbVgxM3VOc3RYQ2FTRGpRWWVKSXlUd1NkUWwweTZIa3FRRE5sVWN5NWsxMGI0QkJmMmQ5amVDTHZWVThPSkZ3emFaRH",
+      "idioma": "es"
+    },
     {
       "titulo": "Al menos un muerto y un herido en una colisión de dos trenes al norte de El Cairo",
       "url": "https://www.infobae.com/america/agencias/2026/12/27/al-menos-un-muerto-y-un-herido-en-una-colision-de-dos-trenes-al-norte-de-el-cairo/",
@@ -672,33 +699,6 @@
       "fecha": "2026-12-17T14:11:59.000Z",
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxOR2J6dElsM0dwTU92MVY2TTZPVDNpcDN4X3BmNDdzUDUwRHFBVHRHcjgyNU1mNDE2OG56Nk1XUDgyUDhiRDBscHRHeUpYeHhFOHhIN3QzUTB6RzlFVWtTTlVnTzVhdHNQcXhlRk9vSllPUUxGak1tY0g3bXFhOG9pc2otTE1kb1ZHbWhqRHpNcWM2UUZkdDJVTFB0T0kteGkwR3RTQ2pYUC1XQU",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Urda, 50 días después del accidente: la vuelta de los trenes entre Madrid y Andalucía revive el recuerdo de la tragedia",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWGtkWWVzMUVIbmRxQ3BhUzgzZFhRLTdESVk3OUEzNnpvWktObFpUbXVjUm1iZlJsVXFzbGJCWUJRbWo1VWZQSjhoNzRwb1VJSGtzWExfb0JPcnUwX3h5QnF1UWIteGMzeFROY1E1dWZpU01TeWt4RmlEVWN1amxsbVBfdkk5TUoxNmxfampR?oc=5",
-      "fuente": "Canal Sur",
-      "fecha": "2026-12-17T13:49:00.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNWGtkWWVzMUVIbmRxQ3BhUzgzZFhRLTdESVk3OUEzNnpvWktObFpUbXVjUm1iZlJsVXFzbGJCWUJRbWo1VWZQSjhoNzRwb1VJSGtzWExfb0JPcnUwX3h5QnF1UWIteGMzeFROY1E1dWZpU01TeWt4RmlEVWN1amxsbVBfdkk5TUoxNmxfampR?oc=5\" target=\"_blank\">Urda, 50 días d",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Adif reabre la línea Madrid-Sevilla tras el accidente de Urda: «Prefiero evitar el tren de momento»",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOb0FrUHBmR2hJWHN3VXcwcXdDT19QN1VSTGlqd0NGRTdSM05OUkdhVEk4LXE2V0QxbW85SnlMYVFCbzExSlQ2a21Jb1VabW55X28yb3hlQ0dVZnBaZE9zUGFFaDJudlN4MkhhY045aWQ4QUtfek5RcnhvVkEyTFhkbHA4US10UURJRXRnUFJxVU5wNHpNV3lLeFVEd0xHWTZGd2dWN1lhZXJ6VW0wTmllT3hrdkdMUGdIQ1RwMHNHTkZZWkZhQXl0Z1NUV29SQVp20gHWAUFVX3lxTE45NTUxb2JkZTlKZmdrZEVaSHRYZW1ON2sxWE81MDdERGxnbG81MHl5LWFuY1pTU1dTTVB2MWJKZXlUd1VQYW4yYzEydUFyaTNfd1k1aDF4SGRvdUQzUWRKVjRBdXZubUJBRjRFRXVnMzVnSGhobDFCcXVxc2JIdHo0QmVKRzlURHJvN0JsbW15RkZYQVdZOXhNbmJwLTRyN08ycm9OUUktcTZIXzJyVkNtRWttV2RDRW1UZ1BhVW9jQ0JZamZWM1JLZllvRlZxTWxUQ01QeWc?oc=5",
-      "fuente": "El Debate",
-      "fecha": "2026-12-17T13:42:34.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxOb0FrUHBmR2hJWHN3VXcwcXdDT19QN1VSTGlqd0NGRTdSM05OUkdhVEk4LXE2V0QxbW85SnlMYVFCbzExSlQ2a21Jb1VabW55X28yb3hlQ0dVZnBaZE9zUGFFaDJudlN4MkhhY045aWQ4QUtfek5RcnhvVkEyTFhkbHA4US10UURJRXRnUFJxVU5wNHpNV3lLeFVEd0xHWTZGd2dWN1lhZXJ6VW",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Urda (Toledo) incrementa la venta de lotería de Navidad tras el accidente de tren",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcThpSTZQTm5GNEU3cFFyWG4zQXNmVWhfeDNqSDhqT19sZ3Q3MkdUZ0xWNGZYQWU2TE05MVZETElDVnRMbl9WbGlQX1BfZTZLWi1VQVgwYW1GLXZwTXQ1dDhON2s3UUxuRUtlUmR4dzV1emRGZm5WdllENHBHM2t6SmVXVkFZeVZIT0JTcDU1V1ZRMzZTMjRROV9uc3Q0Q0t6Y3pGSUNrQ0VLSDhRMlY00gG0AUFVX3lxTE81ZHFGUE9kVjBkdGQ5SzgydjY5cVF4OU5GZldDRl82Mk5TVG41MGRrVlpVc19DNnQybDJSWWlpSGdvd296NDJoWVQ3c3VBMG9yVElRUmxoeVhra1FNeUxvaThUdXJNZ3N1Yi1OTW9WRk9BXzlabWJ2c0d0MXQwSThtd2VLMnFvUVVmOEdid0ZtQ2tmalJKNmlSVVRFdXRQcTg0ZnNWNzcyRWR1cjV6ZXRxcHlmZw?oc=5",
-      "fuente": "ABC",
-      "fecha": "2026-12-17T12:58:13.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOcThpSTZQTm5GNEU3cFFyWG4zQXNmVWhfeDNqSDhqT19sZ3Q3MkdUZ0xWNGZYQWU2TE05MVZETElDVnRMbl9WbGlQX1BfZTZLWi1VQVgwYW1GLXZwTXQ1dDhON2s3UUxuRUtlUmR4dzV1emRGZm5WdllENHBHM2t6SmVXVkFZeVZIT0JTcDU1V1ZRMzZTMjRROV9uc3Q0Q0t6Y3pGSUNrQ0VLSD",
       "idioma": "es"
     }
   ],
