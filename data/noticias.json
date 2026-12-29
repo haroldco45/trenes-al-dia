@@ -1,6 +1,14 @@
 {
-  "actualizado": "2026-12-28T20:42:31.430Z",
+  "actualizado": "2026-12-29T03:33:47.111Z",
   "noticias": [
+    {
+      "titulo": "Las víctimas de Bejís plantan cara a Renfe: piden sentarla como responsable civil y no como perjudicada",
+      "url": "https://www.abc.es/espana/comunidad-valenciana/victimas-bejis-plantan-cara-renfe-piden-sentarla-20261229013405-nt.html",
+      "fuente": "ABC",
+      "fecha": "2026-12-29T00:35:31.000Z",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/27/1516084583-RARhu0PM0Nb0DtwmCfl3s5L-1200x840@diario_abc.jpg",
+      "resumen": "La instrucción judicial del tren afectado por el incendio de Bejís ha entrado en un terreno de fuerte fricción procesal. Varias de las víctimas que viajaban en aquel convoy el 16 de agosto de 2022 han presentado sendos escritos ante la Sección Civil y de Instrucción del Tribunal "
+    },
     {
       "titulo": "Urda expone las muestras de apoyo tras el accidente ferroviario",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa3F6eXR6bm82SndIWmhvMUhnX240TXdFRkpPZ1hCZGdTcTA3OVJRY0ZMME1OcFdrNl92T1JKRkctRkFHTzJOQmdib2dpR3VsSWFTajBUR25zaVZtcFp0VVVsN2J6ekhkNmhkbWlkNTZoNzF5U3BKbjF4RHN5cVhZY3ZQWUlKdVdleFZQbUZtSXNWUlFZWHFXVnoxV3gyVVRJdk1DbkdPa3FfZGVfdDRpVEFyb9IBuAFBVV95cUxNMHNyME1HUEVtbXoxU3k2LWNjN1VmUVFXTTNYdzlRYU1TeG5seEViem9PWUJTR1dpM1hlOXdVUWpia3ZFWjhaMWF4TDV3T1BkNmZtRVJqOE01WHZXTm1McDlYWkU5LWZhV0VLMHp3QXo5VFE4OFJSeWJoUnhPVDBpRlUzR3hGLU1paGdLRFY1YW1qcXl5c3BVaFI2MXBJLUJwXzN5RE9HMDV6b25ZX0Y0SjdKZnlzUDkx?oc=5",
@@ -691,15 +699,6 @@
       "fecha": "2026-12-18T02:30:00.000Z",
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPdGVvQ3pBbTVmdHdZdHFrWURkT3JTVmhXYkFMSkFoSTh3ME1TcVVnYzlfdVZTNmRpZjlMN1lYV2ZmMXVrS3ltYTRyVnpzdzRvWlRpNkhDQkFGdl92a20zSEFrWmVzODM4M25YSkUyR1NhZTJxbkMxTXN2blBmRC0zLVg1TTZBdDNaLVo1dmpVTmU3UTJIZl9sUw?oc=5\" target=\"_blank\">L",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Pocos viajeros y \"un silencio especial\" en los primeros trenes entre Ciudad Real y Madrid tras el accidente de Urda",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNmV4RDgxYWJnODd2Mi1wdWhUdzc5Y29zV0ZlUS0ycGRrRFNBeUhYelRsRkdUeVBXamRtaURjOFQwSHBoQzJrQU81bWFrLVZiUENFZDNGLXZuZXFSNERGeHFkaVRlRFNLYzFUWFJOa2ZUYjJmay03eGVzcXFGcURSaUc1TF9Rd0htUzN6TjNJTVpKQkFfd0VSR1lPeEFSSnRaTXRuR1Q1Qnd5czc2elN0ZGpXM0tFbFh6QnFYdG5KVUVtS2ppUUZkN251MjBkQWZYTTNsbTh6VEMtRG1wZWVPaGVLLS1SbDhweV83WXFTWdIB9AFBVV95cUxNQVJPbk92Mk53UWJCMVJPbmhhVnMtMFFOZHUxZDk2MGpxazV2VnFwcWpDLXBKbXBiR1B4RTFFV3Q0c3NqM1lTV2h5Vl9BMWplVmtKMkxobnhmLWlsNXhhMjVxTkMxMWJSM2NxakM3NzE4YXZzekxHYnpGeDlKS2kzTGVneVdzUkpRcEpkTlIzZE5hcDhIX1h6Vm92TXpreUphazlucHRlODRLS3lReHlYbHZ0V2YxbGRWQ25jRFVOdmZzc3pKMHFSeXdCeGpvT2RDc3NYZkF4dm9qRURJVE16WXUydGsyam5hWjVXSkR2b3RGcHFQ?oc=5",
-      "fuente": "elDiario.es",
-      "fecha": "2026-12-17T19:51:52.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNmV4RDgxYWJnODd2Mi1wdWhUdzc5Y29zV0ZlUS0ycGRrRFNBeUhYelRsRkdUeVBXamRtaURjOFQwSHBoQzJrQU81bWFrLVZiUENFZDNGLXZuZXFSNERGeHFkaVRlRFNLYzFUWFJOa2ZUYjJmay03eGVzcXFGcURSaUc1TF9Rd0htUzN6TjNJTVpKQkFfd0VSR1lPeEFSSnRaTXRuR1Q1Qnd5cz",
       "idioma": "es"
     }
   ],
