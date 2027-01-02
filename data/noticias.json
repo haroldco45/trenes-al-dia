@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T18:03:00.744Z",
+  "actualizado": "2027-01-02T05:54:18.707Z",
   "noticias": [
     {
       "titulo": "La 1 emite su resumen del año más original: una película hecha por Amenábar, Bardem y Bayona",
@@ -66,6 +66,15 @@
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPZzdYdG5iNnI5b0lKZkk0eGRmRU45RFJYSW9rUDZ3d2pVcGQ0YjVLYlB0a2NBaTl4OUdHQ3dWdFJPUUxJaXlFX0lYV2pjQXZHUzVnUFhEVWZHWXY3MjgzTmx1QW5VTkZ5WjdFUWhkbXFyQXh1WFZGUl9SV1dtTmkxMWROQnRoTHVMRFkzMEk2WDh3Y2JmM3dDUzJYekFaWk1DbkHSAacBQVVfeX",
       "idioma": "en"
+    },
+    {
+      "titulo": "Trágico choque de trenes en España: 46 muertos y 179 heridos",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQUliNGtPeDN6bG5fUjdGT1N6eEx4QVlqRXVJUVpxVXBmSW5NZjJwcHl5elhMcDhvWFM1RGE2dEd5Yi1aa20zVWVVQVhaVUQxVl9kLWlWdkJFR054S0lJQW9HSUJNZU5UTFN2bWcxeUFDZkxFMm1KMEUtOEl3YWw3bjViXzRVLV91a2lmaXB2RWZJQ3pLUUE?oc=5",
+      "fuente": "Radio Buenos Aires AM 1350",
+      "fecha": "2026-12-30T08:00:00.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNQUliNGtPeDN6bG5fUjdGT1N6eEx4QVlqRXVJUVpxVXBmSW5NZjJwcHl5elhMcDhvWFM1RGE2dEd5Yi1aa20zVWVVQVhaVUQxVl9kLWlWdkJFR054S0lJQW9HSUJNZU5UTFN2bWcxeUFDZkxFMm1KMEUtOEl3YWw3bjViXzRVLV91a2lmaXB2RWZJQ3pLUUE?oc=5\" target=\"_blank\">Trág",
+      "idioma": "es"
     },
     {
       "titulo": "Accidente de trenes en Toledo: al menos 68 muertos tras el choque entre un Iryo y un AVE en la línea de Madrid-Andalucía",
@@ -489,15 +498,6 @@
       "fecha": "2026-12-23T10:59:44.000Z",
       "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/25/6b06ebf10f4f82-25656806.webp",
       "resumen": "El CSIC y la Autoridad de Investigación establecen un detallado protocolo para evaluar los raíles y las soldaduras de las vías alrededor de donde se produjo el descarrilamiento del Iryo y posterior colisión para determinar cómo se produjo la rotura y por qué motivos."
-    },
-    {
-      "titulo": "Trágico choque de trenes en España: 46 muertos y 179 heridos",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQUliNGtPeDN6bG5fUjdGT1N6eEx4QVlqRXVJUVpxVXBmSW5NZjJwcHl5elhMcDhvWFM1RGE2dEd5Yi1aa20zVWVVQVhaVUQxVl9kLWlWdkJFR054S0lJQW9HSUJNZU5UTFN2bWcxeUFDZkxFMm1KMEUtOEl3YWw3bjViXzRVLV91a2lmaXB2RWZJQ3pLUUE?oc=5",
-      "fuente": "Radio Buenos Aires AM 1350",
-      "fecha": "2026-12-23T08:00:00.000Z",
-      "imagen": "",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNQUliNGtPeDN6bG5fUjdGT1N6eEx4QVlqRXVJUVpxVXBmSW5NZjJwcHl5elhMcDhvWFM1RGE2dEd5Yi1aa20zVWVVQVhaVUQxVl9kLWlWdkJFR054S0lJQW9HSUJNZU5UTFN2bWcxeUFDZkxFMm1KMEUtOEl3YWw3bjViXzRVLV91a2lmaXB2RWZJQ3pLUUE?oc=5\" target=\"_blank\">Trág",
-      "idioma": "es"
     },
     {
       "titulo": "Recibe el alta María Jiménez, la joven que quedó atrapada en un vagón del tren de Urda (Toledo)",
