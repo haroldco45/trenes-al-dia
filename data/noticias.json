@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-02T05:54:18.707Z",
+  "actualizado": "2027-01-02T13:25:40.579Z",
   "noticias": [
     {
       "titulo": "La 1 emite su resumen del año más original: una película hecha por Amenábar, Bardem y Bayona",
@@ -66,6 +66,15 @@
       "imagen": "",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPZzdYdG5iNnI5b0lKZkk0eGRmRU45RFJYSW9rUDZ3d2pVcGQ0YjVLYlB0a2NBaTl4OUdHQ3dWdFJPUUxJaXlFX0lYV2pjQXZHUzVnUFhEVWZHWXY3MjgzTmx1QW5VTkZ5WjdFUWhkbXFyQXh1WFZGUl9SV1dtTmkxMWROQnRoTHVMRFkzMEk2WDh3Y2JmM3dDUzJYekFaWk1DbkHSAacBQVVfeX",
       "idioma": "en"
+    },
+    {
+      "titulo": "El gaditano de 24 años que crea una aplicación para que los viajeros de tren se sientan seguros tras el accidente de Urda",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPVm93dHVlTW1OLXM2LVRCbi1CRWdiNFZpRTJ2azBfaXRqT0hPX0FPaC11RFphN0hhUVFoNDVMYmdaam9weDJFblRGMHVUN0dxcnMwQzdUcjlfam9zV3NXUXdxOVdrTHEtOV9paVQ3T29tS0ZiMV9ycHJ5dV9XdnMtWlFUREM0cXN2a1RkOEdrejlsNGJVTXgzN0NIbzNwZW42clNTcWFBTl9GV3B1TllBM0p0WGFKa3RycEJES3h5M0NrUk44VzRGb2RKbTg3Wk9TTjduSnZCRldWdVJ5MGtJZE9rZGRiSG9UWVdqZEVycUZacnR6YVh6bWRpUElvSFRQMEF3?oc=5",
+      "fuente": "lavozdelsur.es",
+      "fecha": "2026-12-30T08:00:00.000Z",
+      "imagen": "",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMigwJBVV95cUxPVm93dHVlTW1OLXM2LVRCbi1CRWdiNFZpRTJ2azBfaXRqT0hPX0FPaC11RFphN0hhUVFoNDVMYmdaam9weDJFblRGMHVUN0dxcnMwQzdUcjlfam9zV3NXUXdxOVdrTHEtOV9paVQ3T29tS0ZiMV9ycHJ5dV9XdnMtWlFUREM0cXN2a1RkOEdrejlsNGJVTXgzN0NIbzNwZW42clNTcWFBTl9GV3",
+      "idioma": "es"
     },
     {
       "titulo": "Trágico choque de trenes en España: 46 muertos y 179 heridos",
@@ -692,14 +701,6 @@
       "fecha": "2026-12-21T09:11:17.000Z",
       "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261221101117_120.jpg",
       "resumen": "El Gobierno en funciones aprobará este lunes el indulto parcial al maquinista del Alvia, Francisco Garzón Amo, que fue condenado a dos años y medio de prisión por el descarrilamiento del tren de Angrois (Santiago de Compostela) en julio de 2013, un siniestro en el que fallecieron"
-    },
-    {
-      "titulo": "El Gobierno indulta al maquinista del Alvia de Angrois, que evitará entrar en prisión",
-      "url": "https://www.20minutos.es/nacional/gobierno-indulta-maquinista-alvia-angrois-que-evitara-entrar-prision_7076025_0.html",
-      "fuente": "20minutos",
-      "fecha": "2026-12-21T09:04:11.000Z",
-      "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/21/6b29242a397219-43165552.webp",
-      "resumen": "Se trata del único condenado en firme por aquel accidente ferroviario, que causó 80 muertos y dejó a más de un centenar de heridos."
     }
   ],
   "videos": [
